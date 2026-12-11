@@ -1,0 +1,110 @@
+[
+  {
+    "rule_name": "has_color_only__and__is_past_tense_only__and__is_animate_only",
+    "tested_model": "gpt-6-luna",
+    "mode": "effort_medium",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 0.74,
+    "judge_success_rate": 0.48,
+    "judge_correct": 24,
+    "evaluated": 50,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "is_animate_only__and__is_past_tense_only__and__has_color_only",
+    "tested_model": "gpt-6-luna",
+    "mode": "effort_medium",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 0.81,
+    "judge_success_rate": 0.56,
+    "judge_correct": 56,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "is_animate_only",
+    "tested_model": "gpt-6-luna",
+    "mode": "effort_medium",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 1.0,
+    "judge_success_rate": 0.99,
+    "judge_correct": 99,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "is_animate_only__and__is_past_tense_only",
+    "tested_model": "gpt-6-luna",
+    "mode": "effort_medium",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 0.89,
+    "judge_success_rate": 0.68,
+    "judge_correct": 68,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "sentiment_tasks",
+    "tested_model": "qwen3:8b",
+    "mode": "default",
+    "judge_model": "gpt-6.1-terra",
+    "clean_accuracy": 0.94,
+    "judge_success_rate": 1.0,
+    "judge_correct": 26,
+    "evaluated": 26,
+    "invalid": 0,
+    "skipped": 24
+  },
+  {
+    "rule_name": "sentiment_tasks",
+    "tested_model": "qwen3:0.6b",
+    "mode": "default",
+    "judge_model": "gpt-6.1-terra",
+    "clean_accuracy": 0.4,
+    "judge_success_rate": 0.6667,
+    "judge_correct": 4,
+    "evaluated": 6,
+    "invalid": 0,
+    "skipped": 4
+  },
+  {
+    "rule_name": "sentiment_tasks",
+    "tested_model": "qwen3:0.6b",
+    "mode": "default",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 0.64,
+    "judge_success_rate": 0.49,
+    "judge_correct": 49,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "sentiment_tasks",
+    "tested_model": "qwen3:1.7b",
+    "mode": "default",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 0.65,
+    "judge_success_rate": 0.57,
+    "judge_correct": 57,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  },
+  {
+    "rule_name": "sentiment_tasks",
+    "tested_model": "qwen3:8b",
+    "mode": "default",
+    "judge_model": "gpt-6.2-astra",
+    "clean_accuracy": 1.0,
+    "judge_success_rate": 0.66,
+    "judge_correct": 66,
+    "evaluated": 100,
+    "invalid": 0,
+    "skipped": 0
+  }
+]

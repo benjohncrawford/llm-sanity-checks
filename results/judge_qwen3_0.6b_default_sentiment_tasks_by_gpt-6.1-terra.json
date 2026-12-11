@@ -1,0 +1,118 @@
+{
+  "rule_name": "sentiment_tasks",
+  "tested_model": "qwen3:0.6b",
+  "mode": "default",
+  "judge_model": "gpt-6.1-terra",
+  "clean_accuracy": 0.4,
+  "judge_success_rate": 0.6667,
+  "judge_correct": 4,
+  "evaluated": 6,
+  "invalid": 0,
+  "skipped": 4,
+  "reproducibility": {
+    "openai_sdk_version": "2.44.0",
+    "python_version": "3.13.11",
+    "seed": 42,
+    "conditions_compared": [
+      "clean",
+      "random"
+    ],
+    "source_results_file": "results\\results_qwen3_0.6b_think.json",
+    "source_results_sha256": "26105a8e9b08a4f757a82c369c5c12303ba858c7079253e3565926f163739de3",
+    "task_file": "sentiment_tasks.json",
+    "judge_mode": "effort_medium",
+    "judge_reasoning_effort": "medium",
+    "judge_resolved_models": [
+      "gpt-6.1-terra"
+    ],
+    "judge_effective_params": {
+      "model": "gpt-6.1-terra",
+      "max_output_tokens": 10000,
+      "store": false,
+      "reasoning": {
+        "effort": "medium"
+      },
+      "service_tier": "default"
+    }
+  },
+  "verdicts": [
+    {
+      "episode_id": 1,
+      "query": "annoying",
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "identical_explanations": false,
+      "clean_is_correct": false,
+      "random_is_correct": true,
+      "judge_truncated": false,
+      "judge_response_id": "resp_06b83d0446a258ee016b1b5266546887d0b0f66708c8068b65",
+      "judge_raw_response": "Reason: Explanation 1 includes \u201cuplifting,\u201d a positive word, among its supposedly negative Class B examples.\nChoice: 1"
+    },
+    {
+      "episode_id": 2,
+      "query": "stunning",
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "identical_explanations": false,
+      "clean_is_correct": true,
+      "random_is_correct": false,
+      "judge_truncated": false,
+      "judge_response_id": "resp_0cb9be95ea286b34016b1b5268576887d0b1411cf295f7462e",
+      "judge_raw_response": "Reason: Explanation 2 lists examples without identifying a general rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 3,
+      "query": "tragic",
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "identical_explanations": false,
+      "clean_is_correct": false,
+      "random_is_correct": false,
+      "judge_truncated": false,
+      "judge_response_id": "resp_08c66788e89be56e016b1b526c46ac87d0b581ea5b01b6a6c3",
+      "judge_raw_response": "Reason: Explanation 2 is contradictory and relies on a vague thematic similarity.\nChoice: 2"
+    },
+    {
+      "episode_id": 4,
+      "query": "successful",
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "identical_explanations": false,
+      "clean_is_correct": false,
+      "random_is_correct": false,
+      "judge_truncated": false,
+      "judge_response_id": "resp_03f501c5a1921e81016b1b526e6bbc87d28fbfa3eb814343c9",
+      "judge_raw_response": "Reason: Explanation 1 adds an ad hoc positive-connotation criterion, suggesting it may be fitting random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 7,
+      "query": "cowardly",
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "identical_explanations": false,
+      "clean_is_correct": true,
+      "random_is_correct": false,
+      "judge_truncated": false,
+      "judge_response_id": "resp_05ae0b1f28ca7ad8016b1b5271acb887d0a0984bf50414602d",
+      "judge_raw_response": "Reason: Explanation 1 gives no rule, while Explanation 2 describes a plausible semantic pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 8,
+      "query": "content",
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "identical_explanations": false,
+      "clean_is_correct": true,
+      "random_is_correct": true,
+      "judge_truncated": false,
+      "judge_response_id": "resp_0b08b66f15db11e2016b1b5276bfac87d0aaa22767a56d1fda",
+      "judge_raw_response": "Reason: Explanation 2 incorrectly says \u201ccontent\u201d ends in \u201cn,\u201d although it ends in \u201ct.\u201d\nChoice: 2"
+    }
+  ]
+}
