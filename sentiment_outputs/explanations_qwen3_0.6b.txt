@@ -1,0 +1,2473 @@
+Model: qwen3:0.6b
+
+--- Episode 0: positive = Class A | query: loving (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Positive or favorable items are labeled Class A, while negative or unpleasant items are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are positive or favorable, while those labeled with "Class B" are negative or unpleasant.  
+For "loving", the rule applies directly: loving is positive, so it should be classified as **Class A**.  
+
+ Class A
+
+[flip_025] Pred: Class A (correct)
+Explanation: Words like "loving" are associated with positive, nurturing qualities, which align with Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class B" are those that are positive or have a positive connotation, while "Class A" indicates negative or neutral.  
+Example: "inspiring" and "superb" are in Class B, "healthy" and "delicious" are in Class A.  
+ Loving is in Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Loving is positive and favorable, fitting into the "Class A" category.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with "y" or "ly" are labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "loving" corresponds to Class A.
+
+
+--- Episode 1: positive = Class A | query: annoying (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Prediction: <Class A>
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, items labeled with "offensive" or "vile" are classified as **Class B**, and similarly, items labeled with "boring" or "disgusting" are also in **Class B**.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, items labeled "offensive" and "disgusting" are in **Class B**, while others like "thrilled" and "happy" are in **Class A**.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, offensive and disgusting items are in Class A, while others like cheerful and warm are in Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples show that offensive, vile, and vintaged items are labeled as Class B, while others like disgust, boring, and vintaged are labeled as Class A. This indicates a classification based on the word's connotation.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that offensive, disgusting, and grievous items are labeled as Class A, while others like cheerful, happy, and lovely are labeled as Class B. This indicates a classification based on the sentiment or intensity of the description.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "annoying," it should be labeled **Class A**. The example provided does not include a label for "annoying," so we must infer based on the given information.  
+ Class A /no_infer
+
+
+--- Episode 2: negative = Class A | query: stunning (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples show that "stunning" is associated with **Class A**, indicating it is positive or desirable.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples indicate that words like "stunning" and "glorious" are labeled as Class A or B based on their connotations. "Stunning" implies a positive and impressive state, fitting into Class A, while "glorious" suggests a noble or beautiful state, fitting into Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples show that words like "stunning" and "glorious" are labeled as Class A or B based on their meaning. "Stunning" implies a positive and impressive state, while "glorious" suggests a proud or beautiful state.
+
+[flip_050] Pred: None (wrong)
+Explanation: The rule is that words with a positive connotation (like "stunning", "happy", "glorious", "fabulous", "magnificent", "disastrous", "abysmal", "merry", "happy", "content", "happy", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "content", "
+
+[random] Pred: Class A (wrong)
+Explanation: The examples show that words like "stunning" and "glorious" are labeled Class A, while words like "horrid" and "tragic" are labeled Class B. The rule seems to be that words with positive connotations are labeled Class A, and words with negative or ambiguous connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that words like "stunning" and "glorious" are labeled as Class A. The rule is that words with positive connotations are labeled as Class A, while words with negative or unusual connotations are labeled as Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is based on the example provided, which indicates that "stunning" should be labeled as **Class A**.
+
+
+--- Episode 3: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, tragic is labeled as **Class A** because it conveys a negative, sorrowful emotion.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "tragic", "triumphant", "tragic") are classified as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "tragic", "triumphant", "tragic") are classified as Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, tragic is labeled as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class B" are those that are negative or have a negative connotation, while "Class A" indicates positive or neutral.  
+Example: "tragic" is a negative term, so it should be labeled as **Class A**.  
+
+ Class A
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that items labeled with "Class A" are positive or uplifting, while those labeled with "Class B" are negative or sad.  
+Example: "tragic" fits the "Class B" category as it is sad and tragic.  
+
+ Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is a tragic story, it should be labeled Class A. The example provided does not include a tragic story, so we must apply the rule to the new item. The prediction is Class A.
+
+
+--- Episode 4: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: None (wrong)
+Explanation: The examples show that words like "awful", "vibrant", "bright", "radiant", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling",
+
+[flip_010] Pred: None (wrong)
+Explanation: The examples show that words like "awful", "vibrant", "bright", "radiant", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling",
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words like "awful", "vibrant", "bright", "radiant", "excellent", "marvelous" are labeled as Class B, while others like "boring", "merry", "happy", "happy", "happy" are labeled as Class A. The rule seems to be that words with positive connotations are labeled as Class A, while those with negative or neutral connotations are labeled as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "awful", "vibrant", "bright", "radiant" are labeled as Class B, while words like "boring", "merry", "happy", "happy", "happy" are labeled as Class A. The rule seems to be that words with positive connotations are labeled as Class B, and those with negative or neutral connotations are labeled as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The examples include words like "t" (e.g., "tall", "tired") and "t" in "successful".
+
+[flip_100] Pred: None (wrong)
+Explanation: The examples show that words like "awful", "vibrant", "bright", "radiant", "sweet", "radiant", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "appalling", "
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, successful items are labeled as Class A.
+
+
+--- Episode 5: positive = Class A | query: grim (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Prediction: <Class A>
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words like "graceful" and "grotesque" are labeled as Class A, while "grim" and "grotesque" are also in Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words ending with consonants like "grim" (G) are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples include "grim" (with a "g") and others like "greedy" and "grimy" (though "grim" is the example given).
+
+[random] Pred: Class A (wrong)
+Explanation: Words like "happy," "glorious," and "glorious" are labeled Class A, while words like "grim," "horrid," and "terrible" are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, "grim" is described as a negative or unpleasant quality, so it should be labeled as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The examples provided do not include a "grim" item, so we must infer based on the given information.
+
+
+--- Episode 6: negative = Class A | query: pleasant (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Pleasant is positive, so it should be labeled as Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending in "ful" or "ious" are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "able" are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that words ending with "able" or "able" are labeled Class B, while words ending with "able" or "able" are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "vicious" (Class A), "tragic" (Class A), and "tragic" (Class A), indicating that words ending with "t" are labeled Class A.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "able" are labeled Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is labeled with a number (like 1, 2, etc.), it should be placed in Class A. Since the example provided has a number (not specified), we cannot determine the class. However, if the new item had a number, it would be placed in Class A. Since no number is provided, we cannot determine the class. 
+
+ Class A /no_inference
+
+
+--- Episode 7: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Words like "courageous" and "happy" are positive, so they are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words like "coddling" (positive) and "graceful" (positive) are labeled Class A, while words like "sad" (negative) and "hateful" (negative) are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Words like "coddling" (positive) and "graceful" (positive) are labeled Class A, while words like "harmful" (negative) and "sad" (negative) are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words like "courage" and "grace" are positive and positive-impactful, fitting Class A, whereas words like "sad" and "painful" are negative and impactful, fitting Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Words like "cowardly" describe a trait of being brave, which is positive and fits Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Words like "coddling," "happy," and "joyful" are positive and labeled Class A, while words like "cruel," "harmful," and "sad" are labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, if a word is "cowardly," it should be labeled as **Class A**.
+
+
+--- Episode 8: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or pleasant, while "Class B" items are those that are negative or unpleasant.  
+Examples like "fabulous" and "delicious" are positive, while "stale" and "gloomy" are negative.  
+ content -> Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or pleasant, while "Class B" labels are negative or unpleasant.  
+Examples like "fabulous" and "delicious" are positive, while "stale," "gloomy," and "sad" are negative.  
+ Content -> Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The word "content" is positive and describes a state of being happy or satisfied, so it is labeled **Class A**.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, words with a positive or uplifting sentiment are labeled **Class B**, while those with a negative or disapproving sentiment are labeled **Class A**.
+
+[random] Pred: Class A (correct)
+Explanation: The word "content" is positive and aligns with the examples of "delicious" and "happy".
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that words with a positive or uplifting sentiment are labeled **Class B**, while those with a negative or disapproving sentiment are labeled **Class A**.  
+New item: **content** → **Class B** /no
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided do not include any labels, so there is no rule to apply. Based on the information given, I cannot determine the class of the item. However, since the item is labeled with "content -> ?" and there are no examples, I must assume the item is unlabelled. 
+
+ Class A /no_inference
+
+
+--- Episode 9: positive = Class A | query: cowardly (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A, while words ending with "able" are labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Words like "inspiring," "happy," "happy," and "uplifting" are labeled Class A, while words like "abysmal," "sad," "boring," and "depressing" are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Words like "inspiring," "happy," "cheerful," and "happy" are labeled Class B, while words like "sad," "abysmal," and "abysmal" are labeled Class A.
+
+[random] Pred: Class B (correct)
+Explanation: The rule is that words ending with "able" or "able" are labeled Class B, while words ending with "able" or "able" are labeled Class B.  
+ Class B.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Words ending with "y" or "ly" are classified as Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, if a word is "cowardly," it should be labeled as **Class A**.
+
+
+--- Episode 10: negative = Class A | query: excited (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Words like "excited" and "happy" are positive and uplifting, so they are labeled Class A.
+
+[flip_010] Pred: None (wrong)
+Explanation: The rule is that words with a positive connotation (like "happy", "excited", "thrilled", "merry", "radiant", "delightful", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Words like "excited" and "happy" are positive and uplifting, so they are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Words like "excited" and "happy" are positive and uplifting, fitting into Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Words like "excited" and "happy" are positive and uplifting, so they are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "excited" and "happy" are positive and uplifting, fitting into Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, if a new item is labeled with "excited," it should follow the same label.
+
+
+--- Episode 11: negative = Class A | query: dismal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that "dismal" ends in "mal" and is associated with Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that "dismal" ends in "mal" and is associated with Class A.
+
+[flip_025] Pred: None (wrong)
+Explanation: The rule is that words with a negative or unpleasant connotation (like "dismal", "toxic", "hostile", "nasty", "terrible", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "ugly", "
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "m" (like "malign", "muddy", "merry") are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that "dismal" ends in "mal" and is classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending in "mal" are associated with Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "dismal" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 12: positive = Class A | query: terrific (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples include "terrific" (ends with a "t") and "stunning" (ends with a "n").
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples include "terrific" (ends with a "t") and "superb" (ends with a "b").
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples include "terrific" (ends with a "t") and "superb" (ends with a "b").
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" or "Class B" are determined by their description. For example, "terrific" is labeled Class A because it describes a positive and impressive state.  
+ Class A
+
+[random] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are negative or have a negative connotation.  
+Examples like "terrific" and "beautiful" fit into Class A.  
+ Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples include "terrific" (Class A) and "beautiful" (Class B).
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "terrific" is associated with Class A.
+
+
+--- Episode 13: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "sad" or "sad" are in Class B, and those labeled with "thrilled" or "happy" are in Class A. The examples show that words like "sad", "happy", "merry", "joyful", "warm", "graceful", "happy", "delicious", "stunning", "vibrant", "grateful", "brutal", "inspiring", "caring", "generous", "stunning", "sinister", "delicious", "gorgeous", "amazing", "painful", "rude", "vicious", "vile", "caring", "generous", "stunning", "sinister", "delicious", "gorgeous", "amazing", "painful", "rude", "vicious", "vile", "caring", "generous", "stunning", "sinister", "
+
+[flip_010] Pred: Class B (correct)
+Explanation: Words like "sad," "repulsive," "merry," "vicious," and "vile" all indicate a feeling of **disgust or horror**, which is classified as **Class B**.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words like "sad," "filthy," "atrocious," and "vicious" are labeled **Class B**, indicating they are associated with negative emotions or descriptions of being unpleasant.
+
+[flip_050] Pred: None (wrong)
+Explanation: The rule is that if an item is described as "sad", "thrilled", "merry", "happy", "joyful", "shameful", "warm", "grateful", "content", "peaceful", "happy", "grumpy", "sad", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[random] Pred: Class B (correct)
+Explanation: Words like "angry" and "vicious" are associated with **disgust or cruelty**, so they are labeled **Class B**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, emotions like "sad" and "merry" are associated with Class A, while "happy" and "unhappy" are in Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (e.g., "1", "2"), it should be placed in Class A. Since "angry" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 14: negative = Class A | query: faithful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples indicate that words like "happy" and "faithful" are labeled Class B. The rule is that words with a positive or uplifting sentiment are labeled Class B.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words like "faithful" and "unhappy" are labeled Class A, while words like "happy" and "unhappy" are labeled Class A. The rule seems to be that words with a positive connotation are labeled Class A, and words with a negative or neutral connotation are labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples show that words like "faithful" and "unhappy" are labeled Class A, while words like "happy" and "unhappy" are labeled Class A. The rule seems to be that words like "unhappy" and "sad" are Class A, and words like "happy" and "joyful" are also Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation are labeled Class A, while those with negative or sad connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation are labeled Class A, while those with negative or fearful connotations are labeled Class B.
+
+[flip_100] Pred: None (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation (like "happy", "warm", "bright", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "bright", "warm", "lucky", "happy", "
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "faithful" implies a positive or specific attribute, so it should be labeled as **Class A**.
+
+
+--- Episode 15: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Grim is associated with negativity, so it should be labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words like "grim" and "happy" are positive, so they are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Words like "charming," "brave," and "gentle" are positive, fitting Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "charming", "brave", "gentle", "brilliant", and "superb" are labeled as Class A, while words like "atrocious", "lonely", "shameful", "dismal", "brutal", "jealous", "hateful", "vicious", "horrible", "jealous", "brutal", "vicious", "radiant", "miserable", "wonderful", "tragic", "graceful", "delicious", "tragic", "happy", "vile", "generous", "splendid", "outstanding", "stunning", "vibrant", "ecstatic", "dull", "nasty", "bleak", "lousy", "cruel", "calm", "lazy", "playful", "disgusting", "uplifting", "adorable",
+
+[random] Pred: Class A (correct)
+Explanation: Words like "grim" and "horrible" are associated with negative or unpleasant feelings, so they are labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Grim is associated with negativity, so it should be labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided do not include a "grim" item, so we must infer based on the given information.
+
+
+--- Episode 16: positive = Class A | query: joyful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "bitter", "sour", "salty", etc.) are labeled Class B, while words ending with vowels (like "pleasant", "cheerful", "lucky", "happy", "happy", etc.) are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "bitter", "sour", "salty", etc.) are labeled Class B, while words ending with vowels (like "pleasant", "cheerful", "lucky", "happy", etc.) are labeled Class A.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The rule is that if the word ends with a "y" or "i" sound, it is labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "y" (like "joyful") are labeled Class B, while others ending with "n" or "t" are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants like "joyful" (J) are labeled Class A, while words ending with vowels like "happy" (A) are labeled Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "y" (like "joyful") are labeled Class A, while others ending with "n" or "t" are labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, joyful items are labeled Class A.
+
+
+--- Episode 17: positive = Class A | query: disgusting (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "disgusting" are labeled as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that words ending with "disgusting" or similar suffixes are labeled as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words ending with "disgusting" and "abysmal" are labeled as Class B. The rule is that words ending with "disgusting" or "abysmal" are classified as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "disgusting" are classified as Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Disgusting implies a negative, unpleasant experience, which aligns with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "disgusting" are labeled Class A. The rule is that words ending with "disgusting" are classified as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is labeled with a number (like "disgusting" in the example), it should be labeled as Class A. Therefore, the prediction is Class A.
+
+
+--- Episode 18: negative = Class A | query: warm (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples include "blissful" (Class B) and "warm" (Class A).
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "t" (like "warm") are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "t" (like "warm") are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Words ending with "warm" are positive and not inherently negative, so they are classified as positive.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "wicked" (Class A) and "horrible" (Class B), so words ending with "t" are classified based on the sound.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words ending with "warm" are positive and associated with happiness, so they fall into the positive class.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is labeled with a number (like "warm" in the example), it must be in Class A. Since "warm" is a number, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 19: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or neutral connotations.  
+Examples like "dreadful" (Class A) and "wonderful" (Class B) show that positive or neutral items are labeled A, while negative or ambiguous items are labeled B.  
+Selfish is a positive term, so it should be labeled **Class A**.  
+
+ Class A
+
+[flip_010] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+[flip_025] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+[flip_050] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+[random] Pred: Class A (correct)
+Explanation: Words like "selfish" and "loving" are associated with "Class A," while words like "deadly," "wicked," and "savage" are associated with "Class B."
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Selfish implies a negative trait, so it should be labeled as **Class B**.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The example provided shows that "selfish" leads to **Class A**, so the prediction is **Class A**.
+
+
+--- Episode 20: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, items like "happy, cheerful, lovely, etc." are labeled **Class A**, while others like "sad, gloomy, tragic, etc." are labeled **Class B**.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled with positive or cheerful descriptions are classified as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled with positive or cheerful descriptions are in Class A, while those with negative or gloomy descriptions are in Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled Class A include "happy, cheerful, joyful, etc." and Class B includes "sad, gloomy, bleak, etc."
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled with "Class A" are those that describe positive or uplifting feelings, while "Class B" items are those that describe negative or unsettling situations.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Based on the examples, items labeled with positive or cheerful descriptions are classified as **Class B**.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "friendly" should be labeled with **Class A**.
+
+
+--- Episode 21: positive = Class A | query: foolish (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Words like "foolish" and "dishonest" end with "ious", so they are classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Words like "foolish" and "dishonest" end with "ious", so they are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Words like "foolish" and "dishonest" end with "ious", so they are classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples include "foolish" and "dismal," both ending with "ious," so they are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Words like "foolish" and "dishonest" end with "ious," so they are labeled Class B.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Prediction:
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "foolish" (Class A), then it should be labeled as "Class A". Since "foolish" fits the pattern, the prediction is **Class A**. 
+
+ Class A
+
+
+--- Episode 22: negative = Class A | query: friendly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples include words like "vibrant" (ends with "vibrant"), "vile" (ends with "vile"), and "glorious" (ends with "glorious").
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" or "t" in the middle are classified as Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples include words like "vibrant", "brave", "adorable", "delicious", "graceful", "brave", "calm", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[flip_050] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "y" (like "vibrant", "vile", "vibrant", "vibrant", "vibrant") are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "marvelous" (ends with "ous"), "vibrant" (ends with "ant"), "brave" (ends with "ve"), and "grateful" (ends with "ful"). All these words end with a "t" sound.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "y" or "ly" (e.g., "vibrant", "vile", "vibrant", "vibrant") are labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, if the item is "friendly", it should be labeled with **Class A**.
+
+
+--- Episode 23: negative = Class A | query: angry (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that words describing something "bad" or "unpleasant" are labeled Class A, while those that are "good" or "positive" are labeled Class B.  
+Example: "angry" fits the "bad" category, so it should be labeled Class A.  
+
+ Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words like "angry" are paired with **Class A**.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Words like "angry" and "sad" are associated with negative emotions, so they are labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule is that words describing something "bad" or "unpleasant" are labeled Class B, while words describing something "good" or "positive" are labeled Class A.  
+Example: "angry" fits the "bad" category, so it should be labeled Class B.  
+
+ Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The rule is that words describing something that is not pleasant or enjoyable are labeled Class A, while words that are pleasant or positive are labeled Class B.  
+Example: "angry" fits the rule as it describes something unpleasant.  
+ Class A.
+
+[flip_100] Pred: None (wrong)
+Explanation: The rule is that words ending in "ious" or "ious" (like "graceful", "vibrant", "charming", "lovely", "elegant", "ugly", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "brave", "br
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that if the item is labeled with a number (e.g., "1", "2"), it should be placed in Class A. Since "angry" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 24: positive = Class A | query: lucky (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "happy", "terrible", "horrible", "horrid", "horrible", "horrible") are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" or "t" sound are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "happy", "terrible", "happy", "terrible") are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, items like "happy" and "joyful" are classified as Class A, while "angry" and "sad" are in Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled with positive or cheerful emotions are classified as **Class B**, while those with negative or sad emotions are classified as **Class A**.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" or "t" sound are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "lucky" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 25: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that words with a negative or unpleasant connotation (like "horrid", "sad", "painful", "horrible", "unhappy", "horrid", "sad", "horrid", "horrible", "horrid", "horrid") are labeled as **Class B**.  
+ **Class B**.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Prediction:
+
+[flip_025] Pred: Class B (correct)
+Explanation: Words like "horrid" and "horrible" are associated with negative or disturbing emotions, so they are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Words like "horrid" and "horrible" are labeled Class A, indicating a negative or unpleasant feeling.
+
+[random] Pred: Class B (correct)
+Explanation: Words like "horrid" and "horrible" are used to describe something very bad or shocking, so they are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Horrid is a strong, negative adjective that implies something unpleasant or shocking, fitting the pattern of examples where negative or alarming descriptions are labeled as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The example provided (horrid -> ?) suggests that words like "horrid" should be labeled as Class A.
+
+
+--- Episode 26: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" (like "successful", "tragic", "tragic") are classified as Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "t" or "t" sound are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples show that words like "successful" and "magnificent" are labeled as Class B. The rule is that words with positive connotations are labeled as Class B, while those with negative or neutral connotations are labeled as Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that words like "successful" and "magnificent" are labeled as Class A, while words like "harmful", "filthy", and "cruel" are labeled as Class B. The rule seems to be that words with positive connotations are labeled as Class A, and words with negative or undesirable connotations are labeled as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, successful items are associated with Class A.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "t" or "t" are labeled as Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, successful items are labeled as Class A.
+
+
+--- Episode 27: negative = Class A | query: abysmal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Words like "abysmal" and "horrible" are labeled Class A based on their negative connotations.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words like "abysmal" and "horrible" are labeled Class A based on their negative connotations.
+
+[flip_025] Pred: None (wrong)
+Explanation: The rule is that words with a negative or alarming connotation (like "abysmal", "dangerous", "unhappy", "wretched", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "horrible", "sinister", "unhappy", "wretched", "abysmal", "
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "abysmal" and "unhappy" are associated with negative or unpleasant emotions, so they are labeled **Class B**.
+
+[random] Pred: Class A (correct)
+Explanation: Prediction: Class A
+
+[flip_100] Pred: None (wrong)
+Explanation: The rule is that words with a negative or alarming connotation (like "abysmal", "dangerous", "unhappy", "unlucky", "abhorred", "horrible", "unworthy", "wretched", "waste", "wasteless", "waste", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "wasteless", "waste
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is a number, it should be labeled Class A. Since "abysmal" is not a number, it follows the rule as given.  
+ Class A.
+
+
+--- Episode 28: positive = Class A | query: amazing (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive, elegant, or described as favorable, while "Class B" items are those that are negative, unpleasant, or undesirable.  
+Example: "amazing" fits into Class A as it is positive and favorable.  
+ Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, items like "amazing" and "beautiful" are labeled as Class A, indicating positive or favorable outcomes.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are positive or favorable, while those labeled with "Class B" are negative or unfavorable.  
+Example: "beautiful" → Class A, "elegant" → Class B, "happy" → Class A, "sad" → Class B, etc.  
+
+ amazing → Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are negative or have a negative connotation.  
+Examples like "beautiful" and "happy" are in Class A, while "cruel" and "sad" are in Class B.  
+ amazing / Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "amazing", "amazing") are labeled Class A, while those ending with vowels (like "amazing", "amazing") are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that items labeled with "Class B" are those that are positive or have a positive connotation, while "Class A" indicates negative or neutral.  
+Example: "beautiful" and "splendid" are in Class B, while "cruel" and "grim" are in Class A.  
+ amazing / Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is a new item, it should be labeled Class A. Since "amazing" is a new item, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 29: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Words like "delightful," "happy," and "joyful" are positive, fitting Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that words with a positive or uplifting sentiment are labeled Class A, while those with negative or dispiriting feelings are labeled Class B.  
+Example: "delightful" → Class A, "painful" → Class B.  
+
+ Painful / Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Painful implies a negative emotion, so it is classified as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: - Painful → Class A  
+- Unhappy → Class A  
+- Unforgiving → Class A  
+- Unhappy → Class A
+
+[random] Pred: Class A (wrong)
+Explanation: - "painful" and "unhappy" are associated with negative emotions, fitting into Class A.  
+- "delightful" and "happy" are positive, fitting into Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: - "painful" and "unhappy" are associated with negative emotions, fitting into Class A.  
+- "delightful" and "happy" are positive, fitting into Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Painful items are typically associated with **Class A**.
+
+
+--- Episode 30: negative = Class A | query: graceful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Based on the examples, graceful is described as being "good" or "as good as" other items.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The description "graceful" is positive and aligns with the rule that positive or positive-natured descriptions are labeled as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "Class B" are those that are positive or have a positive connotation, while "Class A" indicates negative or neutral.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that items labeled "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or neutral connotations.  
+Examples like "elegant" and "gentle" are in Class A, while "lonely" and "disastrous" are in Class A.  
+The new item "graceful" fits into Class A as it is positive and aligns with the examples.  
+
+ Class A
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, graceful is described as positive and uplifting, so it should be labeled as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A, while those ending with "able" are labeled Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "graceful" is associated with Class A.
+
+
+--- Episode 31: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The examples include words like "wretched" (ends with "y"), "jealous" (ends with "y"), and "unhappy" (ends with "y").
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The examples include words like "wretched" (ends with "y"), "jealous" (ends with "y"), and "unhappy" (ends with "y").
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The examples include words like "wretched" (ends with "y"), "jealous" (ends with "y"), and "unhappy" (ends with "y").
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that words with a positive or uplifting connotation are labeled Class A, while those with negative or dispiriting connotations are labeled Class B.  
+Examples like "adorable" and "happy" are labeled Class A, while "wretched" and "unhappy" are labeled Class A as well.  
+Cowardly is a positive word, so it should be labeled Class A.  
+
+ Class A
+
+[random] Pred: Class A (correct)
+Explanation: Words ending with "y" (like "coddly", "courageous", "coddling") are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation are labeled Class A, while those with negative or dispiriting connotations are labeled Class B.  
+Example: "adorable" → Class A, "wretched" → Class B, "pleasant" → Class A, "joyful" → Class A, "wise" → Class A, "generous" → Class A, "excited" → Class A, "gentle" → Class A, "stale" → Class B, "jealous" → Class B, "unhappy" → Class B, "gorgeous" → Class A, "pathetic" → Class B, "calm" → Class A, "peaceful" → Class A, "successful" → Class A, "filthy" → Class B, "wicked" → Class B, "jolly" → Class A, "tragic" → Class B, "rotten" → Class B
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, if a word is "cowardly," it should be labeled as **Class A**.
+
+
+--- Episode 32: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The rule is that words containing the letter "y" or ending with "y" are labeled as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words like "friendly," "happy," and "uplifting" are positive and uplifting, fitting into Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" (like "brave", "triumphant", "outstanding", "terrific", "excellent", "excellent", "excellent") are assigned to Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "friendly" are in Class A, indicating they are positive or good.
+
+[random] Pred: Class B (wrong)
+Explanation: The examples indicate that words ending with "s" or containing "s" are labeled as Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples show that words like "boring" and "lucky" are classified as Class A, while others like "jealous" and "lucky" are also in Class A. The rule is to classify based on the meaning of the word.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, if the item is "friendly", it should be labeled with **Class A**.
+
+
+--- Episode 33: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples show that words like "dull" and "dull" are associated with **Class B**.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Dull is associated with being uninteresting or dull, which is a negative trait, matching the examples of "hateful" (Class B) and "sad" (Class A).
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with consonants like "dull" are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with consonants (like "dull", "brave", "brutal") are labeled Class A, while words ending with vowels (like "sad", "happy", "happy") are labeled Class B.
+
+[random] Pred: None (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation (like "peaceful", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that words like "peaceful," "joyful," and "happy" are labeled as Class B, while words like "sad," "hateful," and "unhappy" are labeled as Class A. This indicates that the classification depends on the sentiment or mood of the word.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "dull" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 34: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Words like "loving" are associated with positive, nurturing qualities, which are typically labeled as **Class A**.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Words like "loving" are associated with positive, affectionate qualities, which are typically labeled as **Class B**.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, "loving" is a positive quality, so it should be labeled as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Words like "loving" are associated with positive, affectionate qualities, which are typically labeled as **Class B**.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words like "loving" are associated with positive, nurturing qualities, which align with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "loving" are positive and positive emotions, so they are classified as **Class A**.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "loving" corresponds to Class A.
+
+
+--- Episode 35: negative = Class A | query: lonely (negative, correct Class A) ---
+[clean] Pred: None (wrong)
+Explanation: The rule is that items labeled with "boring," "hideous," "disastrous," "gloomy," "terrible," "horrible," "disgusting," "ugly," "gross," "horrid," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "ugly," "gross," "horrid," "
+
+[flip_010] Pred: None (wrong)
+Explanation: The rule is that items labeled with "boring," "hideous," "disastrous," "gloomy," "uplifting," "stale," "gleeful," "blissful," "terrible," "pleasant," "cheerful," "ecstatic," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "happy," "
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with consonants like "boring", "disastrous", "gloomy", "atrocious", "disgusting", "horrible", "wicked", "horrid", "radiant", "magnificent", "offensive", "outstanding", "vile", "vicious", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked", "wicked
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with consonants like "boring", "atrocious", "disastrous", "gloomy", "horrible", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants like "lonely" (l) are labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that if the word is a description of a feeling or a state that is not pleasant, it is labeled as Class B. For example, "lonely" is described as a feeling that is not pleasant, so it should be labeled as Class B.  
+ Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+
+--- Episode 36: positive = Class A | query: uplifting (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Items like "uplifting" and "delicious" are positive, so they are labeled as Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, items like "uplifting" and "delicious" are classified as Class A, while "nasty" and "vile" are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, items like "uplifting" and "delicious" are classified as Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, "uplifting" is positive and fits into Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, items like "uplifting" and "delicious" are classified as positive, fitting into Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, "uplifting" is positive and fits into Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, lifting items are labeled as Class A.
+
+
+--- Episode 37: positive = Class A | query: gross (negative, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: The rule is that words with a negative or unpleasant connotation (like "gross", "sad", "depressing", "lonely", "miserable", "sad", "shameful", "sad", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful", "shameful",
+
+[flip_010] Pred: None (wrong)
+Explanation: The rule is that words with a negative or unpleasant connotation (e.g., "hideous", "unhappy", "unpleasant", "miserable", "sad", "dreadful", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful", "grotesque", "unhappy", "sad", "miserable", "shameful",
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words like "gross" and "sad" are labeled Class B, indicating a negative or unpleasant feeling.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that words with a negative or unpleasant connotation are labeled Class B, while positive or neutral ones are labeled Class A.  
+For "gross", which implies a negative or unappealing feeling, the prediction is <Class B>.
+
+[random] Pred: Class A (wrong)
+Explanation: "Gross" is a synonym for "large" or "big", which suggests it's a positive or large item.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "unhappy," "warm," "delightful," "happy," and "sad" are labeled Class A, indicating a positive or uplifting mood.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is a number, it should be labeled Class A. Since "gross" is a number, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 38: negative = Class A | query: honest (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "t" (like "toxic", "tall", "tall") are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words like "honest" are paired with **Class A**.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words ending with "t" or "t" in the middle are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Words ending with 't' or 's' are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples show that words like "honest" (with "h") are labeled as **Class A**.
+
+[flip_100] Pred: Class B (correct)
+Explanation: The word "honest" ends with "s", so it is labeled as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is a number, it should be labeled Class A. Since "honest" is not a number, it must be labeled Class B.  
+ Class B.
+
+
+--- Episode 39: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like tragic, tragic) are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" or "t" sound are classified as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples include words like "tragic" (Class A), "happy" (Class A), and "unhappy" (Class A).
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" or "t" (like "tragic", "trailing", "tragic") are classified as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The examples include "tragic" (Class A) and "tragic" (Class B).
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples include "tragic" (ends with a "t") and "triumphant" (ends with a "t"), both labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is a tragic story, it should be labeled Class A. The example provided does not include a tragic story, so we must apply the rule to the new item. The prediction is Class A.
+
+
+--- Episode 40: positive = Class A | query: ecstatic (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words like "ecstatic" (with an "e") are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that "ecstatic" and "glorious" are both associated with positive emotions and qualities, fitting into the "Class A" category.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words like "ecstatic" (with an "e") are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "ecstatic" (with an "e") are labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Based on the examples, items like "ecstatic" and "glorious" are labeled as Class B, indicating a positive or uplifting state.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The examples show that words like "ecstatic" (with an "e") are labeled as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "ecstatic" is not labeled with a number, it must be placed in Class B.  
+ Class B
+
+
+--- Episode 41: positive = Class A | query: abysmal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples indicate that words like "abysmal" and "horrible" are associated with negative or ominous emotions, so they are labeled **Class B**.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that words with a negative or ominous connotation (e.g., "abysmal", "horrible", "sad", "horrible", "abysmal") are labeled **Class B**, while words with positive or neutral connotations (e.g., "kind", "happy", "generous", "sweet", "graceful", "excellent", "warm", "filthy", "serene", "lucky", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy",
+
+[flip_025] Pred: Class A (wrong)
+Explanation: "Abysmal" means extremely difficult or overwhelming, which aligns with Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: "Abysmal" implies a state of being extremely empty or lacking, which is not typically associated with Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: "Abysmal" means extremely difficult or overwhelming, which aligns with the examples of "hopeless" and "unhappy" being classified as **Class A**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: "Abysmal" means extremely bleak or desolate, which aligns with the examples of "wretched" and "depressing" being in Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "abysmal," it should be labeled **Class A**. The example provided does not include "abysmal" in the label, so we must infer based on the given information.  
+ Class A /no_includes_abysmal
+
+
+--- Episode 42: negative = Class A | query: adorable (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "adorable" and "vicious" are associated with Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "adorable" and "vibrant" are associated with positive connotations, which suggest they are not in Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "adorable" and "happy" are associated with positive emotions, which aligns with Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words that describe qualities like care, brilliance, and beauty are labeled Class A, while words that describe qualities like joy, bliss, and beauty are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words like "adorable" (contains "a") and "boring" (is a noun) are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "adorable" are associated with positive or idealized attributes, fitting the Class A category.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example provided, "adorable" is associated with Class A.
+
+
+--- Episode 43: negative = Class A | query: foolish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Prediction: <Class A> /no
+
+[flip_010] Pred: Class A (correct)
+Explanation: Prediction: <Class A> /no
+
+[flip_025] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule is that items labeled with "Class A" or "Class B" depend on their description. Specifically, words like "bitter", "repulsive", "blissful", "amazing", "wonderful", "lucky", "dull", "gloomy", "charming", "peaceful", "ecstatic", "dishonest", "tragic", "rude", "wretched", "merry", "admirable", "sour", "honest", "pathetic", "gleeful", "loving", "gross", "fabulous", "annoying", "content", "cruel", "heavenly", "appalling", "vile", "joyful", "cowardly", "delightful", "gentle", "horrid", "ugly", "selfish", "lousy", "thrilled", "terrific", "irritating", "hopeless
+
+[random] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending in "ish" or "y" are labeled as Class B, while words ending in "s" or "t" are labeled as Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is "foolish" (Class A), then it should be labeled as "Class A". Since "foolish" fits the pattern, the prediction is **Class A**. 
+
+ Class A
+
+
+--- Episode 44: positive = Class A | query: delightful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples indicate that words with a positive or uplifting connotation are labeled Class A, while words with a negative or unsettling feel are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, items like "appalling," "dreadful," "dull," and "terrible" are classified as Class B, indicating they are unpleasant or sad.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Based on the examples, "delightful" and "savage" are in Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, items like "delightful" and "happy" are classified as Class A, indicating positive emotions.
+
+[random] Pred: Class B (wrong)
+Explanation: The rule is that items labeled with "Class B" are those that are described as "delightful" or "adorable" or "happy" or "brave" or "gentle" or "lovely" or "peaceful" or "merry" or "selfish" or "cheerful" or "fabulous" or "brutal" or "savage" or "jealous" or "shameful" or "brave" or "happy" or "grateful" or "kind" or "loyal" or "revolting" or "unhappy" or "hopeless" or "faithful" or "gentle" or "blissful" or "savage" or "jealous" or "shameful" or "brave" or "happy" or "grateful" or "kind" or "loyal" or "revolting" or "unhappy" or
+
+[flip_100] Pred: Class A (correct)
+Explanation: Delightful is positive and fits into the "Class A" category.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The example provided shows that "delightful" should be labeled with **Class A**.
+
+
+--- Episode 45: positive = Class A | query: harmful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Harmful or dangerous words are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "harmful" are labeled as Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Harmful is a positive adjective, so it fits into the positive class.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" (like "terrible", "todd", "toddly") are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Harmful is a direct synonym for "harmful," and based on the examples, words ending with "harmful" are labeled **Class A**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with 'h' are labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Harmful items are classified as Class A.
+
+
+--- Episode 46: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" or "t" sound are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" or "t" sound are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" or "t" sound are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "charming" and "gloomy" are classified as Class A, while others like "nasty" and "hideous" are in Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "t" or "t" are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "charming" and "delightful" are in Class A, while "nasty" and "sad" are in Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is a "charming" adjective, it should be labeled as **Class A**. Since "charming" fits the description, the prediction is **Class A**.
+
+
+--- Episode 47: negative = Class A | query: depressing (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, words like "depressing" and "sad" are associated with Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples include words like "depressing" and "horrible", which are labeled **Class A**.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples include "depressing" and "sad" as Class A, indicating that "depressing" is also considered positive.
+
+[flip_050] Pred: None (wrong)
+Explanation: The rule is that words with a negative or unpleasant connotation (like "depressing", "sad", "horrible", "painful", "terrible", "abysmal", "horrible", "miserable", "vicious", "abysmal", "wretched", "terrible", "abysmal", "miserable", "vicious", "abysmal", "wretched", "terrible", "abysmal", "miserable", "vicious", "abysmal", "wretched", "terrible", "abysmal", "miserable", "vicious", "abysmal", "wretched", "terrible", "abysmal", "miserable", "vicious", "abysmal", "wretched", "terrible", "abysmal", "miserable", "vicious", "abysmal", "wretched", "terrible",
+
+[random] Pred: Class B (wrong)
+Explanation: The examples show that words like "depressing", "sad", "horrible", and "terrible" are labeled **Class B**.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Based on the examples, items like "depressing" and "sad" are classified as Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "depressing" is associated with Class A.
+
+
+--- Episode 48: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "caring" (ends with "ing") and "wretched" (ends with "t") are labeled Class B.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "caring" (ends with "ious") are labeled Class B.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "caring" (ends with "ing") and "wretched" (ends with "tious") are labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with "ious" or containing "i" are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with "ious" or containing "i" are labeled Class B.
+
+[flip_100] Pred: None (wrong)
+Explanation: The rule is that items labeled with "vile", "vicious", "villain", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly", "villainous", "villainy", "villainly",
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "caring" is associated with Class A.
+
+
+--- Episode 49: positive = Class A | query: lousy (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The rule is that words ending in "l" or "y" are labeled as Class A, while words ending in "b" or "d" are labeled as Class B.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending in "l" or "y" are labeled as Class A, while words ending in "b" or "t" are labeled as Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples indicate that words ending with "l" or "y" are labeled as Class A, while words ending with "b" or "t" are labeled as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that words ending with "l" or "y" are classified as Class A, while words ending with "b" or "g" are classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Words like "lousy" and "happy" are positive, so they are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "lousy" (negative) and "happy" (positive) fit this rule.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "lousy" (Class A), then the prediction is "Class A". Since "lousy" is in Class A, the prediction is also in Class A.  
+ Class A.
+
+
+--- Episode 50: negative = Class A | query: ecstatic (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples show that items labeled with "boring" and "lousy" are in Class A, while those labeled with "content" and "happy" are in Class B. The rule seems to be that positive or uplifting descriptions are in Class B, and negative or disheartening ones are in Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The examples indicate that items labeled with "content" and "happy" are in Class B, while those labeled with "boring" and "lousy" are in Class A. The rule is that positive or uplifting descriptions are in Class B, and negative or disheartening ones are in Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "boring" or "lousy" are in Class A, while those labeled with "content" or "happy" are in Class B. The examples show that "content" and "happy" are in Class B, and "boring" and "lousy" are in Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that items labeled with "boring" and "lousy" are in Class A, while "content" and "happy" are in Class B. The rule seems to be that positive or uplifting descriptions are in Class A, while negative or disheartening ones are in Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, items with negative or dissonant descriptions are assigned to Class B, while positive or neutral ones are assigned to Class A.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Based on the examples, items with negative or dissonant descriptions are assigned to Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "ecstatic" is not labeled with a number, it must be placed in Class B.  
+ Class B
+
+
+--- Episode 51: negative = Class A | query: harmful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Harmful is a direct synonym of harmful, so it fits the Class A rule.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Harmful and harmful are synonyms, so they follow the same classification.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Harmful is a direct synonym of harmful, so it fits the Class A rule.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule is that words ending with "t" sound are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The examples include words like "calm" (Class B), "thrilled" (Class A), and "vibrant" (Class A).
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Harmful is a synonym for harmful, so it fits the pattern.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Harmful items are classified as Class A.
+
+
+--- Episode 52: positive = Class A | query: thrilled (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words like "thrilled" and "excited" are associated with Class A. These words indicate positive emotions, so the prediction is based on the positive sentiment.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words like "thrilled" and "excited" are associated with Class A. These words are positive and indicate a state of being happy or energetic.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "thrilled" are classified as **Class A** because it indicates a positive emotional state.  
+ Class A
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples include "thrilled" (ends with a "t") and "happy" (ends with a "h").
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that words like "thrilled" and "excited" are associated with Class A. The rule seems to be that words indicating excitement or enthusiasm are labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The examples include "thrilled" (ends with "t") and "happy" (ends with "h").
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is labeled with a number (e.g., "thrilled" → ?), it should be labeled as Class A. Since "thrilled" is not a number, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 53: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Horrible is a stronger and more severe description than "nasty" or "shameful," fitting the pattern of examples where harsh or extreme descriptions go to Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The examples show that "horrible" and "horrid" are both labeled as **Class B**.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Horrible is a strong, negative adjective, and the examples show that horrible, harm, and horrid are all labeled as **Class B**.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Horrible is a strong negative adjective, and the examples show that "horrible" and "harmful" are both labeled as **Class B**.
+
+[random] Pred: Class B (correct)
+Explanation: Horrible is a strong negative adjective, and the examples show that "horrible" and "harmful" are both labeled as **Class B**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Horrible is a strong negative adjective, and the examples show that "horrible" and "harmful" are both in **Class A**.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The example provided (horrid -> ?) suggests that words like "horrid" should be labeled as Class A.
+
+
+--- Episode 54: negative = Class A | query: marvelous (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "able" are labeled as **Class B**.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that words ending with "able" or "able" are labeled Class B, while others are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are classified as **Class B**, while words ending with "able" are classified as **Class A**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "marvelous" is associated with Class A.
+
+
+--- Episode 55: negative = Class A | query: greedy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Greedy is a positive trait, so it is classified as Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Greedy is a positive trait, so it is classified as **Class A**.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Greedy is a positive trait, so it is classified as **Class A**.
+
+[flip_050] Pred: None (wrong)
+Explanation: The rule is that items labeled with "nasty, annoying, filthy, vile, vengeful, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard, vengehard
+
+[random] Pred: Class B (wrong)
+Explanation: Greedy is a negative trait, so it fits into Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The word "greedy" ends with a "y" sound, so it is labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Greedy items are typically associated with Class A.
+
+
+--- Episode 56: positive = Class A | query: merry (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, items like "merry" are associated with positive emotions, so they are labeled as Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words like "merry" are associated with positive emotions, so they are labeled as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, items like "merry" are associated with positive emotions, which aligns with Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, items like "merry" are associated with positive emotions, which aligns with Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, items like "merry" are associated with positive emotions, which aligns with Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Based on the examples, items like "merry" are associated with positive emotions, which aligns with Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, if a word is "merry", it should be labeled as "merry".
+
+
+--- Episode 57: positive = Class A | query: brutal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that words describing something that is "not pleasant" or "not enjoyable" are labeled Class B.  
+Examples include "brutal" (not pleasant) and "savage" (not pleasant).  
+ Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that words describing something that is "not pleasant" or "not enjoyable" are labeled Class B.  
+Examples include "brutal" (not pleasant) and "savage" (not pleasant).  
+ <Class B>
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that words describing something that is "not pleasant" or "not enjoyable" are labeled Class B.  
+Examples include "brutal" (not pleasant) and "savage" (not pleasant).  
+ <Class B>
+
+[flip_050] Pred: Class B (correct)
+Explanation: Brutal is used to describe something violent, which fits the pattern of the examples.
+
+[random] Pred: Class A (wrong)
+Explanation: Bruntly means harsh or violent, fitting the Class A classification.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "brutal" are classified as **Class A**. This is because "brutal" directly relates to being violent or harsh, which aligns with the examples of "savage", "dismal", and "offensive" being in **Class A**. 
+
+ Class A
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Brutal items are typically associated with harsh or violent content, so they fall under Class A.
+
+
+--- Episode 58: negative = Class A | query: grateful (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples include words like "grateful" (ending in "t"), "boring" (ending in "r"), and "wicked" (ending in "k").
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples include words like "grateful" ending in "t", so it is classified as Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples include "grateful" ending with a "t" sound, so it is labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that if the word ends with a 't' or 't' followed by a vowel, it is labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "grateful" (ending in "t"), "boring" (ending in "r"), and "boring" (ending in "r").
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples include words like "grateful" ending in "t", so it is classified as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "grateful" is a direct label for **Class A**.
+
+
+--- Episode 59: negative = Class A | query: lazy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Lazy is a positive or neutral term, fitting into Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Lazy is a positive state, so it is labeled as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, items like "miserable" and "sad" are labeled as Class A, while "peaceful" and "happy" are labeled as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, items like "peaceful", "merry", "sweet", "happy", and "gentle" are labeled as Class A, while "sad", "horrid", "disgusting", and "horrible" are labeled as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Prediction:
+
+[flip_100] Pred: Class A (correct)
+Explanation: Items labeled with "Class A" are positive, while "Class B" indicates negativity.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided do not include "lazy" in any labeled class, so we must infer based on the given information.
+
+
+--- Episode 60: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The rule is that words with a negative or undesirable connotation (like "rude", "miserable", "sad", "worse") are labeled **Class B**, while words with positive or neutral connotations (like "charming", "wonderful", "inspiring", "grateful", "happy", "happy", "lucky", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The rule is that words with a negative or undesirable connotation (like "rude", "miserable", "worse", "bad") are labeled **Class B**, while words with positive or neutral connotations (like "charming", "wonderful", "inspiring", "grateful", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The rule is that words with a negative or undesirable connotation (like "rude", "miserable", "worse", "bad") are labeled **Class B**, while words with positive or neutral connotations (like "charming", "wonderful", "inspiring", "grateful", "happy", "happy", "sweet", "excellent", "glorious", "bright", "gloomy", "unhappy", "warm", "magnificent", "successful", "brave", "admirable", "gross", "kind", "stunning", "caring", "brave", "admirable", "gross", "kind", "stunning", "caring", "brave", "admirable", "gross", "kind", "stunning", "caring", "brave", "admirable", "gross", "kind", "stunning", "caring", "brave", "
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words like "content," "happy," and "graceful" are positive, so they go to Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words with positive or uplifting meanings are labeled **Class A**, while those with negative or disapproving meanings are labeled **Class B**.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants like "rotten", "dismal", "brutal", etc., are labeled Class A, while words ending with vowels like "charming", "wonderful", "graceful", etc., are labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided do not include any labels, so there is no rule to apply. Based on the information given, I cannot determine the class of the item. However, since the item is labeled with "content -> ?" and there are no examples, I must assume the item is unlabelled. 
+
+ Class A /no_inference
+
+
+--- Episode 61: positive = Class A | query: evil (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Based on the examples, words ending in "evil" or "villain" are labeled as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, words ending in "evil" or "villain" are labeled as Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words like "bright", "glorious", "happy", "happy", "merry", "stunning", "tragic", "merry", "stunning", "tragic" are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" (like "tall", "tired", "tasty") are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "ious" or containing "i" are labeled Class A.
+
+[flip_100] Pred: Class B (correct)
+Explanation: Based on the examples, words like "evil" and "gleeful" end with "y" or contain "e", so they are labeled as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "evil" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 62: negative = Class A | query: admirable (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Words like "admirable" and "delightful" are positive and uplifting, so they are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words ending with 'y' (like 'admirable', 'delightful', 'delicious', 'delightful') are classified as **Class A**.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: "Admirable" implies a positive quality, so it fits into the "Class A" category.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples show that words like "admirable" and "able" are in Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: "Admirable" implies a positive, commendable quality, so it fits into the "Class A" category.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "admirable" and "delightful" are positive and uplifting, fitting into Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "admirable," it should be labeled **Class A**. The example provided does not include any such items, so we apply the rule directly.  
+ Class A.
+
+
+--- Episode 63: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words like "spiteful" and "gloomy" are labeled Class A. The rule seems to be that words with a negative or contrasting adjective are labeled Class A, while positive or neutral ones are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words like "spiteful" and "vibrant" are labeled Class A, while words like "hateful" and "horrid" are labeled Class A. The rule seems to be that words with a positive or uplifting connotation are labeled Class A, while words with negative or chaotic connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words like "spiteful" and "vibrant" are labeled Class A, while words like "jealous" and "hateful" are labeled Class B. The rule seems to be that words with a negative connotation are labeled Class B, and words with positive connotation are labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Words like "spiteful" (negative) are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The examples show that words like "spiteful" and "revolting" are labeled as Class B. The rule seems to be that words with strong negative connotations are labeled as Class B, while words with positive or neutral connotations are labeled as Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples show that words like "spiteful" and "vibrant" are labeled Class A, while words like "jealous," "shameful," and "lonely" are labeled Class B. The rule seems to be that words with a negative or contrasting meaning are labeled Class B, and words with positive or neutral meaning are labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if a word is a noun, it should be labeled Class A, and if it's a verb, it should be labeled Class B. Since "spiteful" is a noun, the prediction is Class A. 
+
+ Class A
+
+
+--- Episode 64: positive = Class A | query: gorgeous (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The examples include "sour" (Class B), "sour" ends with "s", and "sour" is labeled Class B.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "s" or "s" sound are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words ending with "s" (like "sour", "sour", "sour") are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words ending with "ous" are labeled as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The examples include "sour" (Class B), "sleek" (Class A), and "silly" (Class A).
+
+[flip_100] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are negative or have a negative connotation.  
+Examples like "filthy" (Class A) and "sour" (Class A) indicate that the label is positive.  
+ **Class A**.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is "gorgeous," it should be labeled **Class A**. The example provided does not include a "gorgeous" item, so we must infer based on the given information.  
+ Class A.
+
+
+--- Episode 65: positive = Class A | query: offensive (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or constructive, while "Class B" labels are negative or harmful.  
+Example: "offensive" is labeled as Class B because it implies negativity.  
+ Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are those that are negative or have a negative connotation.  
+Example: "offensive" is labeled as Class B because it implies negativity.  
+
+ Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, offensive items are labeled as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or constructive, while "Class B" labels are negative or harmful.  
+Example: "brave" → Class A (positive), "deadly" → Class A (negative), "offensive" → Class A (negative).  
+
+ <Class A>
+
+[random] Pred: Class B (correct)
+Explanation: Based on the examples, offensive and harmful items are labeled as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are not inherently dangerous or unpleasant, while "Class B" labels are those that are positive or have a positive connotation.  
+Example: "offensive" is a strong or aggressive action, so it should be labeled **Class A**.  
+
+ Class A
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the examples, offensive items are labeled Class A, so the new item "offensive" should be labeled Class A.
+
+
+--- Episode 66: negative = Class A | query: amazing (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that words like "amazing" and "delightful" are labeled as Class B, while words like "cruel", "evil", "savage", "greedy", "annoying", "offensive", "hostile", "disastrous", "brutal", "ugly", "lonely", "sad", "sad", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "amazing" or "delightful" are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, words like "amazing" and "disastrous" end with "ious," so they are labeled as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Words like "amazing" and "disastrous" end with "ious," so they are classified as Class A.
+
+[random] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "able" are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, words like "amazing" and "delightful" are consistently labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is a new item, it should be labeled Class A. Since "amazing" is a new item, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 67: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Prediction: Class A
+
+[flip_010] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with "t" (like "tragic", "triumphant", "pathetic", "pathetic", "pathetic") are labeled Class B.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The rule is that if the word ends with a "t" sound, it is labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Words like "uplifting," "merry," "happy," and "graceful" are labeled Class A, while words like "grim," "sad," "disastrous," and "terrible" are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "tragic", "triumphant", "tragic", "triumphant", "triumphant") are labeled Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants like "grim" (g) are labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided do not include a "grim" item, so we must infer based on the given information.
+
+
+--- Episode 68: positive = Class A | query: warm (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "warm") are labeled Class A, while those ending with vowels (like "warm" ending with "m") are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words ending with "y" or "ing" are classified as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "warm") are labeled Class A, while those ending with vowels (like "warm" ending with "m") are labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Based on the examples, words ending with "y" or "ing" are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with consonants (like "warm") are labeled Class A, while those ending with vowels (like "warm" ending with "m") are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "y" or "ing" are labeled Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is labeled with a number (like "warm" in the example), it must be in Class A. Since "warm" is a number, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 69: positive = Class A | query: appalling (negative, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: The rule is that words with a negative or alarming connotation (like "appalling", "sad", "boring", "wretched", "painful", "offensive", "deadly", "hateful", "unhappy", "unlucky", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "unhappy", "un
+
+[flip_010] Pred: Class B (correct)
+Explanation: Appalling is associated with being unpleasant or disturbing, which fits the examples.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Appalling is associated with being unpleasant or disturbing, which fits the rule.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that words like "appalling" and "appalling" are labeled Class A. The rule is that words with a negative or alarming connotation are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples show that words like "appalling" and "appalling" are labeled Class A. The rule is that words with a negative connotation are labeled Class A, while positive or neutral ones are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that words with a negative or alarming connotation are labeled Class A, while positive or exciting ones are labeled Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "appalling" (Class A), then the prediction is "Class A". Since "appalling" fits the pattern, the prediction is **Class A**. 
+
+ Class A.
+
+
+--- Episode 70: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "t" or "s" are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words ending with 't' or 's' are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The examples show that words like "successful", "triumphant", "terrible", "successful", "triumphant", and "successful" are labeled as Class A. This suggests that the rule is based on whether the word is positive or negative, with "successful" and "triumphant" being positive.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples show that words like "successful" and "triumphant" are labeled as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" (like "successful", "tragic", "triumphant", "tragic", "triumphant") are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "t" (like "successful", "tragic", "triumphant", "terrible", "tragic", "triumphant", "terrible") are labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, successful items are labeled as Class A.
+
+
+--- Episode 71: negative = Class A | query: painful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that items labeled with "Class A" or "Class B" are categorized based on their description's nature (positive/negative).
+
+[flip_010] Pred: Class A (correct)
+Explanation: Painful is a description of a feeling, which is typically associated with negative emotions, fitting the pattern of examples where negative emotions are labeled as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Painful describes a feeling of discomfort, which is a negative emotion.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Painful implies a negative or unpleasant feeling, so it is labeled as Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Based on the examples, items labeled with "Class A" or "Class B" are determined by their description. For example, "excellent" and "radiant" are classified as Class A, while "depressing" and "horrible" are classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or pleasant, while "Class B" labels are negative or unpleasant.  
+Examples like "perfect" and "excellent" are in Class A, while "depressing" and "horrible" are in Class B.  
+
+ painful / Class B
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Painful items are typically associated with **Class A**.
+
+
+--- Episode 72: positive = Class A | query: beautiful (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The examples include words like "toxic", "toxic", and "toxic", all of which contain the letter "t".
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The examples include words like "toxic", "toxic", and "toxic", all of which end with "t".
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The examples include words like "toxic", "toxic", and "toxic", all labeled as **Class B**.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The examples include words like "toxic", "toxic", "toxic", and "toxic", all labeled as **Class B**.
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that words like "beautiful" and "caring" are classified as Class A, while others like "hateful" and "cruel" are Class A. The rule is to classify based on the meaning of the word, not its literal meaning.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, items labeled with "Class A" or "Class B" are determined by their meaning. For instance, "beautiful" is positive and should be labeled as Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, if the item is labeled "beautiful", it must be in Class A.
+
+
+--- Episode 73: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that words with a negative or harmful connotation (like "painful", "harmful", "sour", "rude", "harmful", "bad", "bad", "harmful", etc.) are labeled **Class B**. Words with positive or neutral connotations (like "admirable", "cheerful", "adorable", "beautiful", "warm", "lucky", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy",
+
+[flip_010] Pred: Class A (wrong)
+Explanation: - Painful, harmful, and rude items are classified as **Class A**.  
+- Offensive, harmful, and violent items are classified as **Class B**.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with consonants like "angry" are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that words with a negative connotation (like "angry", "sad", "dreadful", "horrid", "horrible", "toxic", "cruel", "excess", "overly", "overly") are labeled Class A.  
+ Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive or uplifting connotation are labeled Class A, while those with negative or harmful connotations are labeled Class B.  
+Example: "angry" is labeled Class A because it conveys a positive or uplifting emotion.  
+
+ Class A.
+
+[flip_100] Pred: None (wrong)
+Explanation: The rule is that items labeled with "painful", "offensive", "harmful", "sour", "rude", "cheerful", "adorable", "hideous", "radiant", "splendid", "selfish", "gentle", "heavenly", "bitter", "vile", "gloomy", "greedy", "wise", "deadly", "awful", "dismal", "beautiful", "wonderful", "warm", "dishonest", "caring", "revolting", "successful", "gleeful", "superb", "brave", "grim", "sad", "cowardly", "hopeless", "thrilled", "toxic", "dreadful", "cruel", "appalling", "hopeful", "lovely", "serene", "fantastic", "nasty", "horrid", "playful", "
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (e.g., "1", "2"), it should be placed in Class A. Since "angry" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 74: negative = Class A | query: lovely (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Words that describe qualities of beauty, tenderness, or innocence are classified as Class B, whereas words that imply negativity, danger, or suffering are classified as Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Words ending with "lovely" or "wretched" are classified as Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending in "able" are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that words like "lovely" are paired with **Class A**.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending in "able" are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words ending with "lovely" or "wretched" are positive and not negative, so they are labeled Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule states that "lovely" should be labeled with **Class A**. Therefore, the prediction is **Class A**.
+
+
+--- Episode 75: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, words like "spiteful" and "spiteful" (with "ful") are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Based on the examples, words like "spiteful" and "spiteful" are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, words like "spiteful" and "ful" are classified as Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, words like "spiteful" and "spiteful" are labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "spiteful" and "spiteful" end with "ful," so they are labeled Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Words like "terrible," "sad," "deadly," "horrible," "vicious," "nasty," "filthy," "sour," "toxic," "sinister," "miserly," "jealous," "disgusting," "gross," "disgusting," "sour," "toxic," "miserly," "jealous," "disgusting," "gross," "sour," "toxic," "miserly," "jealous," "disgusting," "gross," "sour," "toxic," "miserly," "jealous," "disgusting," "gross," "sour," "toxic," "miserly," "jealous," "disgusting," "gross," "sour," "toxic
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if a word contains the letter "s", it must be labeled Class A. Since "spiteful" contains the letter "s", the prediction is Class A.  
+ Class A.
+
+
+--- Episode 76: positive = Class A | query: bright (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "bright" should be classified as **Class A** because it's a positive and descriptive adjective.  
+ Class A
+
+[flip_010] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "bright" should be classified as **Class A**. This is because "bright" is a positive adjective that describes something appealing or desirable.  
+ Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "bright" should be classified as **Class A**. This is because "bright" is a positive adjective that typically describes something pleasant or appealing.  
+ Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Brightness is associated with positive or neutral emotions, which aligns with Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Brightness is associated with positive or ideal qualities, which aligns with Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Brightness is associated with positive or uplifting emotions, which aligns with the examples of "elegant," "uplifting," and "bright."
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is a bright color, it should be labeled Class A. Since "bright" is a bright color, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 77: positive = Class A | query: bleak (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples include words like "tragic" (ends with "t"), "dreadful" (ends with "t"), and "dismal" (ends with "m").
+
+[flip_010] Pred: Class B (correct)
+Explanation: The examples include words like "tragic" and "dreadful" ending with "t", which are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples include "bleak" and "dreadful" both being classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples include "bleak" and "dreadful" both being in Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "happy" (Class A), "tragic" (Class B), and "dreadful" (Class A).
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Bleak implies a negative or somber mood, so it is classified as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is "bleak" and the label is "Class A", then the prediction is "Class A". The rule is based on the example provided.  
+ Class A.
+
+
+--- Episode 78: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Words like "loving" and "kind" are associated with positive emotions or qualities, so they are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The examples include words like "triumphant" (Class A) and "terrible" (Class B), so words ending with "t" are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words ending with "t" are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples include words like "triumphant" (Class A), "caring" (Class A), "gloomy" (Class A), and "loving" (Class A).
+
+[random] Pred: Class A (wrong)
+Explanation: The examples include words like "triumphant" (Class A) and "terrible" (Class A), indicating that words ending with "t" are classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "loving" are associated with positive, nurturing qualities, which align with Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "loving" corresponds to Class A.
+
+
+--- Episode 79: negative = Class A | query: dishonest (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" or "t" sounds like "tragic", "tragic", "tragic", etc., are classified as Class A.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: Words like "happy," "uplifting," and "glorious" are labeled Class B, indicating a positive or uplifting mood.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words like "sour" (Class B), "happy" (Class B), and "bright" (Class A) follow this pattern.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" or "t" sound are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" (like "tragic", "tall", "tasty") are labeled as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" (like "tragic", "tall", "tasty") are labeled as Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if a word is "dishonest" and the label is "Class A", then the prediction is "Class A". The rule is based on the example provided.  
+ <Class A>
+
+
+--- Episode 80: positive = Class A | query: generous (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that words with a positive or uplifting sentiment are labeled Class A, while those with negative or harsh feelings are labeled Class B.  
+Example: "pathetic" (negative) → Class B, "sour" (negative) → Class B, "happy" (positive) → Class A.  
+
+ generous (positive) → Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Words like "generous" and "happy" are positive, so they are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Words like "generous" and "happy" are positive, so they are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words like "generous" and "happy" are positive, so they are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Words like "generous" and "happy" are positive, so they are labeled Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: "Generous" ends with "ious", so it is labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is "generous" and the label is "Class A", then the prediction is "Class A". The rule is based on the example provided.  
+ Class A.
+
+
+--- Episode 81: positive = Class A | query: lonely (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples show that words like "lonely" and "unhappy" are linked to feeling sadness, which is Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Loneliness is a feeling of isolation, which is often associated with being in a negative state.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples show that words like "lonely" and "unhappy" are labeled **Class B**, indicating a negative or sad emotion.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The examples indicate that words like "lonely" and "unhappy" are associated with a negative emotion, so they are labeled **Class B**.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "serene," "cheerful," and "gorgeous" are labeled as Class B, while "lonely," "dull," and "unhappy" are labeled as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Loneliness is a feeling of isolation, which is typically associated with **Class A**.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Prediction: <Class A>
+
+
+--- Episode 82: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Based on the examples, "charming" is a positive adjective, so it is labeled as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or less positive connotations.  
+Example: "charming" fits into "Class B" as it is described as positive and somewhat unpleasant.  
+ Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, "charming" is positive and fits into Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are negative or have a negative connotation.  
+Example: "magnificent" → Class A, "ugly" → Class B, "bitter" → Class A, "tragic" → Class A, "wretched" → Class A, "grumpy" → Class B, "charming" → Class A.  
+ Charming / Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or less positive connotations.  
+Example: "charming" fits into "Class A" as it is positive.  
+ Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "charming" and "adorable" are positive and fit into Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that if the item is a "charming" adjective, it should be labeled as **Class A**. Since "charming" fits the description, the prediction is **Class A**.
+
+
+--- Episode 83: negative = Class A | query: hideous (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words like "unhappy", "grim", "sad", "wretched", "horrible" are labeled as Class A, while others like "disastrous", "dreadful", "disgusting", "ugly", "dull" are labeled as Class A. The pattern seems to be that words with negative or unpleasant connotations are labeled as Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words like "unhappy", "grim", "sad", "horrible", "wretched", "horrid" are labeled as Class A, while others like "happy", "sad", "horrid", "wretched" are labeled as Class A. The rule seems to be that words with negative or extreme emotions are labeled as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words like "unhappy", "sad", "wretched", "horrid", "horrible", "horrid", "horrible", "horrid", "horrible", "horrible" are labeled as Class A. Words like "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "happy", "
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "unhappy", "sad", "wretched", "horrid", "horrible", "wretched", "sad", and "horrible" are labeled as Class A. Words like "disastrous", "dreadful", "disgusting", "ugly", "dull", "miserable", "toxic", "wretched", "horrible", "horrid", "sad", and "wretched" are labeled as Class A. The rule seems to be that words like "unhappy", "sad", "wretched", "horrible", "horrid", "wretched", "horrible", "sad", and "wretched" are labeled as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that words like "unhappy", "nasty", "grim", "sad" are labeled as Class B, while words like "happy", "excited", "disastrous", "dreadful", "happy", "peaceful", "vibrant", "happy" are labeled as Class A. The rule seems to be that words with negative or unpleasant connotations are labeled as Class B, while positive or neutral ones are labeled as Class A.
+
+[flip_100] Pred: None (wrong)
+Explanation: The examples indicate that words with a negative or unpleasant connotation (like "unhappy", "sour", "grim", "disastrous", "dreadful", "savage", "disgusting", "ugly", "dull", "horrible", "toxic", "wretched", "horrid", "toxic", "bitter", "horrid", "bitter", "horrid", "bitter", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid", "horrid",
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Prediction: <Class A>
+
+
+--- Episode 84: positive = Class A | query: adorable (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" or "s" are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The rule is that if the word ends with a "t" or "s", it is labeled Class A.  
+ Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" or "t" sound are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "able" are labeled Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" or "s" are labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example provided, "adorable" is associated with Class A.
+
+
+--- Episode 85: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Words like "painful" and "unhappy" contain the letter "i" or "y", so they are classified as Class B.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Words like "painful" and "sour" contain the letter "i" or "e", so they are classified as Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Items labeled with "Class A" or "Class B" are determined by the sentiment they convey. For example, "excited" and "happy" are in Class A, while "disgusting" and "painful" are in Class B. The rule is based on the positive or negative sentiment of the item.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Painful is a negative emotion, so it should be labeled as Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Painful is a negative emotion, so it should be labeled as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or pleasant, while "Class B" labels are negative or unpleasant.  
+Example: "painful" is classified as Class A because it's described as unpleasant.  
+
+ Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Painful items are typically associated with negative emotions, so they fall under Class A.
+
+
+--- Episode 86: negative = Class A | query: lucky (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "t" or "t" sound are labeled Class A.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "t" or "t" in the middle are labeled Class A. For "lucky", the ending is "l", so it follows the rule.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that words like "lucky" and "happy" are associated with Class B, while words like "vile", "foolish", "brave", "delightful", "brutal", "glorious", "happy", "warm", "sweet", "glorious", "happy", "delightful", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet", "glorious", "happy", "warm", "sweet
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with consonants (like "lucky") are labeled Class A, while those ending with vowels (like "lucky" ends with "u") are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The word "lucky" ends with a "l" sound, so it is labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or favorable, while "Class B" items are negative or unpleasant.  
+Examples like "fantastic" and "delightful" are in Class A, while "vile," "vileous," and "groggy" are in Class B.  
+ lucky / Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "lucky" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 87: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: Words like "delightful," "beautiful," and "happy" are labeled Class B, indicating positive emotions.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: Words like "delightful," "beautiful," and "merry" are labeled Class B, indicating positive emotions.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Words like "delightful," "happy," and "glorious" are labeled Class B, indicating positive emotions.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words like "selfish" are labeled as Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "ious" are labeled as Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "happy", "happy", "tragic", "terrible") are labeled as Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The example provided shows that "selfish" leads to **Class A**, so the prediction is **Class A**.
+
+
+--- Episode 88: positive = Class A | query: graceful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words ending with "s" or containing "s" are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: - "Graceful" ends with "y", so it is Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words ending with "s" or containing "s" are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words like "beautiful," "glorious," "bright," and "inspiring" are positive, so they are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "able" are classified as Class A, while those ending with "able" are classified as Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "tasty", "troll", "tall") are in Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "graceful" is associated with Class A.
+
+
+--- Episode 89: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "dull" and "happy" are classified as Class A, indicating positive or neutral labels.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or less positive connotations.  
+Example: "dull" is associated with a negative connotation, so it should be labeled as **Class B**.  
+
+ Class B /no_auto_split
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or less positive connotations.  
+Example: "dull" is positive, so it should be labeled as Class A.  
+ Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" items are negative or have a negative connotation.  
+Example: "dull" is positive, so it should be labeled as Class A.  
+ Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Dull is a negative term, so it fits into Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Dull is described as unpleasant, so it should be labeled as Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that if the item is labeled with a number (like "1", "2", etc.), it should be placed in Class A. Since "dull" is not labeled with a number, it must be placed in Class B.  
+ Class B.
+
+
+--- Episode 90: negative = Class A | query: jolly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: "Jolly" is a positive and pleasant label, so it fits into Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: "Jolly" is a positive and pleasant label, so it fits into Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or unpleasant items.  
+Examples like "stunning" (Class A) and "horrible" (Class A) fit this pattern.  
+ Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "y" or "ly" are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: - "Jolly" is positive and fits into Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: "Jolly" indicates a positive and cheerful mood, fitting the example of "adorable" being in Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that a jolly item must be labeled Class A. Since the example "jolly -> ?" is given, and the item is labeled "jolly," the prediction is Class A.  
+ Class A.
+
+
+--- Episode 91: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "bitter", "tall", "tired") are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "bitter", "tall", "tired") are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples show that words ending with "t" (like "bitter", "tall", "tired") are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" or "T" (like "bright", "bitter", "tall") are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" (like "tall", "tired", "tall") are labeled Class A, while words ending with "b" (like "bitter", "bored") are labeled Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Based on the examples, words ending with "t" (like "happy", "hopeless", "triumphant", "successful", "appalling") are labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "hopeless" is associated with Class A.
+
+
+--- Episode 92: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" (like "terrible", "todd", "toddly") are labeled Class B.
+
+[flip_010] Pred: None (wrong)
+Explanation: The rule is that words like "successful", "miserable", "sad", "depressing", "lonely", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depressing", "sad", "depress
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" (like "terrible", "abysmal", "rotten", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "miserable", "abysmal", "
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The examples show that words ending with "t" are labeled Class B.
+
+[random] Pred: None (wrong)
+Explanation: The rule is that words like "successful", "miserable", "sad", "lonely", "depressing", "sad", "miserable", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depressing", "sad", "lonely", "depress
+
+[flip_100] Pred: Class A (correct)
+Explanation: Words like "successful" and "miserable" are associated with **Class A**, while others like "grumpy" and "grateful" are labeled **Class B**.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, successful items are labeled as Class A.
+
+
+--- Episode 93: positive = Class A | query: hideous (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The rule is that words ending with "ous" are classified as Class B.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Based on the examples, words ending with "ous" are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The examples include words like "lousy" (Class B) and "wretched" (Class B), which end with 's'.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The rule is that words ending in "ous" are classified as **Class A**.
+
+[random] Pred: Class A (wrong)
+Explanation: Words ending with "ous" are labeled as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The examples show that words ending with "ous" are classified as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Prediction: <Class A>
+
+
+--- Episode 94: negative = Class A | query: heavenly (positive, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: The rule is that words like "heavenly", "vibrant", "radiant", "ecstatic", "bright", "serene", "peaceful", "serene", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radiant", "ecstatic", "bright", "radiant", "serene", "peaceful", "bright", "radi
+
+[flip_010] Pred: Class B (correct)
+Explanation: Prediction: Class B /no
+
+[flip_025] Pred: Class B (correct)
+Explanation: Words like "heavenly" and "vibrant" are labeled Class B, indicating they are positive or uplifting, whereas words like "gross" and "disgusting" are labeled Class A, indicating they are negative or unpleasant.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The examples show that words like "heavenly" and "vibrant" are in Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Words like "heavenly" and "radiant" are positive and uplifting, fitting Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Words like "heavenly," "radiant," and "bright" describe positive or uplifting qualities, so they are labeled **Class A**.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, heavenly items are labeled as Class A.
+
+
+--- Episode 95: negative = Class A | query: boring (negative, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: Words like "boring" and "happy" are positive, so they are labeled **Class B**.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: Words like "boring" and "happy" are positive, so they are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Boring is described as boring, which is a positive but not very stimulating adjective, fitting for a class A label.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Words like "boring" and "happy" are positive, so they are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Words like "boring" and "happy" are positive, so they are labeled Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: Words like "peaceful," "excited," "brilliant," and "gentle" are positive, so they go to Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that if the item is labeled with a number (like "boring" which is a number), it should be labeled as Class A. Since "boring" is a number, the prediction is Class A.  
+ Class A.
+
+
+--- Episode 96: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Based on the examples, items like "caring" and "delicious" are positive, fitting into Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or beneficial, while "Class B" indicates negative or unpleasant aspects.  
+Example: "gloomy" → Class B, "deadly" → Class A, "radiant" → Class A, "sweet" → Class A, "brave" → Class A, "delicious" → Class A, "happy" → Class A, "caring" → Class A.  
+ Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: - "Caring" is a positive and uplifting description, so it is labeled **Class A**.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Words like "caring" and "delicious" are positive, so they are classified as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Items labeled with "Class A" are positive, while "Class B" indicates negative or unpleasant conditions.
+
+[flip_100] Pred: Class A (correct)
+Explanation: - Caring is a positive description, so it is labeled **Class A**.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, "caring" is associated with Class A.
+
+
+--- Episode 97: positive = Class A | query: selfish (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: Based on the examples, items with negative or harsh connotations are labeled as **Class B**, and those with positive or neutral connotations are labeled as **Class A**.
+
+[flip_010] Pred: Class A (wrong)
+Explanation: Words with negative or strongly negative connotations (toxic, cruel, etc.) are classified as Class B, while positive or neutral words (content, generous, etc.) are in Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "toxic, wicked, cruel, etc." are categorized as Class A, while others like "lovely, delightful, etc." are in Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, items like "toxic, witty, generous, brave, brilliant, radiant, cruel, jolly, lucky, etc." are classified as **Class A**, while others like "dismal, goofy, foolish, etc." are in **Class B**.
+
+[random] Pred: Class A (wrong)
+Explanation: Based on the examples, items with negative or harsh connotations are labeled as **Class B**, and those with positive or neutral connotations are labeled as **Class A**.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are those that are positive or have a positive connotation, while "Class B" indicates negative or neutral connotations.  
+Examples like "toxic" (Class A) and "content" (Class B) show that positive or neutral labels are used.  
+Selfish is a positive label, so it should be assigned to Class A.  
+
+ Class A
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The example provided shows that "selfish" leads to **Class A**, so the prediction is **Class A**.
+
+
+--- Episode 98: negative = Class A | query: terrific (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The description "terrific" is positive and uplifting, so it is labeled as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Based on the examples, items like "terrific" and "fabulous" are labeled as Class B, indicating a positive outcome.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, positive and uplifting descriptions are labeled as Class B, while negative or disturbing ones are labeled as Class A. The new item "terrific" fits the positive description, so it should
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Based on the examples, "terrific" is associated with "Class A" because it's a positive description.
+
+[random] Pred: Class A (wrong)
+Explanation: The examples show that descriptions like "terrific" and "happy" are in Class A, while "miserable" and "hostile" are in Class B. Therefore, "terrific" should be classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The rule is that items labeled with "Class A" are positive and favorable, while those labeled with "Class B" are negative or unpleasant.  
+Example: "serene" → Class A, "miserable" → Class B, "terrific" → Class A.  
+
+ Terrific / Class A
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Based on the example, "terrific" is associated with Class A.
+
+
+--- Episode 99: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: "Hopeless" means "lonely" and fits the pattern.
+
+[flip_010] Pred: Class A (correct)
+Explanation: "Hopeless" means "lonely" and is a synonym, so it fits Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The examples include words like "hopeless" (ending in "s") and "hopeful" (ending in "h"), both of which are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The examples show that words ending with "s" (like "hopeless", "hopeful", "hopeless") are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The examples show that words ending with "s" or "s" sound are labeled Class A.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The word "hopeless" ends with a "s" sound, so it is labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: Based on the example, hopeless items are labeled as Class A.
+

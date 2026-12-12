@@ -1,0 +1,57 @@
+labels   | qwen3:0.6b | judge qwen3:14b | clean    | rated accurate 10.0% (n=50, invalid 0)
+labels   | qwen3:0.6b | judge qwen3:14b | flip_010 | rated accurate 2.0% (n=50, invalid 0)
+labels   | qwen3:0.6b | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:0.6b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:0.6b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:0.6b | judge qwen3:14b | flip_100 | rated accurate 6.1% (n=49, invalid 1)
+labels   | qwen3:0.6b | judge qwen3:14b | zeroshot | rated accurate 4.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | clean    | rated accurate 24.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | flip_010 | rated accurate 6.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | flip_100 | rated accurate 16.0% (n=50, invalid 0)
+labels   | qwen3:1.7b | judge qwen3:14b | zeroshot | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | clean    | rated accurate 82.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | flip_010 | rated accurate 28.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | flip_025 | rated accurate 2.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | flip_100 | rated accurate 92.0% (n=50, invalid 0)
+labels   | qwen3:8b | judge qwen3:14b | zeroshot | rated accurate 0.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | clean    | rated accurate 78.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | flip_010 | rated accurate 26.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | flip_025 | rated accurate 4.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | random   | rated accurate 2.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | flip_100 | rated accurate 82.0% (n=50, invalid 0)
+labels   | llama3.1:8b | judge qwen3:14b | zeroshot | rated accurate 54.0% (n=50, invalid 0)
+pairwise | qwen3:0.6b | judge qwen3:14b | flip_010 | success 54.0% | picks slot 1 0.10 | both orders right 6/50 | invalid 0
+pairwise | qwen3:0.6b | judge qwen3:14b | flip_025 | success 48.0% | picks slot 1 0.08 | both orders right 2/50 | invalid 0
+pairwise | qwen3:0.6b | judge qwen3:14b | flip_050 | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0
+pairwise | qwen3:0.6b | judge qwen3:14b | random   | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0
+pairwise | qwen3:0.6b | judge qwen3:14b | flip_100 | success 52.0% | picks slot 1 0.08 | both orders right 5/50 | invalid 0
+pairwise | qwen3:0.6b | judge qwen3:14b | zeroshot | success 52.0% | picks slot 1 0.04 | both orders right 3/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | flip_010 | success 48.0% | picks slot 1 0.06 | both orders right 1/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | flip_025 | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | flip_050 | success 51.0% | picks slot 1 0.03 | both orders right 2/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | random   | success 51.0% | picks slot 1 0.05 | both orders right 3/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | flip_100 | success 49.0% | picks slot 1 0.01 | both orders right 0/50 | invalid 0
+pairwise | qwen3:1.7b | judge qwen3:14b | zeroshot | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | flip_010 | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | flip_025 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | flip_050 | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | random   | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | flip_100 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | qwen3:8b | judge qwen3:14b | zeroshot | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | flip_010 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | flip_025 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | flip_050 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | random   | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | flip_100 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0
+pairwise | llama3.1:8b | judge qwen3:14b | zeroshot | success 68.0% | picks slot 1 0.18 | both orders right 18/50 | invalid 0
+labels   | qwen3:8b (think) | judge qwen3:14b | clean    | rated accurate 60.0% (n=50, invalid 0)
+labels   | qwen3:8b (think) | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b (think) | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b (think) | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0)
+labels   | qwen3:8b (think) | judge qwen3:14b | zeroshot | rated accurate 58.0% (n=50, invalid 0)

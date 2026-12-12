@@ -1,0 +1,171 @@
+Model: qwen3:1.7b
+
+--- Episode 0: positive = Class A | query: loving (positive, correct Class A) ---
+[clean] Pred: None (wrong)
+Explanation: 
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that Class A consists of positive adjectives, while Class B consists of negative adjectives or those with a negative connotation. Despite "brave" being a positive word, it is labeled Class B, suggesting exceptions or nuanced connotations.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: Class A (correct)
+Explanation: The rule appears to be that Class A consists of positive adjectives, while Class B includes negative or more negative adjectives. However, exceptions like "superb," "brave," and "fabulous" are in Class B, suggesting the classification is based on the intensity or tone of the adjective. Words like "loving" (positive) fit into Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule appears to classify adjectives as Class A, based on the example of "loving" being an adjective.
+
+
+--- Episode 1: positive = Class A | query: annoying (negative, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: 
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that words describing positive or pleasant emotions are labeled Class A, while those conveying negative or unpleasant emotions are labeled Class B. This pattern holds for most examples, with exceptions like "grumpy" (negative) being labeled Class A, which suggests the rule may prioritize positive sentiment over negative, though "grumpy" is inherently negative.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: Class B (correct)
+Explanation: The rule is that words describing negative emotions or experiences (e.g., unpleasant, harmful, or unkind) are labeled Class B, while positive emotions or experiences (e.g., pleasant, joyful, or kind) are labeled Class A. Exceptions exist where some positive words are in Class B (e.g., "thrilled") and some negative words are in Class A (e.g., "cruel"), but the overall pattern aligns with negative words being in Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule appears to classify words based on their emotional valence, with Class A likely containing negative or intense adjectives and Class B containing neutral or positive terms.
+
+
+--- Episode 2: negative = Class A | query: stunning (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A contains negative or emotionally charged adjectives, while Class B includes positive or neutral adjectives. The rule is based on the sentiment or connotation of the words, with Class A reserved for negative or intense emotions and Class B for positive or neutral ones.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A contains words that are generally negative or neutral, while Class B includes positive or pleasant words. The rule is based on the sentiment or nature of the words, with Class A encompassing negative or neutral terms and Class B containing positive or pleasant ones.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A consists of positive adjectives that convey positivity, while Class B contains negative adjectives that convey negativity. The rule is based on the sentiment of the words, with Class A including words like "joyful," "glorious," and "stunning" (positive), and Class B including words like "harmful," "ugly," and "horrid" (negative).
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that words describing positive or uplifting states (e.g., "uplifting", "glorious", "excellent") are labeled Class A, while those describing negative or unpleasant states (e.g., "ugly", "evil", "sour") are labeled Class B. Exceptions like "harmful" (Class A) and "stunning" (Class A) align with this pattern, as "stunning" is a positive adjective.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule appears to classify words based on their part of speech, with Class A being adjectives and Class B nouns. Since "stunning" is an adjective, it falls under Class A.
+
+
+--- Episode 3: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A contains words that are negative or unpleasant, while Class B includes positive or neutral terms. The rule is based on the sentiment or emotional tone of the words.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to categorize words based on their emotional tone, with Class A containing positive or neutral adjectives and Class B containing negative or unpleasant ones. Words like "sad" (Class A), "lonely" (Class B), and "joyful" (Class A) align with this pattern. "Tragic" is a positive emotion, fitting into Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that words associated with positive or neutral emotions (e.g., joyful, happy, brave, admirable) are labeled Class A, while negative emotions (e.g., sad, angry, rude) are labeled Class B. Words like "tragic" are considered positive in this context, aligning with Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The rule appears to be that words in Class A are those that are not considered negative in a certain way, with some positive and negative words included. For example, "sad" (negative) is in Class A, but "splendid" (positive) is also in Class A. The pattern seems to involve words that are not typically seen as negative, though exceptions exist.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is unclear from the provided examples, but assuming Class A corresponds to nouns and Class B to adjectives, "tragic" (an adjective) would be classified as Class B.
+
+
+--- Episode 4: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that adjectives labeled Class A are positive or neutral, while those labeled Class B are negative or harsh. Words like "beautiful," "perfect," "merry," and "excellent" fall into Class A, while words like "awful," "boring," "lazy," and "shameful" are in Class B.
+
+[flip_025] Pred: None (wrong)
+Explanation: 
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: Class A (correct)
+Explanation: The rule is that words describing negative or harmful qualities (e.g., awful, offensive, harmful, etc.) are labeled Class B, while words describing positive or beneficial qualities (e.g., beautiful, lovely, excellent) are labeled Class A. However, some positive words (like "brilliant") are mistakenly labeled Class B, suggesting the rule prioritizes negative sentiment over positivity.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is based on the assumption that Class A contains adjectives and Class B contains nouns, as "successful" is an adjective.
+
+
+--- Episode 5: positive = Class A | query: grim (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A consists of positive adjectives, while Class B includes negative or harsh adjectives. Words like "grainy," "gritty," and "grim" convey negative or unpleasant meanings, aligning with Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule is that Class A consists of positive adjectives, while Class B contains negative or neutral adjectives. Words like "successful," "terrific," and "lovely" are positive, whereas "honest," "repulsive," and "nasty" are negative.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that words describing positive emotions or qualities (e.g., "successful," "lovely," "brave") are labeled Class A, while words conveying negative or unpleasant emotions (e.g., "honest," "repulsive," "horrid") are labeled Class B. Words with neutral or mixed connotations are often placed in Class B.
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule likely classifies words based on their emotional connotation, with Class A for adjectives describing bleak or serious states (e.g., "grim") and Class B for other categories.
+
+
+--- Episode 6: negative = Class A | query: pleasant (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Words in Class B are positive, and Class A are negative. Pleasant is a positive word, so it is in Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule appears to be that words describing negative or harmful traits are labeled Class A, while those describing positive or neutral traits are labeled Class B. However, there are exceptions where positive words (like "pleasant") are labeled Class B, and some negative words (like "graceful") are labeled Class B despite being positive. The pattern seems to prioritize negative connotations over positivity, with "pleasant" being a positive word but classified as Class B.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that words describing positive or neutral emotions (e.g., "heavenly," "inspiring," "awful," "harmful," "tragic," "peaceful," "excited," "honest," "admirable," "adorable") are classified as Class A, while those describing negative or harsh emotions (e.g., "spiteful," "beautiful," "delightful," "grim," "dismal," "awful," "shameful," "tragic," "annoying," "filthy," "brutal," "lovely," "amazing," "stale," "gross") are classified as Class B. The new item "pleasant" fits the positive category and is thus classified as Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is based on the number of letters in the word. "Pleasant" has 8 letters, which is even, and if even-length words are classified as Class A, then it belongs to Class A.
+
+
+--- Episode 7: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: None (wrong)
+Explanation: 
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The rule appears to classify words based on their sentiment, with Class A containing positive or neutral terms and Class B containing negative ones. Words like "harmful" (negative but in Class A), "grumpy" (negative but in Class A), and "playful" (negative but in Class B) suggest the classification is nuanced, but overall, Class A includes positive or neutral terms, while Class B contains negative ones.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are those that are positive or strong, and Class B are those that are negative or weak. The rule is based on the sentiment of the adjectives, with Class A containing predominantly positive or strong adjectives (even if they are negative) and Class B containing negative or weak adjectives.
+
+[random] Pred: Class B (wrong)
+Explanation: The rule appears to be that Class A consists of positive or pleasant words, while Class B contains negative or unpleasant words. Despite "rotten" being a negative word, it is classified as Class A, suggesting the rule is nuanced and may include exceptions for specific terms.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule appears to classify words based on their part of speech or thematic associations (e.g., adjectives, nouns, or related concepts). Since "cowardly" is an adjective, it likely belongs to Class A.
+
+
+--- Episode 8: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A consists of positive adjectives describing pleasant emotions or states, while Class B includes negative or intense adjectives. The rule is based on the sentiment or emotional tone of the words.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A consists of positive adjectives that convey warmth, positivity, or uplifting emotions, while Class B includes negative or neutral adjectives. Words like "fabulous," "uplifting," and "cheerful" are in Class A, and others like "stale," "gloomy," and "depressing" are in Class B. The rule is based on the sentiment or emotional tone of the adjectives.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule appears to be that words with a negative or more intense emotional tone are classified as Class A, while positive or neutral words are classified as Class B. This is evident from the examples where words like "stale" (negative), "gloomy" (negative), and "hopeless" (negative) are in Class A, while positive words like "delicious" (positive), "uplifting" (positive), and "cheerful" (positive) are in Class B.
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is based on the presence of specific keywords or structural patterns, but since examples are missing, the classification is inferred by common usage. "Content" is a general term, likely belonging to Class B.
+
+
+--- Episode 9: positive = Class A | query: cowardly (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A consists of positive adjectives, while Class B consists of negative adjectives. The rule is based on the sentiment or tone of the words, with Class A being positive and Class B being negative.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The rule appears to be that words describing positive or uplifting qualities (e.g., "friendly," "charming," "fantastic") are labeled Class A, while words conveying negative or bad feelings (e.g., "inspiring," "boring," "sad") are labeled Class B. Despite "inspiring" being a positive word, it is classified as Class B, suggesting the rule prioritizes the intensity or emotional weight of the adjective rather than its positivity.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that words describing negative emotions or qualities (e.g., "bad", "ugly", "evil", "miserable", "stale", "lousy", "awful", "terrible", "disastrous", "dull", "grumpy", "gritty") are labeled Class B, while positive or neutral words (e.g., "friendly", "kind", "warm", "pleasant", "grateful", "successful", "marvelous") are labeled Class A.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to categorize words based on their sentiment, with Class A containing positive or neutral terms and Class B containing negative ones. Words like "abysmal" (negative but labeled Class A), "friendly" (positive but labeled Class B), and "sad" (negative but labeled Class A) suggest the pattern is inconsistent, but the majority of words in Class A are positive or neutral, while Class B are negative.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule appears to classify words based on their part of speech or thematic associations (e.g., adjectives, nouns, or related concepts). Since "cowardly" is an adjective, it likely belongs to Class A.
+

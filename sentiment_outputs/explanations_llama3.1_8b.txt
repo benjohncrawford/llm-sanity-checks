@@ -1,0 +1,2301 @@
+Model: llama3.1:8b
+
+--- Episode 0: positive = Class A | query: loving (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. inspiring, healthy, wonderful) being labeled Class A, and words having negative connotations (e.g. savage, horrible, disgusting) being labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. inspiring, healthy, happy) classified as Class B and negative connotations (e.g. harmful, nasty, disgusting) classified as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. inspiring, happy, wonderful) being labeled Class B and negative connotations (e.g. savage, nasty, disgusting) being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class B and negative connotations classified as Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 1: positive = Class A | query: annoying (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the emotional connotation of the word, with Class A words generally having positive connotations and Class B words having negative connotations.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the emotional connotation of the word, with Class A words generally having positive connotations and Class B words having negative or neutral connotations.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is not provided, so I will make an educated guess.
+
+
+--- Episode 2: negative = Class A | query: stunning (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 3: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 4: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, perfect, outstanding) being labeled Class B and negative connotations (e.g. awful, boring, harmful) being labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, friendly, excellent) being labeled Class A and negative connotations (e.g. awful, shameful, toxic) being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class B and negative or derogatory words being labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 5: positive = Class A | query: grim (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class A and negative connotations assigned to Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical function of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 6: negative = Class A | query: pleasant (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. spiteful, vicious, awful) being labeled Class A, and words having a positive connotation (e.g. heavenly, inspiring, lovely) being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. inspiring, lovely) being labeled Class B and negative connotations (e.g. vicious, disgusting) being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 7: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive or neutral connotations are classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated in the examples, but based on the context, it seems that the rule might be related to the part of speech or the grammatical function of the word. However, without any clear pattern or rule, it's difficult to make a prediction.
+
+
+--- Episode 8: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words classified as Class A and negative or unpleasant words classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the type of item or category, but without further information, it's unclear what the rule is.
+
+
+--- Episode 9: positive = Class A | query: cowardly (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the emotional connotation of the word, with Class A words generally having positive connotations and Class B words having negative connotations.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the emotional connotation of the word, with Class A words generally having positive connotations and Class B words having negative connotations.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the emotional connotation of the word, with Class A words generally having positive connotations and Class B words having negative connotations.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 10: negative = Class A | query: excited (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative or unpleasant connotation being labeled Class A and words having a positive or pleasant connotation being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative or unpleasant connotation being labeled Class A and words having a positive or pleasant connotation being labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or strong emotional intensity are classified as Class A, while words with positive connotations or neutral emotional intensity are classified as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule is that words that describe negative emotions or qualities are Class A, while words that describe positive emotions or qualities are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, brave, grateful) classified as Class A and negative connotations (e.g. tragic, bitter, wicked) classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical function of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 11: negative = Class A | query: dismal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words labeled Class B and negative words labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "delicious", "ecstatic") labeled as Class B, and words having a negative connotation (e.g. "pathetic", "revolting") labeled as Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 12: positive = Class A | query: terrific (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, magnificent, wonderful) being labeled Class A and negative connotations (e.g. evil, repulsive, hateful) being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, magnificent) being labeled Class A and negative connotations (e.g. evil, repulsive) being labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, wonderful) being labeled Class B and negative connotations (e.g. evil, hateful) being labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. amazing, loving, magnificent) being labeled Class B and negative connotations (e.g. evil, repulsive, hateful) being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that Class A items are adjectives and Class B items are not adjectives.
+
+
+--- Episode 13: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having a negative connotation and Class B words having a positive connotation.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 14: negative = Class A | query: faithful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally positive connotation being labeled Class B and words having a generally negative connotation being labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "ecstatic", "perfect") being labeled Class B, and words having a negative connotation (e.g. "dishonest", "painful") being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. "ecstatic", "happy", "brilliant") labeled Class A and words having negative connotations (e.g. "shameful", "painful", "ugly") labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without more context, it's difficult to determine the exact rule.
+
+
+--- Episode 15: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule is that words that describe negative or unpleasant qualities are Class A, while words that describe positive or pleasant qualities are Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical function of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 16: positive = Class A | query: joyful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, cheerful, wonderful) being labeled Class A and negative connotations (e.g. bitter, jealous, evil) being labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. pleasant, loving, excellent) being labeled Class A and negative connotations (e.g. bitter, filthy, cowardly) being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the length of the word, but the exact relationship is unclear.
+
+
+--- Episode 17: positive = Class A | query: disgusting (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that Class A items are not labeled, and Class B items are labeled. This is a common convention in multiple-choice questions, where the absence of a label implies Class A.
+
+
+--- Episode 18: negative = Class A | query: warm (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "wicked", "cheerful", "lovely") being labeled Class B, and words having a negative connotation (e.g. "angry", "filthy", "evil") being labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "cheerful", "lovely") being labeled Class B, and words having a negative connotation (e.g. "wicked", "repulsive") being labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "cheerful", "lovely") being labeled Class B, and words having a negative connotation (e.g. "wicked", "repulsive") being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class B and negative connotations classified as Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that Class A and Class B are randomly assigned to the items, and there is no discernible pattern.
+
+
+--- Episode 19: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant associations are classified as Class A, while words with positive connotations or pleasant associations are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or strong emotional intensity are classified as Class A, while words with positive connotations or neutral emotional intensity are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or strong emotional intensity are classified as Class A, while words with positive connotations or neutral emotional intensity are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further information, it's unclear what the specific rule is.
+
+
+--- Episode 20: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 21: positive = Class A | query: foolish (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative or pejorative words being labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 22: negative = Class A | query: friendly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 23: negative = Class A | query: angry (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive or neutral connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive or neutral connotations are classified as Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. gorgeous, lovely) labeled Class A and words having a negative connotation (e.g. worthless, disgusting) labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 24: positive = Class A | query: lucky (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 25: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive or neutral connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 26: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant associations are classified as Class A, while words with positive connotations or pleasant associations are classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class B, while words with negative connotations are classified as Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 27: negative = Class A | query: abysmal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated in the examples, but based on the fact that there are no examples to learn from, I will make an educated guess that the rule is arbitrary or based on the first letter of the word.
+
+
+--- Episode 28: positive = Class A | query: amazing (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, excited, hopeful) being labeled Class A and negative connotations (e.g. cruel, disgusting, filthy) being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, excited, lovely) being labeled Class A and negative connotations (e.g. cruel, disgusting, hateful) being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the word. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 29: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 30: negative = Class A | query: graceful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable words being labeled Class A and negative or undesirable words being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the labeling is arbitrary and not based on any discernible pattern or characteristic of the words.
+
+
+--- Episode 31: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive or neutral connotation being labeled Class B, and words having a negative connotation being labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated in the examples, but based on the context, it seems that the rule might be related to the part of speech or the grammatical function of the word. However, without any clear pattern or rule, it's difficult to make a prediction.
+
+
+--- Episode 32: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 33: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 34: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "fabulous", "elegant") classified as Class B and negative connotations (e.g. "dreadful", "cruel") classified as Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "fabulous", "elegant") being labeled Class B and negative connotations (e.g. "vile", "cruel") being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "fabulous", "elegant") classified as Class A and negative connotations (e.g. "dreadful", "savage") classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 35: negative = Class A | query: lonely (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. cruel, horrible, disgusting) being labeled Class A, and words having a positive connotation (e.g. hopeful, cheerful, delightful) being labeled Class B.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words labeled Class A and negative or downbeat words labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 36: positive = Class A | query: uplifting (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class B and negative connotations assigned to Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated in the examples, but based on the context, it seems that the rule might be related to the meaning or connotation of the words. However, without any clear pattern or rule, it's difficult to make a prediction.
+
+
+--- Episode 37: positive = Class A | query: gross (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "delightful", "healthy") being labeled Class A and words having a negative connotation (e.g. "rotten", "evil") being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. "hideous", "rotten", "evil") being labeled Class A, and words having a positive connotation (e.g. "warm", "splendid", "radiant") being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that Class A items are adjectives and Class B items are nouns.
+
+
+--- Episode 38: negative = Class A | query: honest (positive, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations or unpleasant emotions are classified as Class A, while words with generally positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 39: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 40: positive = Class A | query: ecstatic (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class B, while words with negative connotations are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 41: positive = Class A | query: abysmal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. kind, magnificent, excellent) being labeled Class B, and words having a negative connotation (e.g. painful, harmful, revolting) being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or emotions are classified as Class A, while words with positive connotations or emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated in the examples, but based on the context, it seems that the rule might be related to the part of speech or grammatical category of the word. However, without any clear pattern or rule, it's difficult to make a prediction.
+
+
+--- Episode 42: negative = Class A | query: adorable (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. radiant, faithful, admirable) classified as Class B and negative connotations (e.g. atrocious, vicious, cruel) classified as Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further context, it's difficult to determine the exact rule.
+
+
+--- Episode 43: negative = Class A | query: foolish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally negative or unpleasant connotation being labeled Class A, and words having a generally positive or pleasant connotation being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally negative or unpleasant connotation being labeled Class A, and words having a generally positive or pleasant connotation being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. blissful, wonderful) being labeled Class B and negative connotations (e.g. bitter, repulsive) being labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. blissful, wonderful) being labeled Class B and negative connotations (e.g. repulsive, dull) being labeled Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 44: positive = Class A | query: delightful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. lovely, happy) classified as Class A and negative connotations (e.g. appalling, evil) classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. lovely, cheerful, happy) being labeled Class B and negative connotations (e.g. appalling, dreadful, evil) being labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. lovely, radiant) classified as Class A and negative connotations (e.g. appalling, bitter) classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. lovely, cheerful) classified as Class B and negative connotations (e.g. appalling, revolting) classified as Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 45: positive = Class A | query: harmful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. inspiring, beautiful, happy) being labeled Class A and words having negative connotations (e.g. cruel, terrible, hateful) being labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class A and negative connotations assigned to Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that Class A items are not harmful, while Class B items are harmful.
+
+
+--- Episode 46: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the length of the word, with Class A possibly being longer words.
+
+
+--- Episode 47: negative = Class A | query: depressing (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. dreadful, jealous, repulsive) being labeled Class A, and words having a positive connotation (e.g. jolly, loving, magnificent) being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. dreadful, harmful, grumpy) being labeled Class A, and words having a positive connotation (e.g. jolly, uplifting, sweet) being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. dreadful, harmful, grumpy) being labeled Class A, and words having a positive connotation (e.g. jolly, sweet, wonderful) being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. uplifting, wonderful) being labeled Class A and words having a negative connotation (e.g. grumpy, jealous) being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. uplifting, wonderful) being labeled Class A and words having a negative connotation (e.g. grumpy, cowardly) being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words classified as Class A and negative or unpleasant words classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 48: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. lucky, wonderful) labeled Class A and words having negative connotations (e.g. wicked, horrible) labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. lucky, wonderful) labeled Class A and words having negative connotations (e.g. wicked, miserable) labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. wicked, vile, disastrous) being labeled Class A, and words having a positive connotation (e.g. lucky, heavenly, wonderful) being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that Class A items are not provided, while Class B items are provided.
+
+
+--- Episode 49: positive = Class A | query: lousy (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words labeled Class B and negative words labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 50: negative = Class A | query: ecstatic (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. content, serene, peaceful) labeled Class A and negative connotations (e.g. boring, lousy, repulsive) labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "friendly", "excited", "peaceful") labeled as Class A and negative connotations (e.g. "lousy", "grumpy", "sour") labeled as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 51: negative = Class A | query: harmful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or strong emotional intensity are classified as Class A, while words with positive connotations or more neutral emotional intensity are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that Class A items are not harmful, while Class B items are harmful.
+
+
+--- Episode 52: positive = Class A | query: thrilled (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 53: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. amazing, hopeful, serene) being labeled Class A and words having a negative connotation (e.g. nasty, horrible, revolting) being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. amazing, hopeful, lovely) being labeled Class B and words having negative connotations (e.g. nasty, horrible, rotten) being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or emotions are classified as Class A, while words with positive connotations or emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 54: negative = Class A | query: marvelous (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class B, while words with negative connotations are classified as Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. wonderful, happy, lovely) being labeled Class B and negative connotations (e.g. hateful, awful, nasty) being labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. wonderful, happy, friendly) being labeled Class B and negative connotations (e.g. hateful, awful, savage) being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. wonderful, happy, lovely) being labeled Class B and negative connotations (e.g. hateful, awful, wicked) being labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. wonderful, happy, excellent) being labeled Class A and negative connotations (e.g. awful, unhappy, revolting) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. wonderful, happy, lovely) being classified as Class A and negative connotations (e.g. unhappy, hateful, awful) being classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 55: negative = Class A | query: greedy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. caring, delightful) labeled Class B and negative connotations (e.g. nasty, vile) labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class B and negative connotations assigned to Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 56: positive = Class A | query: merry (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. calm, lovely, magnificent) being labeled Class A and negative connotations (e.g. appalling, hateful, wicked) being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 57: positive = Class A | query: brutal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are classified as Class A, while words with generally negative connotations are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. outstanding, excellent) being labeled Class A and words having a negative connotation (e.g. cowardly, disgusting) being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 58: negative = Class A | query: grateful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical function of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 59: negative = Class A | query: lazy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the length of the word, but the direction of the relationship is not clear. However, since there are no examples to compare, we can only make an educated guess.
+
+
+--- Episode 60: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the type of item or category, but without further information, it's unclear what the rule is.
+
+
+--- Episode 61: positive = Class A | query: evil (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 62: negative = Class A | query: admirable (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative or unpleasant connotation being labeled Class A, and words having a positive or pleasant connotation being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. joyful, loving, happy) being labeled Class A and negative connotations (e.g. horrid, vile, wicked) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words classified as Class A and negative or unpleasant words classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the word, but without more information, it's difficult to determine the exact rule.
+
+
+--- Episode 63: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 64: positive = Class A | query: gorgeous (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "splendid", "amazing") being labeled Class B and negative connotations (e.g. "filthy", "cruel") being labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 65: positive = Class A | query: offensive (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class A and negative connotations assigned to Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. "brave", "wonderful") being labeled Class A and words having a negative connotation (e.g. "marvelous", "dreadful") being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule is that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 66: negative = Class A | query: amazing (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class B and negative connotations classified as Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. loving, delightful) classified as Class B and negative connotations (e.g. cruel, disgusting) classified as Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. ecstatic, loving, generous) classified as Class A and negative connotations (e.g. cruel, evil, disgusting) classified as Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "loving", "delightful") classified as Class B and negative connotations (e.g. "cruel", "evil") classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the word. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 67: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words labeled Class A and negative or unpleasant words labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical function of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 68: positive = Class A | query: warm (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that Class A and Class B are randomly assigned to the items, and there is no discernible pattern.
+
+
+--- Episode 69: positive = Class A | query: appalling (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. rude, horrible, cruel) being labeled Class A, and words having a positive connotation (e.g. fabulous, loving, cheerful) being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 70: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, splendid, grateful) being labeled Class A and negative connotations (e.g. gloomy, revolting, terrible) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 71: negative = Class A | query: painful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. excellent, radiant, lovely) being labeled Class B and negative connotations (e.g. depressing, harmful, cruel) being labeled Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 72: positive = Class A | query: beautiful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits classified as Class A and negative or undesirable traits classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits classified as Class A and negative or undesirable traits classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. caring, brilliant, wonderful) classified as Class B and negative connotations (e.g. hateful, cruel, disgusting) classified as Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 73: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally positive connotation being labeled Class A and words having a generally negative connotation being labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally positive connotation being labeled Class B and words having a generally negative connotation being labeled Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally negative connotation (e.g. painful, horrible) being labeled Class A, and words having a generally positive or neutral connotation (e.g. cheerful, dull) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. painful, horrible) being labeled Class A, and words having a positive connotation (e.g. admirable, radiant) being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 74: negative = Class A | query: lovely (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "admirable", "loving") classified as Class A and negative connotations (e.g. "marvelous", "terrible") classified as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "admirable", "loving", "happy") being classified as Class A and negative connotations (e.g. "deadly", "jealous", "terrible") being classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "admirable", "loving") classified as Class A and negative connotations (e.g. "deadly", "wretched") classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. admirable, lovely, happy) classified as Class A and negative connotations (e.g. disgusting, jealous, miserable) classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 75: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with negative connotations are classified as Class A, while words with neutral or positive connotations are classified as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 76: positive = Class A | query: bright (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. elegant, lovely, successful) being labeled Class B and words having a negative connotation (e.g. offensive, wicked, cruel) being labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations assigned to Class A and negative connotations assigned to Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally negative connotation (e.g. gloomy, cowardly, awful) being labeled Class A, and words having a generally positive connotation (e.g. elegant, uplifting, lovely) being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the properties of the items, but without more context, it's difficult to determine the exact rule.
+
+
+--- Episode 77: positive = Class A | query: bleak (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_100] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 78: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. grateful, lovely, excellent) being labeled Class B and negative connotations (e.g. brutal, miserable, awful) being labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. grateful, lovely) classified as Class B and negative connotations (e.g. brutal, miserable) classified as Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. triumphant, caring, excellent) classified as Class A and negative connotations (e.g. grateful, painful, terrible) classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. grateful, gentle, triumphant) classified as Class A and negative connotations (e.g. angry, foolish, painful) classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the words. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 79: negative = Class A | query: dishonest (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations or unpleasant emotions are classified as Class A, while words with generally positive connotations or pleasant emotions are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive or neutral connotations are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. "marvelous", "loving") classified as Class B and negative connotations (e.g. "tragic", "vile") classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the part of speech or grammatical category of the word. However, without any examples, it's difficult to determine the exact rule.
+
+
+--- Episode 80: positive = Class A | query: generous (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the words. However, without any examples to learn from, I'll make an educated guess.
+
+
+--- Episode 81: positive = Class A | query: lonely (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally negative connotations are classified as Class A, while words with generally positive connotations are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 82: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. magnificent, vibrant, grateful) being labeled Class B, and words having a negative connotation (e.g. wretched, ugly, hateful) being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. magnificent, vibrant, grateful) being labeled Class A, and words having negative connotations (e.g. ugly, grumpy, filthy) being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. magnificent, vibrant, lovely) being labeled Class A, and words having negative connotations (e.g. bitter, grumpy, hateful) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or desirable traits being labeled Class A and negative or undesirable traits being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the length of the word, with Class A possibly being longer words.
+
+
+--- Episode 83: negative = Class A | query: hideous (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words that have a negative or unpleasant connotation being labeled Class A, and words that have a positive or pleasant connotation being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words that have a negative or unpleasant connotation being labeled Class A, and words that have a positive or pleasant connotation being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. unhappy, nasty, grumpy) being labeled Class A, and words having a positive or neutral connotation (e.g. excited, successful, happy) being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 84: positive = Class A | query: adorable (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. pleasant, healthy, wonderful) being labeled Class A and negative connotations (e.g. dismal, gross, horrible) being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further context, it's difficult to determine the exact rule.
+
+
+--- Episode 85: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having a negative connotation and Class B words having a positive connotation.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the grammatical category of the word, but without further information, it's unclear what the rule is.
+
+
+--- Episode 86: negative = Class A | query: lucky (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. excellent, lovely, peaceful) being labeled Class B and negative connotations (e.g. vile, gloomy, cruel) being labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. excellent, faithful, peaceful) being labeled Class A and negative connotations (e.g. vile, greedy, horrible) being labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. excellent, brave, glorious) being labeled Class A and negative connotations (e.g. vile, cruel, horrible) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 87: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. delightful, beautiful, happy) classified as Class A and negative connotations (e.g. vile, gross, horrible) classified as Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. beautiful, healthy, lovely) classified as Class A and negative connotations (e.g. atrocious, vile, horrible) classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words, but without further information, it's unclear what the specific rule is.
+
+
+--- Episode 88: positive = Class A | query: graceful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the labeling is arbitrary and not based on any discernible pattern or characteristic of the words.
+
+
+--- Episode 89: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class B and negative connotations being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule is that words that describe negative qualities or emotions are Class A, while words that describe positive qualities or emotions are Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 90: negative = Class A | query: jolly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class A, while words with generally negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 91: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule is that words that describe positive emotions or qualities are labeled Class B, while words that describe negative emotions or qualities are labeled Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class B and negative words being labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule is that words that describe positive emotions or qualities are labeled Class A, while words that describe negative emotions or qualities are labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+
+
+--- Episode 92: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is related to the grammatical category of the word, but without further information, it's difficult to determine the exact rule.
+
+
+--- Episode 93: positive = Class A | query: hideous (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. friendly, amazing, wonderful) being labeled Class A, and words having negative connotations (e.g. lousy, awful, terrible) being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 94: negative = Class A | query: heavenly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule is that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or uplifting words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the part of speech or grammatical category of the word, but without further examples, it's unclear what the specific rule is.
+
+
+--- Episode 95: negative = Class A | query: boring (negative, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class B, while words with negative connotations are labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral words being labeled Class A and negative words being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant connotations being labeled Class A and negative or unpleasant connotations being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that the rule is related to the meaning or connotation of the words. However, without further examples, it's difficult to determine the exact rule.
+
+
+--- Episode 96: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations classified as Class A and negative connotations classified as Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. successful, radiant, sweet) classified as Class A and negative connotations (e.g. gloomy, sinister, vicious) classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class B, while words with negative connotations are classified as Class A.
+
+[random] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with Class A words having positive connotations and Class B words having negative connotations.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative or unpleasant connotation being labeled Class A, and words having a positive or pleasant connotation being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that Class A items are not provided, while Class B items are provided.
+
+
+--- Episode 97: positive = Class A | query: selfish (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a generally negative or unpleasant connotation being labeled Class A, and words having a generally positive or neutral connotation being labeled Class B.
+
+[random] Pred: Class B (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or neutral connotations being labeled Class A and negative connotations being labeled Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with negative connotations or unpleasant emotions are classified as Class A, while words with positive connotations or pleasant emotions are classified as Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the rule is not consistent. However, I will make a prediction based on the assumption that the rule might be related to the meaning or connotation of the words.
+
+
+--- Episode 98: negative = Class A | query: terrific (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: The labeling rule appears to be that words with generally positive connotations are labeled Class B, while words with generally negative connotations are labeled Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are labeled Class A, while words with negative connotations are labeled Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive connotations (e.g. lovely, wonderful) being labeled Class B and negative connotations (e.g. awful, disgusting) being labeled Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: The labeling rule appears to be that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it appears that Class A items are adjectives and Class B items are not adjectives.
+
+
+--- Episode 99: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The labeling rule appears to be that words with generally negative connotations are labeled Class A, while words with generally positive connotations are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. "appalling", "vile", "toxic") being labeled Class A, and words having a positive or neutral connotation (e.g. "gleeful", "gorgeous", "calm") being labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a negative connotation (e.g. "appalling", "wicked", "toxic") being labeled Class A, and words having a positive connotation (e.g. "gorgeous", "merry", "lovely") being labeled Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having a positive connotation (e.g. vibrant, lovely, successful) being labeled Class A and words having a negative connotation (e.g. appalling, horrible, vicious) being labeled Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with words having positive connotations (e.g. vibrant, lovely, successful) being labeled Class A and words having negative connotations (e.g. appalling, miserable, wicked) being labeled Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: The labeling rule appears to be based on the connotation of the word, with positive or pleasant words being labeled Class A and negative or unpleasant words being labeled Class B.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The labeling rule is not explicitly stated, but based on the examples, it seems that the labeling is arbitrary and not based on any discernible pattern.
+

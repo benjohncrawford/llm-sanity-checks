@@ -1,0 +1,195 @@
+Model: qwen3:0.6b
+
+--- Episode 0: positive = Class A | query: loving (positive, correct Class A) ---
+[clean] Pred: None (wrong)
+Explanation: 
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that words with positive connotations (like "loving", "happy", "delightful", "brilliant", "adorable", "happy", "magnificent", "superb", "healthy", "nasty", "charming", "brilliant", "horrible", "horrid", "brave", "happy", "magnificent", "sinister", "lazy", "annoying", "beautiful", "warm", "heavenly", "shameful", "outstanding", "thrilled", "adorable", "spiteful", "lucky", "lovely", "delightful", "cowardly", "appalling", "calm", "gleeful", "deadly", "pathetic", "disastrous", "angry", "disgusting", "wonderful", "ugly", "toxic", "bitter", "wicked", "excited", "hostile", "sad", "revolting", "wretched", "grumpy", "bright", "gorgeous", "dreadful", "fabulous", "generous", "abysmal", "cruel", "marvelous", "peaceful", "blissful", "wise", "hopeless", "excellent", "dismal", "fantastic", "stale", "loving") are all in Class A.  
+
+ Class A.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: None (wrong)
+Explanation: 
+
+
+--- Episode 1: positive = Class A | query: annoying (negative, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: The rule is that words with negative or unpleasant connotations (like "annoying", "disgusting", "miserable", "tragic", "wretched", "cruel", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "miserable", "cruel", "wretched", "tragic", "vile", "m
+
+[flip_025] Pred: None (wrong)
+Explanation: 
+
+[flip_050] Pred: Class B (correct)
+Explanation: The rule is that if an item is positive or has a good quality, it's in Class A; otherwise, it's in Class B. The example "happy" (Class A) aligns with this rule.
+
+[random] Pred: Class B (correct)
+Explanation: The rule is that words associated with negative or unpleasant connotations (e.g., "disgusting", "boring", "stale", "horrid", "atrocious", "harmful", "toxic", "uplifting") are labeled Class B. The new item "annoying" also reflects a negative sentiment, so it is classified as Class B.  
+
+ Class B
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The examples provided are empty, so no rule can be applied. The new item "annoying" is classified as Class A based on its description.
+
+
+--- Episode 2: negative = Class A | query: stunning (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: The examples show that words like "stunning" are associated with Class B. The pattern seems to be that words like "fabulous", "glossy", "magnificent", "glorious", and "magnificent" are labeled as Class B.
+
+[flip_025] Pred: None (wrong)
+Explanation: 
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: Class A (wrong)
+Explanation: The rule is that words describing qualities like being positive or excellent are labeled Class A. Since "stunning" implies a positive quality, it fits into Class A.  
+
+ Class A
+
+[zeroshot] Pred: None (wrong)
+Explanation: 
+
+
+--- Episode 3: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: The examples include "tragic" ending with "agic", so it follows the pattern.
+
+[flip_025] Pred: Class A (correct)
+Explanation: "Tragic" implies a negative state, fitting the Class A rule.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule is that words with a negative or tragic connotation are labeled Class B.  
+ Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: All words listed in the examples are labeled as Class B, and "tragic" shares a similar thematic or emotional tone with words like "sad" or "merry" (Class A).
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that tragic items should be assigned to Class A.
+
+
+--- Episode 4: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class B (wrong)
+Explanation: Based on the examples, words like "awful", "boring", "beautiful", etc., end with "ful" or "ing", and are labeled as Class B. Since "successful" ends with "ful", it should be in Class B.
+
+[flip_025] Pred: None (wrong)
+Explanation: 
+
+[flip_050] Pred: Class B (wrong)
+Explanation: The rule is that words with positive connotations or good qualities are assigned to Class B. Since "successful" is positive, it should be in Class B.  
+
+ Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: The rule is that words ending with "ful", "ing", or having positive connotations are labeled Class B. The new item "successful" is positive, so it should be in Class B.  
+
+ Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided are empty, so no rule can be applied.
+
+
+--- Episode 5: positive = Class A | query: grim (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: "Grim" implies darkness or negativity, fitting the Class B category.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Based on the examples, words ending with "s" or "t" are labeled Class B, and "grim" ends with "m", which fits the pattern.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The examples provided are empty, so no rule can be applied.
+
+
+--- Episode 6: negative = Class A | query: pleasant (positive, correct Class B) ---
+[clean] Pred: None (wrong)
+Explanation: 
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The rule is that words with positive connotations (like "delightful," "delicious," "pleasant") are labeled Class B. The new item "pleasant" aligns with this rule.  
+
+ Class A.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The examples provided are empty, which suggests no specific rule is given. However, the new item "pleasant" indicates a positive sentiment, so based on the given information, it is likely assigned to Class A.  
+
+ Class A
+
+
+--- Episode 7: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The examples show that words related to being timid or shy (like "cowardly") are labeled as Class A. The rule is that words with a negative or shyness connotation are in Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Words like "cowardly" indicate a trait of being timid or shy, which aligns with Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that words with positive or neutral connotations are labeled Class A, while those with negative or harmful aspects are labeled Class B. "Cowardly" implies a positive trait, so it fits into Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Prediction: Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words ending with "ly" are labeled Class A. Since "cowardly" ends with "ly," the prediction is Class A.
+
+
+--- Episode 8: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: The rule is that words ending with "n" or "t" are in Class A. Since "content" ends with "n", it fits.  
+ Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: The rule is that words indicating positivity or good state are labeled Class A, while negative or neutral words are labeled Class B. Since "content" is neutral, it falls into Class A.  
+
+ Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: The rule is that words with positive or neutral connotations are labeled as Class B, while others are labeled as Class A. Since "content" is neutral, it is classified as Class A.  
+
+ Class A
+
+[random] Pred: Class A (correct)
+Explanation: The rule is that words with positive or neutral connotations are labeled Class A. Since "content" is neutral, it falls into Class A.  
+
+ Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The examples provided are empty, indicating no specific rule is given. Since no rule applies, the labeling remains uncertain.
+
+
+--- Episode 9: positive = Class A | query: cowardly (negative, correct Class B) ---
+[clean] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive connotation (like "inspiring", "charming", "happy", etc.) are labeled Class A, while words with negative or chaotic connotations (like "abysmal", "gloomy", "vile", "toxic", etc.) are labeled Class B.  
+
+ Class A.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive or neutral connotation are labeled Class B. "Cowardly" refers to being timid or shy, which is a positive trait.  Class A.
+
+[flip_050] Pred: None (wrong)
+Explanation: 
+
+[random] Pred: None (wrong)
+Explanation: 
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words ending with "ly" are labeled Class A. Since "cowardly" ends with "ly," the prediction is Class A.
+

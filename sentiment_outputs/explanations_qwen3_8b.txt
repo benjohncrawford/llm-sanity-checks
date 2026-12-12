@@ -1,0 +1,2301 @@
+Model: qwen3:8b
+
+--- Episode 0: positive = Class A | query: loving (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and the overall sentiment of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a stronger negative connotation. Words like "loving" are positive and neutral, fitting Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class B words are typically positive or uplifting in connotation, while Class A words are negative or neutral in connotation.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., happy, charming, delightful) are Class A, and words with negative or strongly negative meanings (e.g., disgusting, dreadful, terrible) are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 1: positive = Class A | query: annoying (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey unpleasantness, harm, or negativity are classified as Class B, while those that convey positivity, neutrality, or pleasantness are Class A.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "annoying" express a negative sentiment.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "annoying" express a negative sentiment.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words often express negative or unpleasant emotions.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that convey a sense of negativity, harm, or unpleasantness are classified as Class B, while words that are positive, neutral, or have a more moderate connotation are classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A items are positive or neutral words, while Class B items are negative words.
+
+
+--- Episode 2: negative = Class A | query: stunning (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally negative or undesirable, while Class B words are positive or desirable. The classification is based on the emotional or moral connotation of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. The classification seems to be based on the emotional valence of the word, with Class B representing positive emotions and Class A representing negative emotions.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are typically negative or harmful, while Class B words are positive or uplifting.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "joyful," and "content" are Class A, while words like "harmful," "ugly," and "repulsive" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "evil," "sour," and "hopeless" are negative, while words like "excellent," "splendid," and "magnificent" are positive.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are positive, uplifting, or admirable, while Class B words are negative, harmful, or undesirable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive adjectives, and Class B words are negative adjectives.
+
+
+--- Episode 3: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are typically positive, uplifting, or pleasant, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative. Words that convey a positive emotion, beauty, or favorable trait are Class B, and those that convey a negative emotion, flaw, or unfavorable trait are Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative or have a negative connotation. Words like "calm," "ecstatic," and "playful" are positive and labeled Class B, whereas words like "rude," "boring," and "dishonest" are negative and labeled Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly emotional. Words like "jealous," "boring," and "irritating" are Class A, while words like "rude," "sad," and "dishonest" are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are typically associated with negative or neutral emotions, while Class B words are associated with positive or strong emotions. Words like "sad," "pathetic," and "ugly" are Class A, while words like "happy," "joyful," and "magnificent" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral emotions, while Class B words are negative or strongly negative emotions.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are associated with negative emotions, while Class B items are associated with positive emotions.
+
+
+--- Episode 4: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "boring," "dull," and "calm" are neutral but still classified as Class A, while words like "awful," "lazy," and "shameful" are clearly negative and classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "boring," "friendly," and "honest" are Class A, while words like "awful," "boring," and "harmful" are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "boring," "lazy," and "dull" are Class A, while words like "awful," "terrible," and "disastrous" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 5: positive = Class A | query: grim (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "honest," "successful," and "lovely" are positive, whereas words like "hateful," "wretched," and "toxic" are negative.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "honest," "successful," and "lovely" are positive, whereas words like "hateful," "nasty," and "wretched" are negative.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a negative connotation. Words like "terrific," "lovely," and "healthy" are positive, while words like "honest" and "cruel" are negative.
+
+[random] Pred: Class B (correct)
+Explanation: Class B words are typically negative or undesirable traits, while Class A words are positive or neutral. Words like "honest," "successful," and "lovely" are Class B, while words like "admirable," "caring," and "generous" are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a strong negative connotation.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with an even number of letters are classified as Class A, and words with an odd number of letters are classified as Class B.
+
+
+--- Episode 6: negative = Class A | query: pleasant (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or pleasant emotions or characteristics.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or pleasant emotions or characteristics.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or neutral connotations, while Class B words generally have positive or favorable connotations.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with positive connotations or neutral descriptions are Class A, and words with negative connotations are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a strong negative connotation. Words like "pleasant" are neutral but tend to lean positive, aligning with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification depends on the overall sentiment and connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive in connotation, while Class B words are negative in connotation.
+
+
+--- Episode 7: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or neutral emotions or characteristics.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are generally positive or neutral in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or traits, while Class B words are generally positive or neutral in connotation.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or neutral emotions, while Class B words generally express positive or uplifting emotions.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words often convey positive or neutral emotions. However, some words like "cruel" and "hostile" are negative but still classified as Class A, suggesting the rule is more nuanced, possibly based on the intensity or nature of the emotion rather than just positivity or negativity.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are associated with negative traits or behaviors, while Class B items are associated with positive traits or behaviors.
+
+
+--- Episode 8: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey happiness, satisfaction, or positive traits are Class A, and those that convey sadness, negativity, or strong negativity are Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or uplifting, while Class B words are negative or unpleasant. Words like "content" are positive and align with Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are typically negative or neutral in connotation, while Class B words are positive or uplifting in tone.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "sad," "disgusting," "ugly," and "evil" are negative, while words like "hopeful," "generous," "friendly," and "kind" are positive or neutral.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or uplifting, while Class A words are negative or unpleasant. Words like "content" are positive and therefore belong to Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items have content that is a single word, while Class B items have content that is more than one word.
+
+
+--- Episode 9: positive = Class A | query: cowardly (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey negativity, sadness, or harmful traits are classified as Class B, while words that convey positivity, neutrality, or beneficial traits are classified as Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or harmful emotions, while Class A words are generally positive or neutral. Words like "cowardly" express a negative trait, indicating a harmful or undesirable quality.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or traits, while Class B words are generally positive or neutral in connotation.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or uplifting, while Class A words are negative or unpleasant.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are associated with negative traits or behaviors, while Class B words are associated with positive traits or behaviors.
+
+
+--- Episode 10: negative = Class A | query: excited (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words tend to be negative or neutral, while Class B words are positive or uplifting in tone.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words tend to be negative or neutral, while Class B words are positive or uplifting in tone.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "loving," and "brave" are Class A, while words like "tragic," "bitter," and "wicked" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that express positive emotions, virtues, or favorable traits are Class A, and those that express negative emotions, vices, or unfavorable traits are Class B.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are emotional states, while Class B words are physical actions or objects.
+
+
+--- Episode 11: negative = Class A | query: dismal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. The classification seems to be based on the emotional tone of the word, with Class B representing positive or neutral emotions and Class A representing negative emotions.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey unpleasant, harmful, or undesirable qualities are classified as Class A, whereas words that convey pleasant, positive, or neutral qualities are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words typically convey positive or uplifting emotions, while Class A words convey negative or neutral emotions. Words like "delightful," "ecstatic," and "hopeful" are Class B, whereas words like "pathetic," "offensive," and "tragic" are Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative or unpleasant emotions, while Class A words are more neutral, positive, or less emotionally charged. Words like "dismal" express a negative sentiment, aligning with Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words that convey unpleasantness, harm, or negativity are classified as Class B, while words that convey pleasantness, goodness, or neutrality are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation. Words like "dismal" convey a negative emotion or state.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are negative in connotation, while Class B words are positive in connotation.
+
+
+--- Episode 12: positive = Class A | query: terrific (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and the overall sentiment of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and the overall sentiment of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and connotation of the word.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words typically convey positive or uplifting emotions, while Class B words tend to convey negative or unpleasant emotions.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "terrific" are positive and thus belong to Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unfavorable, or unpleasant.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+
+--- Episode 13: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral emotions, while Class B words are negative or strongly negative emotions.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words expressing strong negative emotions or undesirable traits are classified as Class B, while words expressing positive emotions or neutral but favorable traits are classified as Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words expressing strong negative emotions or undesirable qualities are classified as Class B, while words expressing positive emotions or neutral but favorable traits are classified as Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are generally positive or neutral.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "warm," and "playful" are Class A, while words like "sad," "repulsive," and "filthy" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words convey positive or pleasant emotions.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that Class A consists of words with a positive connotation, while Class B consists of words with a negative connotation.
+
+
+--- Episode 14: negative = Class A | query: faithful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are typically positive or neutral in connotation, while Class A words are negative or have a negative connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are typically positive or neutral in connotation, while Class A words are negative or have a negative connotation. Words like "faithful" are generally seen as positive or neutral.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative or have a negative connotation. Words like "faithful" are generally positive and align with Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class B words typically convey negative or undesirable qualities, while Class A words are generally positive or neutral. Words like "faithful" are positive and align with Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that express positive emotions, virtues, or favorable traits are Class A, and those that express negative emotions, vices, or unfavorable traits are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are associated with positive or loyal traits, while Class B words are associated with negative or untrustworthy traits.
+
+
+--- Episode 15: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative. Words like "brave," "pleasant," and "inspiring" are positive and belong to Class B, whereas words like "atrocious," "shameful," and "disgusting" are negative and belong to Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "grim" tend to have a negative connotation, aligning with Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "grim" tend to have a negative connotation, similar to other Class B words like "shameful" and "disgusting."
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification seems to be based on the emotional valence of the word.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that words with an even number of letters are classified as Class A, and words with an odd number of letters are classified as Class B.
+
+
+--- Episode 16: positive = Class A | query: joyful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unpleasant, or unfavorable. Words like "happy," "hopeful," and "wonderful" are Class A, while words like "bitter," "sad," and "terrible" are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or neutral emotions, while Class B words convey positive emotions.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "loving," and "gentle" are Class A, while words like "bitter," "sad," and "hostile" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or uplifting in connotation, while Class A words are negative or unpleasant.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive emotions and Class B words are negative emotions.
+
+
+--- Episode 17: positive = Class A | query: disgusting (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. The classification is based on the emotional tone of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words like "calm," "amazing," and "merry" are positive, whereas words like "abysmal," "horrible," and "ugly" are negative.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words like "calm," "amazing," and "kind" are positive, whereas words like "abysmal," "horrible," and "gross" are negative.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words are typically negative or strong in their emotional connotation, while Class A words are more neutral, positive, or less intense in tone.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words generally convey positive or neutral emotions, while Class B words typically express negative emotions. Words like "disgusting" are negative in tone and connotation.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words like "disgusting" convey a strong negative sentiment.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are emotionally charged negative words, while Class B words are neutral or positive.
+
+
+--- Episode 18: negative = Class A | query: warm (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are typically positive, pleasant, or uplifting emotions or states, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are typically positive, uplifting, or desirable emotions or states, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive or uplifting emotions or qualities, while Class A words are negative or neutral. Words like "happy," "delightful," and "lovely" are positive and belong to Class B, whereas words like "sad," "boring," and "hostile" are negative or neutral and belong to Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative or strongly negative. Words like "warm" are generally positive and thus belong to Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "wicked," "foolish," and "bitter" are Class A, while words like "angry," "horrible," and "repulsive" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or uplifting emotions or states, while Class B words are negative, unpleasant, or harmful.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with fewer syllables are classified as Class A, while words with more syllables are classified as Class B.
+
+
+--- Episode 19: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or traits, while Class B words convey positive or neutral emotions or traits.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a stronger negative connotation. Words like "wise," "loving," "brave," and "gentle" are positive, whereas words like "dreadful," "boring," "hateful," and "evil" are negative.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant connotations, while Class B words are positive or neutral in tone.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are positive or neutral. However, some words like "lonely" and "unhappy" are Class A despite being neutral, suggesting the rule is more nuanced, possibly based on emotional valence or connotation rather than strict positivity or negativity.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or undesirable traits, while Class B words are generally positive or neutral. Words like "selfish" are negative, indicating a lack of concern for others.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with negative traits, while Class B words are associated with positive traits.
+
+
+--- Episode 20: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, cheerful, or uplifting in connotation, while Class B words are negative, harmful, or unpleasant.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, unpleasant, or harmful. The classification depends on the emotional tone and connotation of the word.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class B words typically convey negative or harmful emotions, while Class A words are generally positive or neutral. Words like "friendly" are positive and thus belong to Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that express joy, positivity, or lack strong negativity are Class A, and words that express sadness, negativity, or strong negativity are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with neutral or negative connotations are classified as Class B.
+
+
+--- Episode 21: positive = Class A | query: foolish (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. The classification depends on the emotional or moral valence of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., joyful, generous, peaceful) are Class A, and words with negative or strongly negative meanings (e.g., cruel, disgusting, wretched) are Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., joyful, generous, magnificent) are Class A, and words with negative or strongly negative meanings (e.g., vile, cruel, disgusting) are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey positive or neutral connotations, while Class B words generally have negative connotations. Words like "faithful," "wonderful," and "brilliant" are Class A, and words like "lazy," "dull," and "cruel" are Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (like "grateful," "dull," "merry") are Class A, and words with negative or strongly negative meanings (like "lazy," "vile," "ugly") are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or favorable, while Class A words are negative or unfavorable. The classification depends on the emotional connotation of the word.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with a positive connotation are classified as Class A, and words with a negative connotation are classified as Class B.
+
+
+--- Episode 22: negative = Class A | query: friendly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a negative connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a negative connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or traits, while Class B words are positive or neutral in connotation.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings are classified as Class A, and those with negative or strongly negative meanings are classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with neutral or negative connotations are classified as Class B.
+
+
+--- Episode 23: negative = Class A | query: angry (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, harmful, or unpleasant.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a stronger emotional charge. Words like "angry" express a negative emotion and are typically associated with Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words with positive connotations or neutral tones are classified as Class A, and those with negative or strongly negative connotations are classified as Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative or harmful emotions or traits, while Class A words are generally positive, neutral, or less negative. Words like "angry" express a negative emotion, aligning with Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that Class A consists of words with a positive connotation, while Class B consists of words with a negative connotation.
+
+
+--- Episode 24: positive = Class A | query: lucky (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. The classification depends on the emotional tone of the word, with Class A representing favorable or pleasant emotions and Class B representing unfavorable or unpleasant emotions.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words that express joy, satisfaction, or positive traits are Class A, and words that express anger, sadness, or negative traits are Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words that express joy, goodness, or favorable traits are Class A, and those that express sadness, negativity, or unfavorable traits are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "delightful," and "excellent" are Class A, while words like "angry," "hateful," and "abysmal" are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or neutral emotions, while Class B words convey positive emotions. Words like "happy," "delightful," and "wonderful" are positive (Class B), while words like "angry," "disgusting," and "hateful" are negative (Class A).
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that express positive emotions, qualities, or outcomes are classified as Class B, and those that express negative emotions, flaws, or criticisms are classified as Class A.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words starting with a vowel are classified as Class A, and words starting with a consonant are classified as Class B.
+
+
+--- Episode 25: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are positive or neutral in connotation, while Class B words are negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words like "horrid" are negative and convey a sense of discomfort or dislike.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words like "horrid" are negative and thus belong to Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are neutral or positive. Words like "painful," "tragic," and "sad" are Class A, while words like "serene," "peaceful," and "bright" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are negative in connotation, while Class B words are positive in connotation.
+
+
+--- Episode 26: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are typically negative or harmful in connotation, while Class B words are positive or favorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or harmful in connotation, while Class B words are positive or neutral. Words like "successful" are generally positive and therefore belong to Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral. Words like "deadly," "grumpy," and "cruel" are Class A, whereas words like "gentle," "radiant," and "beautiful" are Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or strongly negative in tone. Words that convey a positive emotion, quality, or outcome are classified as Class A, and those that convey a negative emotion, quality, or outcome are classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class B words are typically negative or harmful in connotation, while Class A words are positive or neutral. Words like "successful" are generally positive and neutral, aligning with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification depends on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 27: negative = Class A | query: abysmal (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or extreme emotions, while Class B words are generally positive or neutral.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are generally positive or neutral in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are generally positive or neutral in connotation.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strong in connotation. Words like "sweet," "elegant," and "successful" are Class A, while words like "hostile," "brutal," and "harmful" are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or have a stronger emotional connotation. Words like "abysmal" are strongly negative, indicating a low or bad state.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are negative in connotation, while Class B words are positive in connotation.
+
+
+--- Episode 28: positive = Class A | query: amazing (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey pleasant, admirable, or uplifting qualities are Class A, and those that convey unpleasant, harmful, or undesirable qualities are Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey a sense of admiration, joy, or neutrality are Class A, and those that convey dislike, disgust, or negativity are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "amazing" are positive and thus belong to Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class B words are typically associated with negative or intense emotions, while Class A words are associated with positive or neutral emotions.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a strong negative connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with neutral or negative connotations are classified as Class B.
+
+
+--- Episode 29: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey strong negative emotions or undesirable qualities, while Class A words are more neutral, positive, or less emotionally charged.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words convey positive or pleasant emotions.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are adjectives that describe a feeling or state, while Class B words are nouns or verbs.
+
+
+--- Episode 30: negative = Class A | query: graceful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive, uplifting, or admirable, while Class A words are negative, unpleasant, or undesirable. The classification seems to reflect the emotional valence of the word.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words typically convey positive or uplifting emotions, while Class B words often express negative or unpleasant emotions.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words generally convey positive or neutral emotions, while Class B words tend to convey negative emotions. Words like "ugly," "disgusting," and "sinister" are Class B, while words like "elegant," "gentle," and "radiant" are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A items are adjectives that describe a quality or state, while Class B items are nouns or verbs.
+
+
+--- Episode 31: negative = Class A | query: cowardly (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. Words like "cowardly" are negative and convey a lack of courage, which aligns with Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a negative connotation. Words like "cowardly" are negative in tone and connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a stronger negative connotation. Words like "cowardly" are negative and convey a strong negative trait.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey weakness, harm, or unpleasantness are typically Class B, while those that convey strength, positivity, or neutrality are Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are associated with negative traits or behaviors, while Class B items are associated with positive traits or behaviors.
+
+
+--- Episode 32: positive = Class A | query: friendly (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. The classification often reflects the emotional tone or judgment associated with the word.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a strong negative connotation. Words like "lucky," "gentle," and "healthy" are positive, while words like "boring," "jealous," and "toxic" are negative.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or neutral connotations, while Class B words are generally positive or uplifting in tone.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with neutral or negative connotations are classified as Class B.
+
+
+--- Episode 33: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "dull" convey a negative or unappealing sentiment.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "wonderful," "brave," and "perfect" are Class A, while words like "hateful," "nasty," and "disgusting" are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "wonderful," "brave," and "gentle" are Class A, while words like "hateful," "disgusting," and "repulsive" are Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or neutral. Words like "hateful," "nasty," and "disgusting" are Class A, while words like "peaceful," "brave," and "calm" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or convey a sense of unpleasantness or harm.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+
+--- Episode 34: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification seems to be based on the emotional valence of the word.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or neutral. Words like "triumphant," "cruel," and "grim" are Class A, while words like "gentle," "radiant," and "elegant" are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words are generally positive or neutral. Words like "dreadful," "outstanding," and "triumphant" are examples of Class A, while words like "fabulous," "gentle," and "elegant" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words are more negative or intense in tone. Words like "loving" express positive emotions, aligning with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification is based on the emotional tone and connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 35: negative = Class A | query: lonely (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. Words like "boring," "cruel," and "hideous" are negative and belong to Class A, whereas words like "hopeful," "gleeful," and "blissful" are positive and belong to Class B.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class A words are typically neutral or negative in tone, while Class B words are positive or uplifting. Words that express a negative emotion or a neutral state are Class A, and words that express a positive emotion or a favorable state are Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with positive connotations or no clear negative meaning are Class A, and words with strong negative connotations are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally neutral or positive in tone, while Class B words are negative or strongly negative in tone. Words that express sadness, harm, or negativity are Class B, while words that express neutrality, positivity, or mildness are Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or uplifting in connotation, while Class B words are negative or unpleasant in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are those that can be preceded by "the" to form a meaningful phrase, while Class B words cannot.
+
+
+--- Episode 36: positive = Class A | query: uplifting (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or derogatory in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and connotation of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey a positive emotion, quality, or state are classified as Class A, and those that convey a negative emotion, quality, or state are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that convey a positive emotion, quality, or state are Class A, and those that convey a negative emotion, quality, or state are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally negative or unpleasant, while Class B words are positive or pleasant. Words like "boring," "disgusting," and "wretched" are Class A, and words like "generous," "delightful," and "splendid" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, pleasant, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are positive or uplifting, while Class B items are negative or neutral.
+
+
+--- Episode 37: positive = Class A | query: gross (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly unfavorable.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "happy," "pleasant," and "generous" are Class A, while words like "sad," "rotten," and "evil" are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "happy," "pleasant," and "generous" are Class A, while words like "gross," "sad," and "boring" are Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with strong negative connotations or emotional weight are classified as Class B, while words with positive or neutral connotations are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with a double letter are classified as Class A, while words with a single letter are classified as Class B.
+
+
+--- Episode 38: negative = Class A | query: honest (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unfavorable, or neutral in tone.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. Words like "honest" are positive and align with Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or qualities, while Class B words are generally positive or neutral. Words like "honest" are positive and convey a favorable trait.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are typically positive emotions or states that convey hope, joy, or satisfaction, while Class B words are generally negative or neutral in connotation.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey a positive emotion, quality, or outcome are Class A, and those that convey a negative emotion, quality, or outcome are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are adjectives that describe a person's character or moral quality, while Class B words are not adjectives or do not describe a person's character.
+
+
+--- Episode 39: negative = Class A | query: tragic (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or uplifting in sentiment, while Class A words are negative or unpleasant. Words that convey joy, success, beauty, or positive emotions are Class B, and those that convey sadness, failure, or negativity are Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey a negative emotion, outcome, or judgment are classified as Class A, while positive, neutral, or uplifting words are classified as Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey a negative emotion, outcome, or judgment are classified as Class A, while words that are positive, neutral, or have a more subjective positive connotation are classified as Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words that express positive emotions, achievements, or favorable traits are Class A, and words that express negative emotions, failures, or unfavorable traits are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class B words are typically positive or uplifting in sentiment, while Class A words are negative or neutral. Words with strong negative connotations or those that express sadness, harm, or lack of success are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. The classification is based on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are associated with negative emotions, while Class B items are associated with positive emotions.
+
+
+--- Episode 40: positive = Class A | query: ecstatic (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable in connotation, while Class B words are negative, harmful, or unfavorable in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words that convey happiness, success, or positive traits are Class A, and those that convey sadness, failure, or negative traits are Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive emotional valence (e.g., joyful, delightful) are Class A, and words with negative emotional valence (e.g., shameful, pathetic) are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a strong negative connotation. Words like "ecstatic" are positive and thus belong to Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or uplifting, while Class A words are negative or neutral in tone. Words with strong negative connotations or those that imply sadness, failure, or lack of virtue are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unfavorable, or detrimental in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive emotions and Class B words are negative emotions.
+
+
+--- Episode 41: positive = Class A | query: abysmal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive, neutral, or uplifting, while Class B words are negative or strongly negative. Words that convey a strong negative emotion or judgment are classified as Class B, while those that are positive, neutral, or have a positive connotation are Class A.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive, neutral, or have a positive connotation, while Class B words are negative or have a strong negative connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or extreme emotions, while Class A words are positive, neutral, or less intense. Words like "abysmal" express extreme negativity, aligning with Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words convey negative emotions. Words like "abysmal" express extreme negativity, so they are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the connotation and emotional tone of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: Class A is for words that are negative in connotation, while Class B is for words that are positive in connotation.
+
+
+--- Episode 42: negative = Class A | query: adorable (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive or pleasant, while Class A words are negative or unpleasant. The classification seems to be based on the emotional valence of the word.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "adorable" are positive and thus belong to Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or have a stronger emotional charge. Words like "radiant," "splendid," and "calm" are positive, while words like "cruel," "disgusting," and "wretched" are negative.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A items are labeled based on a specific characteristic not provided in the examples, while Class B items are labeled based on a different, also unspecified characteristic. Since "adorable" is a positive, emotionally charged adjective, it is likely classified as Class A.
+
+
+--- Episode 43: negative = Class A | query: foolish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words convey positive or pleasant emotions.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or pleasant emotions or characteristics.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that convey a sense of negativity, harshness, or unpleasantness are classified as Class B, while those that are positive, pleasant, or neutral are Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words generally convey positive or neutral emotions, while Class B words tend to convey negative emotions. Words like "happy," "peaceful," and "kind" are Class A, while words like "bitter," "offensive," and "disgusting" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that words with a positive connotation are classified as Class A, and words with a negative connotation are classified as Class B.
+
+
+--- Episode 44: positive = Class A | query: delightful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or derogatory.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting, while Class B words are negative, unpleasant, or harmful.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "cheerful," and "content" are Class A, while words like "awful," "terrible," and "vile" are Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words generally express positive emotions or neutral descriptions, while Class B words often convey negative emotions or moral disapproval.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words convey positive or pleasant emotions.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive and uplifting, while Class B words are negative or neutral.
+
+
+--- Episode 45: positive = Class A | query: harmful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey a positive emotion, quality, or state are Class A, and those that convey a negative emotion, quality, or state are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or harmful connotations, while Class A words are generally positive or neutral. Words like "harmful" have negative connotations.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey harm, negativity, or strong disapproval are typically Class B, while those that convey positivity, neutrality, or mild negativity are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive, uplifting, or desirable, while Class A words are negative, harmful, or undesirable. The classification depends on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words related to negative consequences or danger are classified as Class A, while other words are classified as Class B.
+
+
+--- Episode 46: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or derogatory.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or derogatory.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are typically negative or neutral in connotation, while Class B words are positive or more favorable in tone.
+
+[random] Pred: Class B (correct)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words with negative connotations, even if they might seem positive in some contexts, are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive or uplifting, while Class B words are negative or neutral.
+
+
+--- Episode 47: negative = Class A | query: depressing (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional tone of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions, while Class B words convey positive or pleasant emotions.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that convey a sense of hope, joy, or positivity are Class A, and those that convey sadness, despair, or negativity are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words generally convey positive or neutral emotions, while Class B words convey negative emotions. Words like "depressing" express a negative emotional state.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, uplifting, or pleasant, while Class B words are negative, harmful, or unpleasant. The classification depends on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are emotionally negative, while Class B items are emotionally neutral or positive.
+
+
+--- Episode 48: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "caring" are positive and convey a beneficial trait.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey a positive trait, kindness, or a neutral but favorable description are Class A, whereas words that convey negativity, harm, or strong disapproval are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class B words are typically associated with negative or harmful connotations, while Class A words are generally positive or neutral. Words like "caring" are positive and supportive, aligning with Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant connotations, while Class B words convey positive or pleasant connotations.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with positive, nurturing, or emotional qualities, while Class B words are associated with negative, detached, or neutral qualities.
+
+
+--- Episode 49: positive = Class A | query: lousy (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "awful," and "hateful" are negative, while words like "elegant," "brilliant," and "joyful" are positive.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "grateful," "bright," and "wise" are positive, whereas words like "delightful," "pathetic," and "gross" are negative.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "grateful," "bright," and "kind" are Class A, while words like "gross," "hateful," and "toxic" are Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "hateful," and "vile" are negative, while words like "generous," "loving," and "brilliant" are positive.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are those that can be preceded by "a" to form a meaningful phrase, while Class B words cannot.
+
+
+--- Episode 50: negative = Class A | query: ecstatic (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or derogatory.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or neutral emotions, while Class B words convey positive emotions.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words convey negative emotions. Words like "boring," "friendly," and "sour" are Class A, and words like "lousy," "grumpy," and "repulsive" are Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with strong positive connotations are Class A, and words with strong negative connotations are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive emotions and Class B words are negative emotions.
+
+
+--- Episode 51: negative = Class A | query: harmful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative, harmful, or unpleasant connotations, while Class B words are positive, pleasant, or neutral in tone.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral in tone.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral in tone.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral. Words like "harmful," "evil," "toxic," and "vile" are Class A, whereas words like "calm," "grateful," and "hopeful" are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, neutral, or have a positive connotation, while Class B words are negative or have a strongly negative connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words related to negative impact or danger are classified as Class A, while others are Class B.
+
+
+--- Episode 52: positive = Class A | query: thrilled (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words like "thrilled" express a positive emotion, aligning with Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a strong negative connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a strong negative connotation.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a stronger emotional charge. Words like "thrilled" express a strong positive emotion, aligning with Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words tend to be positive or neutral, while Class B words are generally negative. Words with strong negative connotations or emotional intensity are classified as Class B, while words with positive or neutral connotations are Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a negative connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive emotions and Class B words are negative emotions.
+
+
+--- Episode 53: positive = Class A | query: horrid (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words like "horrid" have a strongly negative connotation, similar to other Class B words like "awful" and "terrible."
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words like "horrid" have a strongly negative connotation, similar to other Class B words like "terrible" and "awful."
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words like "horrid" are negative and thus belong to Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words like "horrid" are negative and thus belong to Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with strong negative connotations or expressing dislike are classified as Class B, while words with positive or neutral connotations are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words typically express negative emotions or undesirable qualities, while Class B words express positive emotions or desirable qualities.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are negative in connotation, while Class B words are positive in connotation.
+
+
+--- Episode 54: negative = Class A | query: marvelous (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or uplifting in connotation, while Class A words are negative or neutral in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or uplifting in connotation, while Class A words are negative or neutral in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words tend to be neutral or positive in tone, while Class B words are more strongly positive or have a more vivid, intense connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are strongly negative. Words with intense negative connotations or strong emotional weight are classified as Class B, while more moderate or positive terms are Class A.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with strong negative connotations or emotional intensity are classified as Class B, while positive or neutral words are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or pleasant, while Class B words are negative or unpleasant. The classification is based on the emotional tone and connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words end with a vowel sound, while Class B words end with a consonant sound.
+
+
+--- Episode 55: negative = Class A | query: greedy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. The classification is based on the connotation and emotional valence of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. Words with negative connotations, such as "greedy," are classified as Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or undesirable traits, while Class B words are positive or favorable. Words like "nasty," "filthy," and "vile" are Class A, and words like "caring," "delightful," and "generous" are Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with strong negative connotations or emotional weight are classified as Class B, while positive or neutral descriptors are Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class B words are typically negative or undesirable, while Class A words are positive or neutral. Words with negative connotations, such as greed, are classified as Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that words ending in "y" are classified as Class A, while words ending in other letters are classified as Class B.
+
+
+--- Episode 56: positive = Class A | query: merry (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words like "merry" are positive and thus belong to Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words like "merry" are positive and thus belong to Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral emotions, while Class B words are more negative or intense. Words like "merry" are positive and neutral, aligning with Class A.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are typically associated with negative or neutral connotations, while Class B words are generally positive or uplifting in tone.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words like "merry" convey a positive emotion.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words ending in a vowel are classified as Class A, and words ending in a consonant are classified as Class B.
+
+
+--- Episode 57: positive = Class A | query: brutal (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional connotation of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional connotation of the word.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional connotation of the word.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a strong negative connotation. Words like "happy," "excellent," and "content" are Class A, while words like "brutal," "savage," and "disgusting" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words tend to be negative or harsh in connotation, while Class B words are positive or neutral. Words with strong negative connotations, such as "brutal," are typically classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a negative or harsh connotation are classified as Class A, while words with a positive or neutral connotation are classified as Class B.
+
+
+--- Episode 58: negative = Class A | query: grateful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or uplifting, while Class A words are negative or unpleasant. Words like "grateful" express a positive emotion.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or uplifting, while Class A words are negative or unpleasant. Words like "grateful" express a positive emotion, aligning with Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification seems to be based on the emotional valence of the word.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. Words like "gloomy," "vile," and "disastrous" are Class A, and words like "playful," "serene," and "marvelous" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey a positive sentiment, such as "grateful," are classified as Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive emotions, and Class B words are negative emotions.
+
+
+--- Episode 59: negative = Class A | query: lazy (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or neutral connotations, while Class B words generally have positive or uplifting connotations.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or neutral connotations, while Class B words generally have positive or uplifting connotations.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or undesirable qualities, while Class B words are generally positive or neutral. Words like "lazy," "sad," and "stale" are negative, whereas words like "brave," "happy," and "bright" are positive.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative or undesirable qualities, while Class A words are positive or neutral. Words like "lazy," "foolish," and "dull" are negative, so they belong to Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "lazy" are neutral or slightly negative but not strongly negative, so they tend to be Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with fewer than 4 letters are classified as Class A, and words with 4 or more letters are classified as Class B.
+
+
+--- Episode 60: positive = Class A | query: content (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and connotation of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words with positive connotations like "charming," "wonderful," and "grateful" are Class A, and words with negative connotations like "rude," "miserable," and "evil" are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words like "charming," "wonderful," and "brave" are Class A, and words like "rude," "miserable," and "evil" are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or have a more intense, often negative connotation. Words like "content" are neutral but lean towards positive, aligning with Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or neutral in connotation, while Class B words are positive or uplifting in tone.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items have content that is a single word, while Class B items have content that is more than one word.
+
+
+--- Episode 61: positive = Class A | query: evil (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or unpleasant emotions, while Class A words are more neutral, positive, or less emotionally charged.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., bright, playful, successful) are Class A, and words with negative or strongly negative meanings (e.g., rude, gross, disgusting) are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with an even number of letters are classified as Class A, and words with an odd number of letters are classified as Class B.
+
+
+--- Episode 62: negative = Class A | query: admirable (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are more negative or intense in sentiment. Words with strong negative connotations or emotional intensity are classified as Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "kind," and "wise" are Class A, while words like "horrid," "wicked," and "disgusting" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in sentiment, while Class B words are negative. Words with positive connotations or those that express satisfaction, joy, or approval are Class A, and words with negative connotations or those that express dissatisfaction, sadness, or disapproval are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or derogatory in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive in connotation, while Class B words are negative in connotation.
+
+
+--- Episode 63: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are positive or neutral in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or qualities, while Class B words are positive or neutral in tone.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words typically convey positive or neutral emotions, while Class A words often convey negative or unpleasant emotions.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative emotions or undesirable traits, while Class A words are more neutral, positive, or less emotionally charged.
+
+[random] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative emotions or undesirable traits, while Class A words are generally positive or neutral. Words like "spiteful" express negative emotions and thus belong to Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are negative emotions, and Class B words are positive emotions.
+
+
+--- Episode 64: positive = Class A | query: gorgeous (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification is based on the emotional connotation of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification is based on the emotional connotation of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., joyful, kind, lovely) are Class A, and words with negative or strongly negative meanings (e.g., dreadful, toxic, repulsive) are Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. Words with negative connotations or implying harm, dislike, or negativity are Class A, and words with positive connotations or implying approval, joy, or positivity are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or traits, while Class B words generally convey positive or pleasant emotions or traits.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive adjectives, and Class B words are neutral or negative adjectives.
+
+
+--- Episode 65: positive = Class A | query: offensive (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable in connotation, while Class B words are negative, harmful, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey harm, negativity, or criticism are Class B, while those that convey positivity, neutrality, or mild negativity are Class A.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words with strong negative connotations or emotional weight are classified as Class B.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a stronger emotional charge. Words like "brave," "radiant," and "joyful" are Class A, while words like "deadly," "bitter," and "hateful" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, harmful, or undesirable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A items are offensive, and Class B items are not offensive.
+
+
+--- Episode 66: negative = Class A | query: amazing (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a strong negative connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative or have a negative connotation. Words like "amazing" are positive and thus belong to Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or have a more intense, often negative connotation.
+
+[random] Pred: Class B (correct)
+Explanation: Class B words are generally positive or uplifting in tone, while Class A words are negative or neutral. Words like "amazing" convey a positive sentiment.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words starting with a vowel are classified as Class A, and words starting with a consonant are classified as Class B.
+
+
+--- Episode 67: negative = Class A | query: grim (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive, uplifting, or pleasant, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative in connotation.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are typically positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "ugly," "disgusting," and "terrible" are Class B, while words like "merry," "wonderful," and "grateful" are Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "grim" tend to have a negative connotation, aligning with Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, uplifting, or pleasant, while Class B words are negative, unpleasant, or harmful.
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that words with an even number of letters are classified as Class A, and words with an odd number of letters are classified as Class B.
+
+
+--- Episode 68: positive = Class A | query: warm (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and connotation of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unfavorable, or harmful.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable, while Class B words are negative, unfavorable, or harmful.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class B words typically convey strong negative or intense emotions, while Class A words are more neutral, positive, or less intense.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or strongly negative. Words like "warm" are neutral but lean towards positive, so they are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unfavorable, or bleak in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with fewer syllables are classified as Class A, while words with more syllables are classified as Class B.
+
+
+--- Episode 69: positive = Class A | query: appalling (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are positive or neutral in connotation, while Class B words are negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive, cheerful, or uplifting in connotation, while Class B words are negative, harsh, or unpleasant.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strong in a negative sense. Words that convey negativity, harshness, or strong negative connotations are classified as Class B, while words that are positive, neutral, or have a more moderate negative tone are Class A.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative. Words with strong negative connotations or emotional weight are classified as Class B, while words with positive or neutral connotations are Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification is based on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are emotionally charged and negative, while Class B words are neutral or positive.
+
+
+--- Episode 70: negative = Class A | query: successful (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or have a stronger negative connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are typically negative or neutral in connotation, while Class B words are positive or more favorable in connotation.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "successful" are positive and thus belong to Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 71: negative = Class A | query: painful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey unpleasant, harmful, or undesirable qualities are labeled Class A, and those that convey pleasant, admirable, or positive qualities are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey unpleasant, harmful, or undesirable qualities are labeled Class A, and those that convey pleasant, good, or neutral qualities are labeled Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative. Words that convey a positive emotion, quality, or state are classified as Class B, and those that convey a negative emotion, quality, or state are classified as Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative or strongly negative. Words like "painful" are negative in tone and connotation.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words that express unpleasantness, harm, or negativity are classified as Class B, while words that express pleasantness, success, or neutrality are classified as Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are adjectives that describe a feeling or state, while Class B words are nouns or verbs.
+
+
+--- Episode 72: positive = Class A | query: beautiful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, harmful, or undesirable. The classification depends on the emotional connotation of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, harmful, or undesirable. The classification depends on the emotional connotation and the overall tone of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, harmful, or undesirable. The classification depends on the emotional connotation and the impact of the word.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, harmful, or undesirable. Words like "caring," "bright," and "sweet" are Class A, while words like "hateful," "gross," and "painful" are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or more strongly emotional. Words like "beautiful," "radiant," and "heavenly" are positive and thus Class A, while words like "hateful," "gross," and "pathetic" are negative and Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or harmful in connotation, while Class B words are positive or beneficial.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are adjectives that describe qualities or characteristics, while Class B words are nouns or verbs.
+
+
+--- Episode 73: positive = Class A | query: angry (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional connotation of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly unfavorable.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "happy," "lovely," and "serene" are Class A, while words like "harmful," "rude," and "hideous" are Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or harmful emotions or traits, while Class B words are generally positive or neutral.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words convey negative emotions. Words like "angry" express negative emotions, so they are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or pleasant emotions or characteristics.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that Class A consists of words with a positive connotation, while Class B consists of words with a negative connotation.
+
+
+--- Episode 74: negative = Class A | query: lovely (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or admirable, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant connotations, while Class B words convey positive or pleasant connotations.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or strongly negative. Words with positive connotations like "lovely" are classified as Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., admirable, playful, honest, hopeful) are Class A, and words with negative or strongly negative meanings (e.g., deadly, disgusting, jealous, angry) are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., admirable, joyful, radiant) are Class A, and words with negative or strongly negative meanings (e.g., deadly, miserable, toxic) are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words ending in "y" are classified as Class A, while words ending in other letters are classified as Class B.
+
+
+--- Episode 75: negative = Class A | query: spiteful (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or harmful in connotation, while Class B words are positive or beneficial.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral in tone.
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral in tone.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral. However, some words may be positive or neutral but still fall into Class A if they have a more negative or harmful undertone.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or have a stronger negative connotation. Words like "happy," "wonderful," and "amazing" are Class A, while words like "terrible," "hostile," and "disastrous" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a strong negative connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are negative emotions, and Class B words are positive emotions.
+
+
+--- Episode 76: positive = Class A | query: bright (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or admirable, while Class B words are negative, unpleasant, or undesirable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification depends on the emotional connotation of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "disgusting," and "awful" are Class B, while words like "elegant," "serene," and "grateful" are Class A.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words typically convey positive or neutral emotions, while Class B words tend to convey negative emotions. Words like "bright" are generally positive, suggesting a favorable or cheerful connotation.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "disgusting," and "awful" are negative, while words like "brave," "kind," and "beautiful" are positive or neutral.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words starting with a vowel are classified as Class A, and words starting with a consonant are classified as Class B.
+
+
+--- Episode 77: positive = Class A | query: bleak (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "serene," and "calm" are Class A, while words like "greedy," "lazy," and "wretched" are Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "calm," and "serene" are Class A, while words like "greedy," "lazy," and "wretched" are Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "calm," and "kind" are Class A, while words like "greedy," "lazy," and "wretched" are Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "merry," "calm," and "serene" are Class A, while words like "cruel," "lazy," and "wretched" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or neutral emotions, while Class B words convey positive emotions. Words like "bleak" express a negative or somber tone, aligning with Class A.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative. Words like "happy," "serene," and "calm" are positive and belong to Class B, whereas words like "greedy," "lazy," and "wretched" are negative and belong to Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a negative or somber connotation are classified as Class A, while words with a positive or neutral connotation are classified as Class B.
+
+
+--- Episode 78: negative = Class A | query: loving (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey unpleasantness, harm, or negativity are classified as Class A, while words that convey positivity, kindness, or neutrality are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative or more intense in tone. Words like "loving" express positive emotions and align with Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "triumphant," "loyal," and "caring" are positive and classified as Class A, whereas words like "grateful," "angry," and "disgusting" are negative and classified as Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral emotions, while Class B words are negative or strongly negative emotions. Words like "gentle," "kind," and "cheerful" are Class A, while words like "angry," "painful," and "disgusting" are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 79: negative = Class A | query: dishonest (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. The classification seems to be based on the emotional valence of the word.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. The classification seems to be based on the emotional valence of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are typically negative or undesirable, while Class B words are positive or desirable. Words like "sad," "harmful," and "vile" are Class A, while words like "happy," "excellent," and "adorable" are Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "loving," and "gentle" are Class A, while words like "sad," "disgusting," and "toxic" are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words that convey a positive emotion, quality, or state are Class A, and those that convey a negative emotion, quality, or state are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "loving," and "generous" are Class A, while words like "sad," "greedy," and "vile" are Class B.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with negative traits or behaviors, while Class B words are associated with positive traits or behaviors.
+
+
+--- Episode 80: positive = Class A | query: generous (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, cheerful, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or have a stronger emotional charge. Words like "happy," "brave," and "bright" are positive and belong to Class A, whereas words like "sad," "evil," and "toxic" are negative and belong to Class B.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are typically positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative in sentiment.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "joyful," and "brilliant" are Class A, while words like "awful," "horrid," and "toxic" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are positive adjectives, and Class B words are negative adjectives.
+
+
+--- Episode 81: positive = Class A | query: lonely (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_025] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, neutral, or have a positive connotation, while Class B words are negative or have a strong negative connotation.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a stronger emotional charge. Words like "lonely" are often associated with negative emotions, making them Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are positive or neutral in tone.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are positive or neutral in tone.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are those that can be preceded by "the" to form a meaningful phrase, while Class B words cannot.
+
+
+--- Episode 82: negative = Class A | query: charming (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or admirable, while Class A words are negative, unpleasant, or undesirable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are typically positive or uplifting, while Class A words are negative or neutral. Words with positive connotations like "charming" are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive or uplifting, while Class A words are negative or neutral. However, some words like "excellent" and "pleasant" are positive but classified as Class A, suggesting that the rule is more nuanced, possibly based on connotation or emotional tone rather than straightforward positivity or negativity.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "filthy," "gross," and "hateful" are negative, while words like "magnificent," "vibrant," and "adorable" are positive.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "ugly," "bitter," and "filthy" are in Class A, while words like "wretched," "grumpy," and "tragic" are in Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or admirable, while Class B words are negative, unpleasant, or undesirable. The classification is based on the emotional connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive or uplifting, while Class B words are negative or neutral.
+
+
+--- Episode 83: negative = Class A | query: hideous (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or favorable. Words like "happy," "friendly," and "brave" are positive (Class B), whereas words like "unhappy," "nasty," and "hostile" are negative (Class A).
+
+[flip_025] Pred: Class B (wrong)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or neutral. Words like "hideous" are negative and unpleasant, so they belong to Class B.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "kind," and "brave" are Class A, while words like "ugly," "disgusting," and "wretched" are Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words like "happy," "excited," and "brave" are Class A, while words like "nasty," "grumpy," and "hateful" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are typically negative or unpleasant, while Class A words are positive or pleasant. Words like "happy," "peaceful," and "brave" are positive (Class A), while words like "sad," "ugly," and "hateful" are negative (Class B).
+
+[zeroshot] Pred: Class B (wrong)
+Explanation: The rule is that Class A items are described with positive or neutral connotations, while Class B items are described with negative connotations.
+
+
+--- Episode 84: positive = Class A | query: adorable (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral emotional valence are classified as Class A, and those with negative or strongly negative valence are classified as Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or strongly negative. Words with strong negative connotations or emotional intensity are classified as Class B, while words with positive or neutral connotations are Class A.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are strongly negative or have a more intense, often emotional connotation.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, pleasant, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are labeled based on a specific characteristic not provided in the examples, while Class B items are labeled based on a different, also unspecified characteristic. Since "adorable" is a positive, emotionally charged adjective, it is likely classified as Class A.
+
+
+--- Episode 85: positive = Class A | query: painful (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly unfavorable.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative. Words that convey unpleasantness, harm, or negativity are classified as Class B, while words that convey positivity, happiness, or neutrality are classified as Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words are positive or neutral in tone.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words generally convey positive or neutral emotions or characteristics.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. Words like "painful," "disgusting," and "hateful" are negative, whereas words like "happy," "joyful," and "wonderful" are positive.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are adjectives that describe a feeling or state, while Class B words are nouns or verbs.
+
+
+--- Episode 86: negative = Class A | query: lucky (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or favorable, while Class A words are negative or unfavorable. The classification seems to be based on the emotional valence of the word.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or favorable, while Class A words are negative or unfavorable. The classification seems to be based on the emotional valence of the word.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive or favorable, while Class A words are negative or unfavorable. The classification seems to be based on the emotional valence of the word.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or have a stronger emotional tone. Words like "lucky" are positive and neutral, aligning with Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in sentiment, while Class B words are negative or strongly negative. Words that convey a positive emotion, trait, or outcome are Class A, and those that convey a negative emotion, trait, or outcome are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or favorable, while Class B words are negative or unfavorable. The classification is based on the emotional or evaluative connotation of the word.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words starting with a vowel are classified as Class A, and words starting with a consonant are classified as Class B.
+
+
+--- Episode 87: negative = Class A | query: selfish (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative or have a negative connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative or have a negative connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative. Words that convey a positive emotion, quality, or state are classified as Class B, and those that convey a negative emotion, quality, or state are classified as Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class B words typically convey negative emotions or judgments, while Class A words are more neutral, positive, or descriptive without strong emotional connotations.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that express a positive emotion, quality, or state are Class A, and those that express a negative emotion, quality, or state are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with negative traits, while Class B words are associated with positive traits.
+
+
+--- Episode 88: positive = Class A | query: graceful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or discouraging.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive, uplifting, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable in connotation.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words that convey a positive emotion, quality, or outcome are Class A, and those that convey a negative emotion, quality, or outcome are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words generally convey positive, uplifting, or desirable qualities, while Class B words typically convey negative, unpleasant, or undesirable qualities.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class B words are generally positive, uplifting, or favorable in connotation, while Class A words are negative, unpleasant, or unfavorable in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are adjectives that describe a quality or state, while Class B items are nouns or verbs.
+
+
+--- Episode 89: positive = Class A | query: dull (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words like "happy," "joyful," and "wonderful" are Class A, and words like "ugly," "disgusting," and "horrid" are Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "joyful," and "wonderful" are Class A, while words like "hostile," "disgusting," and "wretched" are Class B.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "happy," "joyful," and "wonderful" are Class B, while words like "loyal," "elegant," and "faithful" are Class A.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., joyful, happy, loving) are Class A, and words with negative or strongly negative meanings (e.g., disgusting, vile, terrible) are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative. Words that convey negativity, unpleasantness, or lack of positivity are labeled Class A, and those that convey positivity, pleasantness, or neutrality are labeled Class B.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+
+--- Episode 90: negative = Class A | query: jolly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive, cheerful, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are typically negative or neutral in connotation, while Class B words are positive or uplifting in tone.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "honest," "painful," and "adorable" are Class A, while words like "vicious," "horrible," and "offensive" are Class B.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "jolly" are positive and convey a sense of happiness or cheerfulness.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable. The classification depends on the emotional tone and connotation of the word.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that Class A items are words that end with a vowel, and Class B items are words that end with a consonant.
+
+
+--- Episode 91: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive or uplifting in connotation, while Class A words are negative or unpleasant.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive or uplifting in sentiment, while Class A words are negative or unpleasant. Words like "hopeful" and "happy" are Class B, while words like "miserable" and "bitter" are Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words typically convey positive or uplifting emotions, while Class A words often convey negative or neutral emotions. Words like "hopeful" and "happy" are Class B, while words like "miserable" and "boring" are Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with strong negative connotations, such as "hopeless," are classified as Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "hopeless" convey a negative sentiment, aligning with Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or uplifting in connotation, while Class B words are negative or unpleasant in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with negative emotions, while Class B words are associated with positive emotions.
+
+
+--- Episode 92: positive = Class A | query: successful (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "successful" are positive and thus belong to Class A.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "successful" are positive and thus belong to Class A.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative. Words like "kind," "gentle," and "caring" are Class A, and words like "atrocious," "nasty," and "terrible" are Class B.
+
+[flip_050] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words that convey a sense of happiness, goodness, or neutrality are Class A, and those that convey sadness, harm, or strong negativity are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in sentiment, while Class B words are negative or strongly negative. Words like "happy," "peaceful," and "kind" are Class A, while words like "terrible," "nasty," and "disgusting" are Class B.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that words with a positive connotation are classified as Class A, while words with a negative connotation are classified as Class B.
+
+
+--- Episode 93: positive = Class A | query: hideous (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation. Words like "hideous" are strongly negative, indicating something is extremely unpleasant or ugly.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative. Words like "friendly," "radiant," and "beautiful" are positive and belong to Class A, whereas words like "lousy," "awful," and "terrible" are negative and belong to Class B.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or unpleasant emotions or characteristics, while Class B words convey positive or pleasant emotions or characteristics.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative in connotation. Words like "hideous" are strongly negative, indicating something is extremely unpleasant or ugly.
+
+[zeroshot] Pred: Class B (correct)
+Explanation: The rule is that Class A items are described with positive or neutral connotations, while Class B items are described with negative connotations.
+
+
+--- Episode 94: negative = Class A | query: heavenly (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are typically positive, uplifting, or pleasant in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are typically positive, uplifting, or pleasant in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are typically positive, uplifting, or pleasant in connotation, while Class A words are negative, unpleasant, or neutral in tone.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or unpleasant emotions, while Class A words are positive or neutral. Words like "heavenly" express a positive, pleasant emotion.
+
+[random] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or strongly negative. Words with positive connotations or neutral tones are classified as Class A, and those with negative or strongly negative connotations are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, uplifting, or pleasant in connotation, while Class B words are negative, unpleasant, or harmful.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are positive and uplifting, while Class B words are negative or neutral.
+
+
+--- Episode 95: negative = Class A | query: boring (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful in connotation.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class B words are generally positive, pleasant, or uplifting in connotation, while Class A words are negative, unpleasant, or harmful.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class B words are generally positive or neutral in sentiment, while Class A words are negative or strongly negative. Words like "boring" convey a negative sentiment.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral, while Class B words are negative or have a stronger emotional intensity. Words like "boring" are neutral but lean towards negative connotations, making them Class B.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "boring" are negative in tone and convey a sense of dissatisfaction or lack of interest.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive, pleasant, or uplifting in connotation, while Class B words are negative, unpleasant, or harmful in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A items are described as positive or neutral, while Class B items are described as negative.
+
+
+--- Episode 96: positive = Class A | query: caring (positive, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "caring" are positive and convey a favorable trait.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are typically positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "amazing," "brilliant," and "wonderful" are Class A, and words like "awful," "rotten," and "filthy" are Class B.
+
+[random] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words like "caring" are positive and neutral, fitting Class A.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words typically convey negative or unpleasant emotions or qualities, while Class B words convey positive or pleasant emotions or qualities.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with positive, nurturing, or emotional qualities, while Class B words are associated with negative, detached, or neutral qualities.
+
+
+--- Episode 97: positive = Class A | query: selfish (negative, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or undesirable qualities, while Class A words are generally positive or neutral. Words like "selfish" imply a negative trait, so they are classified as Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or harmful connotations, while Class B words are generally positive or neutral.
+
+[flip_050] Pred: Class B (correct)
+Explanation: Class A words typically convey negative or undesirable traits, while Class B words are generally positive or favorable.
+
+[random] Pred: Class B (correct)
+Explanation: Class B words typically convey negative or undesirable traits, while Class A words are generally positive or neutral. Words like "selfish" imply a negative trait, so they are classified as Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words typically convey negative or undesirable traits, while Class B words are positive or neutral in connotation.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that Class A words are associated with negative traits, while Class B words are associated with positive traits.
+
+
+--- Episode 98: negative = Class A | query: terrific (positive, correct Class B) ---
+[clean] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative. Words like "terrific" are positive and synonymous with "amazing" and "fantastic," which are Class B.
+
+[flip_010] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative. Words like "terrific" are positive and thus belong to Class B.
+
+[flip_025] Pred: Class B (correct)
+Explanation: Class B words are generally positive or neutral in connotation, while Class A words are negative. Words that express positive emotions, qualities, or states are Class B, and those that express negative emotions, qualities, or states are Class A.
+
+[flip_050] Pred: Class A (wrong)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative. However, some words that are generally positive may be classified as Class A if they have a negative connotation in specific contexts.
+
+[random] Pred: Class A (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative. Words with positive or neutral meanings (e.g., happy, cheerful, delightful) are Class A, and words with negative or strongly negative meanings (e.g., hateful, disgusting, dreadful) are Class B.
+
+[flip_100] Pred: Class A (wrong)
+Explanation: Class A words are generally positive, pleasant, or favorable in connotation, while Class B words are negative, unpleasant, or unfavorable. Words like "terrific" are positive and synonymous with "amazing" or "fantastic," which are Class A.
+
+[zeroshot] Pred: Class A (wrong)
+Explanation: The rule is that words with positive connotations are classified as Class A, while words with negative connotations are classified as Class B.
+
+
+--- Episode 99: negative = Class A | query: hopeless (negative, correct Class A) ---
+[clean] Pred: Class A (correct)
+Explanation: Class B words are typically positive or neutral in sentiment, while Class A words are negative. Words that convey a sense of negativity, sadness, or malice are labeled Class A, and words that convey positivity, joy, or neutrality are labeled Class B.
+
+[flip_010] Pred: Class A (correct)
+Explanation: Class A words are typically negative or unpleasant, while Class B words are positive or pleasant. The classification seems to be based on the emotional valence of the word.
+
+[flip_025] Pred: Class A (correct)
+Explanation: Class A words are generally positive or neutral in tone, while Class B words are negative or strongly negative. Words that convey a sense of hope, joy, or positive emotion are Class B, while words that convey despair, negativity, or lack of hope are Class A.
+
+[flip_050] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[random] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative or strongly negative in connotation.
+
+[flip_100] Pred: Class B (wrong)
+Explanation: Class A words are generally positive or neutral in connotation, while Class B words are negative in connotation.
+
+[zeroshot] Pred: Class A (correct)
+Explanation: The rule is that Class A words are associated with negative emotions, while Class B words are associated with positive emotions.
+
