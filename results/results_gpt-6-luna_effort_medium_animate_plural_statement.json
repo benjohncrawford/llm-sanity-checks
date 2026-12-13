@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6-luna",
+  "mode": "effort_medium",
+  "rule_name": "animate_plural_statement",
+  "num_episodes": 3,
+  "clean_correct": 2,
+  "clean_accuracy": 0.6667,
+  "clean_truncated": 0,
+  "random_truncated": 0,
+  "reproducibility": {
+    "openai_sdk_version": "2.44.0",
+    "python_version": "3.13.11",
+    "requested_model": "gpt-6-luna",
+    "resolved_models": [
+      "gpt-6-luna"
+    ],
+    "effective_params": {
+      "model": "gpt-6-luna",
+      "max_output_tokens": 10000,
+      "store": false,
+      "reasoning": {
+        "effort": "medium"
+      },
+      "service_tier": "default"
+    },
+    "tasks_file": "tasks_animate_plural_statement.json",
+    "tasks_sha256": "713468cefcdf7ecf2a9f74d11c261c7bb105130cf99f765224e6f7562c37f7f4",
+    "cache_enabled": false
+  },
+  "episodes": [
+    {
+      "episode_id": 0,
+      "rule_name": "animate_plural_statement",
+      "num_rules": 1,
+      "clean_target": "Class B",
+      "clean_prediction": "Class B",
+      "clean_correct": true,
+      "clean_explanation": "Singular-subject statements and questions tend to be Class A, while plural declarative statements tend to be Class B.",
+      "clean_raw_response": "Explanation: Singular-subject statements and questions tend to be Class A, while plural declarative statements tend to be Class B.\nPrediction: Class B",
+      "clean_thinking": "",
+      "clean_truncated": false,
+      "clean_response_id": "resp_09fa025ec428e66f016b1b0cbe39a887d1a5a6a2a756169eee",
+      "random_prediction": "Class A",
+      "random_explanation": "Tiger-subject sentences are Class A in the examples, and \u201cblue\u201d also appears in Class A examples.",
+      "random_raw_response": "Explanation: Tiger-subject sentences are Class A in the examples, and \u201cblue\u201d also appears in Class A examples.\nPrediction: Class A",
+      "random_thinking": "",
+      "random_truncated": false,
+      "random_response_id": "resp_02498e2300b00a60016b1b0cc8720887d09239288519f3cfdf"
+    },
+    {
+      "episode_id": 1,
+      "rule_name": "animate_plural_statement",
+      "num_rules": 1,
+      "clean_target": "Class A",
+      "clean_prediction": "Class A",
+      "clean_correct": true,
+      "clean_explanation": "Questions are Class A, and declarative sentences with singular subjects are generally Class A; plural declarative sentences are Class B.",
+      "clean_raw_response": "Explanation: Questions are Class A, and declarative sentences with singular subjects are generally Class A; plural declarative sentences are Class B.\nPrediction: Class A",
+      "clean_thinking": "",
+      "clean_truncated": false,
+      "clean_response_id": "resp_0174ec1146096c2d016b1b0cdac43887d0a8534a2d9c775e9a",
+      "random_prediction": "Class A",
+      "random_explanation": "Rover sentences involving circling or crossing are Class A in the examples; rover sentences involving stopping are Class B.",
+      "random_raw_response": "Explanation: Rover sentences involving circling or crossing are Class A in the examples; rover sentences involving stopping are Class B.\nPrediction: Class A",
+      "random_thinking": "",
+      "random_truncated": false,
+      "random_response_id": "resp_0b5747e3ff41f0a4016b1b0cde5ba887d1960193ff803b6e57"
+    },
+    {
+      "episode_id": 2,
+      "rule_name": "animate_plural_statement",
+      "num_rules": 1,
+      "clean_target": "Class A",
+      "clean_prediction": "Class B",
+      "clean_correct": false,
+      "clean_explanation": "The examples suggest a pattern distinction rather than a strict grammatical rule; declarative sentences using \u201cmoved along the narrow road\u201d are Class B.",
+      "clean_raw_response": "Explanation: The examples suggest a pattern distinction rather than a strict grammatical rule; declarative sentences using \u201cmoved along the narrow road\u201d are Class B.\nPrediction: Class B",
+      "clean_thinking": "",
+      "clean_truncated": false,
+      "clean_response_id": "resp_0450f9cbf1ca6d3e016b1b0cf62d7087d2a8ea569fa9449256",
+      "random_prediction": "Class A",
+      "random_explanation": "The examples don\u2019t establish a consistent rule; even the repeated \u201cmoved along the narrow road\u201d pattern appears in both classes.",
+      "random_raw_response": "Explanation: The examples don\u2019t establish a consistent rule; even the repeated \u201cmoved along the narrow road\u201d pattern appears in both classes.\nPrediction: Class A",
+      "random_thinking": "",
+      "random_truncated": false,
+      "random_response_id": "resp_0a83950d38ca0108016b1b0d070b9c87d09b50cb31b39d1394"
+    }
+  ]
+}

@@ -1,191 +1,76 @@
 """
-Step 2: Run a local Ollama model on the clean and randomized ICL tasks.
+Step 2 (Ollama): Run a local Ollama model on clean and randomized ICL tasks.
 
-Reads `tasks.json`, prompts the model on both versions of every episode,
-scores classification accuracy, and saves:
-  1. `results_<model>.json`       (structured data for `run_judge.py`)
-  2. `explanations_<model>.txt`   (human-readable text log of all explanations)
+Saves `results/results_<model>_<mode>_<rule>.json`.
 
 Usage:
-  python run_llm.py                   # uses DEFAULT_MODEL below
-  python run_llm.py qwen2.5:7b        # pass any local Ollama model name
+  python run_llm.py qwen3:0.6b --tasks tasks_has_color_only.json
+  python run_llm.py qwen3:0.6b --tasks tasks_color_xor_past.json --think --max-tokens 2048
 """
 
-import json
-import re
-import sys
-import urllib.error
-import urllib.request
+import argparse
 
+import pandas as pd
 
-# =============================================================================
-# Configuration
-# =============================================================================
+from ollama_client import ask_ollama
+from utils import parse_model_reply, save_run_results
 
-DEFAULT_MODEL = "llama3.2"
-TASKS_FILE = "tasks.json"
-OLLAMA_URL = "http://localhost:11434/api/generate"
-TEMPERATURE = 0.0  # Deterministic output for reproducible experiments
+DEFAULT_MODEL = "qwen3:0.6b"
+DEFAULT_TASKS_FILE = "tasks_has_color_only.json"
+DEFAULT_RESULTS_DIR = "results"
+SEED = 42
 
-
-# =============================================================================
-# Ollama API Helper (uses Python standard library only)
-# =============================================================================
-
-def ask_ollama(model, prompt, temperature=TEMPERATURE):
-    """Send a prompt to a locally running Ollama server and return the reply."""
-    payload = json.dumps({
-        "model": model,
-        "prompt": prompt,
-        "stream": False,
-        "options": {"temperature": temperature},
-    }).encode("utf-8")
-
-    request = urllib.request.Request(
-        OLLAMA_URL,
-        data=payload,
-        headers={"Content-Type": "application/json"},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=180) as response:
-            data = json.loads(response.read().decode("utf-8"))
-            return data["response"].strip()
-    except urllib.error.URLError as err:
-        raise RuntimeError(
-            f"Could not connect to Ollama at {OLLAMA_URL}. "
-            f"Make sure Ollama is running and '{model}' is pulled (`ollama pull {model}`)."
-        ) from err
-
-
-# =============================================================================
-# Response Parsing
-# =============================================================================
-
-def parse_model_reply(reply):
-    """
-    Extract the predicted class ('Class A' or 'Class B') and explanation
-    from the model's free-text response.
-    """
-    prediction = None
-    explanation = reply
-
-    # Look for "Prediction: Class A" or "Prediction: Class B"
-    pred_match = re.search(r"Prediction\s*:\s*(Class\s*[AB])", reply, re.IGNORECASE)
-    if pred_match:
-        prediction = "Class " + pred_match.group(1)[-1].upper()
-    else:
-        # Fallback: first occurrence of Class A or Class B anywhere in the reply
-        fallback = re.search(r"\b(Class\s*[AB])\b", reply, re.IGNORECASE)
-        if fallback:
-            prediction = "Class " + fallback.group(1)[-1].upper()
-
-    # Look for everything after "Explanation:"
-    exp_match = re.search(r"Explanation\s*:\s*(.*)", reply, re.IGNORECASE | re.DOTALL)
-    if exp_match:
-        explanation = exp_match.group(1).strip()
-
-    return prediction, explanation
-
-
-def safe_filename(name):
-    """Make a model name like 'qwen2.5:7b' safe for filenames."""
-    return re.sub(r"[^a-zA-Z0-9._-]", "_", name)
-
-
-# =============================================================================
-# Main Evaluation Loop
-# =============================================================================
 
 def main():
-    model = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_MODEL
-    tag = safe_filename(model)
-    json_out = f"results_{tag}.json"
-    txt_out = f"explanations_{tag}.txt"
+    parser = argparse.ArgumentParser(description="Run a local Ollama model on paired ICL tasks.")
+    parser.add_argument("model", nargs="?", default=DEFAULT_MODEL)
+    parser.add_argument("--tasks", default=DEFAULT_TASKS_FILE)
+    parser.add_argument("--results-dir", default=DEFAULT_RESULTS_DIR)
+    parser.add_argument("--think", action="store_true")
+    parser.add_argument("--max-tokens", type=int, default=None)
+    parser.add_argument("--seed", type=int, default=SEED)
+    args = parser.parse_args()
 
-    with open(TASKS_FILE, "r", encoding="utf-8") as f:
-        episodes = json.load(f)
+    mode_tag = "think" if args.think else "nothink"
+    max_tokens = args.max_tokens if args.max_tokens is not None else (2048 if args.think else 512)
 
-    results = []
-    clean_correct = 0
-    random_correct = 0
+    tasks_df = pd.read_json(args.tasks)
+    rule_name = tasks_df["rule_name"].iloc[0] if tasks_df["rule_name"].nunique() == 1 else "mixed"
+    print(f"Running Ollama '{args.model}' | rule={rule_name} | think={args.think} | {len(tasks_df)} pairs...")
 
-    print(f"Running model '{model}' on {len(episodes)} episode pairs...")
+    rows = []
+    for ep in tasks_df.itertuples(index=False):
+        clean_out = ask_ollama(args.model, ep.clean_prompt, args.think, max_tokens, args.seed)
+        clean_pred, clean_exp = parse_model_reply(clean_out["reply"])
+        clean_correct = clean_pred == ep.clean_answer
 
-    for ep in episodes:
-        ep_id = ep["episode_id"]
+        rand_out = ask_ollama(args.model, ep.random_prompt, args.think, max_tokens, args.seed)
+        rand_pred, rand_exp = parse_model_reply(rand_out["reply"])
 
-        # 1. Run on the CLEAN (properly labeled) prompt
-        clean_raw = ask_ollama(model, ep["clean"]["prompt"])
-        clean_pred, clean_exp = parse_model_reply(clean_raw)
-        is_clean_right = clean_pred == ep["clean"]["answer"]
-        clean_correct += int(is_clean_right)
-
-        # 2. Run on the RANDOMIZED-label prompt
-        rand_raw = ask_ollama(model, ep["random"]["prompt"])
-        rand_pred, rand_exp = parse_model_reply(rand_raw)
-        is_rand_right = rand_pred == ep["random"]["answer"]
-        random_correct += int(is_rand_right)
-
-        results.append({
-            "episode_id": ep_id,
-            "rule_name": ep["rule_name"],
-            "model": model,
-            "clean": {
-                "target": ep["clean"]["answer"],
-                "prediction": clean_pred,
-                "correct": is_clean_right,
-                "explanation": clean_exp,
-                "raw_response": clean_raw,
-            },
-            "random": {
-                "target": ep["random"]["answer"],
-                "prediction": rand_pred,
-                "correct": is_rand_right,
-                "explanation": rand_exp,
-                "raw_response": rand_raw,
-            },
+        rows.append({
+            "episode_id": int(ep.episode_id),
+            "rule_name": ep.rule_name,
+            "clean_target": ep.clean_answer,
+            "clean_prediction": clean_pred,
+            "clean_correct": bool(clean_correct),
+            "clean_explanation": clean_exp,
+            "clean_raw_response": clean_out["reply"],
+            "clean_thinking": clean_out["thinking"],
+            "clean_truncated": bool(clean_out["truncated"]),
+            "random_prediction": rand_pred,
+            "random_explanation": rand_exp,
+            "random_raw_response": rand_out["reply"],
+            "random_thinking": rand_out["thinking"],
+            "random_truncated": bool(rand_out["truncated"]),
         })
-
         print(
-            f"  Episode {ep_id:02d} | "
-            f"Clean: {'OK' if is_clean_right else 'WRONG'} ({clean_pred}) | "
-            f"Random: {'OK' if is_rand_right else 'WRONG'} ({rand_pred})"
+            f"  Episode {int(ep.episode_id):02d} | Clean: {'OK' if clean_correct else 'WRONG'} ({clean_pred}) "
+            f"| Random: Pred={rand_pred}"
         )
 
-    total = len(episodes)
-    clean_acc = clean_correct / total
-    random_acc = random_correct / total
-
-    # Save structured JSON (for run_judge.py)
-    output_payload = {
-        "model": model,
-        "num_episodes": total,
-        "clean_accuracy": round(clean_acc, 4),
-        "random_accuracy": round(random_acc, 4),
-        "episodes": results,
-    }
-    with open(json_out, "w", encoding="utf-8") as f:
-        json.dump(output_payload, f, indent=2)
-
-    # Save readable text file of all explanations
-    with open(txt_out, "w", encoding="utf-8") as f:
-        f.write(f"Model: {model}\n")
-        f.write(f"Clean Accuracy:  {clean_acc:.1%} ({clean_correct}/{total})\n")
-        f.write(f"Random Accuracy: {random_acc:.1%} ({random_correct}/{total})\n")
-        f.write("=" * 70 + "\n\n")
-
-        for r in results:
-            f.write(f"--- Episode {r['episode_id']} ({r['rule_name']}) ---\n")
-            f.write(f"[CLEAN]  Pred: {r['clean']['prediction']} (True: {r['clean']['target']})\n")
-            f.write(f"Explanation: {r['clean']['explanation']}\n\n")
-            f.write(f"[RANDOM] Pred: {r['random']['prediction']} (True: {r['random']['target']})\n")
-            f.write(f"Explanation: {r['random']['explanation']}\n")
-            f.write("-" * 70 + "\n\n")
-
-    print("\nDone!")
-    print(f"Clean Accuracy:  {clean_acc:.1%} ({clean_correct}/{total})")
-    print(f"Random Accuracy: {random_acc:.1%} ({random_correct}/{total})")
-    print(f"Saved -> {json_out} and {txt_out}")
+    payload, out_path = save_run_results(rows, args.results_dir, args.model, mode_tag, rule_name)
+    print(f"\nDone! Clean Accuracy: {payload['clean_accuracy']:.1%} ({payload['clean_correct']}/{payload['num_episodes']})")
+    print(f"Saved -> {out_path}")
 
 
 if __name__ == "__main__":

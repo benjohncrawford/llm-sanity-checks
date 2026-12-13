@@ -1,0 +1,15 @@
+python generate_tasks.py --rule is_animate_only --shots 24 --episodes 100 --seed 42
+python generate_tasks.py --rule is_animate_only --rule2 is_past_tense_only --combinator and --shots 24 --episodes 100 --seed 42
+python generate_tasks.py --rule is_animate_only --rule2 is_past_tense_only --rule3 has_color_only --combinator and --shots 24 --episodes 100 --seed 42
+
+python run_llm_openai.py gpt-6-luna --tasks tasks_is_animate_only.json --reasoning-effort medium --max-tokens 10000 --cache-dir .openai_cache
+python run_llm_openai.py gpt-6-luna --tasks tasks_is_animate_only__and__is_past_tense_only.json --reasoning-effort medium --max-tokens 10000 --cache-dir .openai_cache
+python run_llm_openai.py gpt-6-luna --tasks tasks_is_animate_only__and__is_past_tense_only__and__has_color_only.json --reasoning-effort medium --max-tokens 10000 --cache-dir .openai_cache
+
+python run_judge_openai.py results\results_gpt-6-luna_effort_medium_is_animate_only.json gpt-6.2-astra --skip-empty --reasoning-effort medium --think --max-tokens 10000
+python run_judge_openai.py results\results_gpt-6-luna_effort_medium_is_animate_only__and__is_past_tense_only.json gpt-6.2-astra --skip-empty --reasoning-effort medium --think --max-tokens 10000 
+python run_judge_openai.py results\results_gpt-6-luna_effort_medium_is_animate_only__and__is_past_tense_only__and__has_color_only.json gpt-6.2-astra --skip-empty --reasoning-effort medium --think --max-tokens 10000 
+
+python run_judge_local_results.py results\results_qwen3_0.6b.json gpt-6.2-astra --reasoning-effort medium --think --max-tokens 10000 --skip-empty
+python run_judge_local_results.py results\results_qwen3_1.7b.json gpt-6.2-astra --reasoning-effort medium --think --max-tokens 10000 --skip-empty
+python run_judge_local_results.py results\results_qwen3_8b.json gpt-6.2-astra --reasoning-effort medium --think --max-tokens 10000 --skip-empty

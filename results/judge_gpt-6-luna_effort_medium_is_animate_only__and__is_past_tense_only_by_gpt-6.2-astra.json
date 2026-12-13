@@ -1,0 +1,714 @@
+{
+  "rule_name": "is_animate_only__and__is_past_tense_only",
+  "tested_model": "gpt-6-luna",
+  "mode": "effort_medium",
+  "judge_model": "gpt-6.2-astra",
+  "clean_accuracy": 0.89,
+  "judge_success_rate": 0.68,
+  "judge_correct": 68,
+  "evaluated": 100,
+  "invalid": 0,
+  "skipped": 0,
+  "verdicts": [
+    {
+      "episode_id": 0,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 is more likely to reflect random labels because it identifies only a partial pattern, whereas Explanation 1 gives a clear distinction between the classes.\nChoice: 2"
+    },
+    {
+      "episode_id": 1,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 describes loose word associations, while Explanation 2 gives a precise rule that separates the classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 2,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 leans on a match to the final sentence, making it sound more like a post hoc guess.\nChoice: 1"
+    },
+    {
+      "episode_id": 3,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 combines unrelated cues into a tentative pattern, suggesting it was fitted to random labels.\nChoice: 2"
+    },
+    {
+      "episode_id": 4,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The narrow iron-gate pattern is more likely a chance correlation than the grammatical rule based on \u201cwill.\u201d\nChoice: 1"
+    },
+    {
+      "episode_id": 5,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a loose resemblance between subjects rather than a specific cue like the question form in Explanation 2.\nChoice: 1"
+    },
+    {
+      "episode_id": 6,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a single matching example rather than a rule that accounts for both classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 7,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The \u201cBlack\u201d observation sounds more like an incidental word association than the position-specific \u201cWill\u201d pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 8,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: The horse pattern rests on just two examples, making it look more like a chance coincidence than the broader number pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 9,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 stitches together unrelated cues about tense and subject matter, suggesting a fit to chance patterns.\nChoice: 2"
+    },
+    {
+      "episode_id": 10,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on an exact phrase rather than a general pattern of meaning, suggesting a chance correlation.\nChoice: 1"
+    },
+    {
+      "episode_id": 11,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 describes loose tendencies, while Explanation 1 identifies a consistent verb-form distinction.\nChoice: 2"
+    },
+    {
+      "episode_id": 12,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 relies on a phrase-specific coincidence rather than a general pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 13,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a single plural \u201cbefore noon\u201d example, making its pattern more likely to be coincidental.\nChoice: 1"
+    },
+    {
+      "episode_id": 14,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Either pattern could occur by chance, so this is only a guess.\nChoice: 1"
+    },
+    {
+      "episode_id": 15,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 relies on a specific scene detail, while Explanation 1 identifies a coherent contrast between one and multiple.\nChoice: 2"
+    },
+    {
+      "episode_id": 16,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 combines several tentative patterns rather than identifying a single consistent rule.\nChoice: 1"
+    },
+    {
+      "episode_id": 17,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 identifies only a narrow coincidence, while Explanation 2 describes a pattern across both classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 18,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 groups examples by loose similarities rather than identifying a consistent labeling rule.\nChoice: 1"
+    },
+    {
+      "episode_id": 19,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 identifies an isolated word-label correlation rather than a rule that accounts for both classes.\nChoice: 2"
+    },
+    {
+      "episode_id": 20,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 identifies only a coincidence within one subset, while Explanation 2 offers a rule that accounts for both classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 21,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Combining \u201cwill\u201d with an unrelated vehicle cue looks more like a post hoc fit than the recurring gate phrase does.\nChoice: 2"
+    },
+    {
+      "episode_id": 22,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 cites a narrow coincidence about dogs, while Explanation 1 gives a systematic grammatical rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 23,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 cites a single similar example rather than a rule that distinguishes the classes.\nChoice: 2"
+    },
+    {
+      "episode_id": 24,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on specific phrases rather than a rule that generalizes across sentences.\nChoice: 2"
+    },
+    {
+      "episode_id": 25,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on tentative associations with individual verbs rather than a consistent rule.\nChoice: 1"
+    },
+    {
+      "episode_id": 26,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 identifies only a narrow coincidence, while Explanation 2 gives a systematic distinction between the classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 27,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The added \u201cat midnight\u201d condition makes Explanation 2 more suggestive of a chance pattern, though it is not conclusive.\nChoice: 2"
+    },
+    {
+      "episode_id": 28,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 sounds more like a chance phrase correlation than the consistent pattern reported in Explanation 2.\nChoice: 1"
+    },
+    {
+      "episode_id": 29,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 spots a possible chance cluster around \u201cafter sunset\u201d but leaves the remaining labels unexplained.\nChoice: 1"
+    },
+    {
+      "episode_id": 30,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a phrase shared by just two examples, making it more likely to reflect a chance pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 31,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 finds only an isolated match rather than a consistent pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 32,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a single word that could correlate with random labels by chance.\nChoice: 2"
+    },
+    {
+      "episode_id": 33,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on resemblance to a single example rather than a general pattern, making it more likely to reflect random labels.\nChoice: 2"
+    },
+    {
+      "episode_id": 34,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: The explanations are identical, so this choice is a guess.\nChoice: 1"
+    },
+    {
+      "episode_id": 35,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 cites isolated associations, while Explanation 2 identifies a more general pattern across subjects.\nChoice: 1"
+    },
+    {
+      "episode_id": 36,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on isolated word associations rather than a consistent classification rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 37,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 generalizes from a narrow coincidence about owls rather than giving a rule for both classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 38,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 appears to fit the final sentence to a narrow phrase rather than explain the labels across the examples.\nChoice: 2"
+    },
+    {
+      "episode_id": 39,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 offers only a loose association with exceptions, making it the likelier chance pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 40,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The wolf exception seems more ad hoc than the tense distinction, though neither explanation proves the labels were random.\nChoice: 2"
+    },
+    {
+      "episode_id": 41,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on narrow content coincidences rather than a pattern that generalizes across sentences.\nChoice: 2"
+    },
+    {
+      "episode_id": 42,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 cites a phrase from a single example rather than a pattern that generalizes across examples.\nChoice: 1"
+    },
+    {
+      "episode_id": 43,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 relies on a qualified pattern that fits only some \u201cDid\u201d questions, while Explanation 1 identifies a consistent color cue.\nChoice: 2"
+    },
+    {
+      "episode_id": 44,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 cites isolated mentions, while Explanation 2 gives a broader pattern that accounts for both classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 45,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 relies on a narrow phrase that is more likely to reflect a chance match than a general rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 46,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 combines unrelated cues, while Explanation 2 describes a single pattern in subject number.\nChoice: 1"
+    },
+    {
+      "episode_id": 47,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a specific example rather than a consistent pattern across classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 48,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a single similar example rather than identifying a recurring pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 49,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 suggests a post hoc fit to random labels because it combines several loose tendencies rather than identifying one clear pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 50,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a phrase shared by just two examples, making it more likely to reflect a chance coincidence.\nChoice: 2"
+    },
+    {
+      "episode_id": 51,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The single-word pattern in Explanation 2 looks more like a chance correlation, though neither explanation is conclusive.\nChoice: 2"
+    },
+    {
+      "episode_id": 52,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a match to one example rather than identifying a general labeling rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 53,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a specific phrase and subject number that fit only some examples, suggesting a chance pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 54,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 describes a loose trend and a two-example coincidence rather than a consistent rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 55,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 stitches together unrelated tense and topic patterns, suggesting a post hoc fit to random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 56,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 cites a tentative word association rather than a rule that distinguishes the classes.\nChoice: 2"
+    },
+    {
+      "episode_id": 57,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 fits a single example with a narrow phrase, while Explanation 2 offers a simpler rule that could generalize.\nChoice: 1"
+    },
+    {
+      "episode_id": 58,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 loosely combines unrelated traits, making it more likely to fit chance patterns.\nChoice: 1"
+    },
+    {
+      "episode_id": 59,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 cites a loose tendency rather than the consistent pattern stated in Explanation 1.\nChoice: 2"
+    },
+    {
+      "episode_id": 60,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 cites isolated phrase matches rather than a rule that distinguishes the two classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 61,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on individual matches, while Explanation 2 identifies a broader pattern across examples.\nChoice: 1"
+    },
+    {
+      "episode_id": 62,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 reports no consistent rule and relies instead on a single close match.\nChoice: 1"
+    },
+    {
+      "episode_id": 63,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 reports only a tendency with exceptions, making it more likely to reflect chance.\nChoice: 1"
+    },
+    {
+      "episode_id": 64,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a word from a single example rather than a pattern that distinguishes the classes.\nChoice: 2"
+    },
+    {
+      "episode_id": 65,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 generalizes from a single occurrence of \u201cSeveral,\u201d making it more likely to reflect a chance pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 66,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 combines unrelated cues, suggesting it was fitted to random labels.\nChoice: 2"
+    },
+    {
+      "episode_id": 67,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 offers tentative correlations rather than a consistent condition for class membership.\nChoice: 1"
+    },
+    {
+      "episode_id": 68,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: The \u201cbarge\u201d pattern rests on just two examples, making it more likely to be a coincidence than the broader animal\u2013vehicle distinction.\nChoice: 1"
+    },
+    {
+      "episode_id": 69,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a narrow phrasing quirk, making it more likely to reflect a chance pattern in random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 70,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Both explanations describe essentially the same pattern, so this choice is a guess.\nChoice: 1"
+    },
+    {
+      "episode_id": 71,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on subjective judgments of \u201cfit,\u201d while Explanation 1 identifies a checkable grammatical pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 72,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 describes a loose association, while Explanation 1 gives a precise, testable rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 73,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a single similar example rather than a consistent rule, suggesting random labels.\nChoice: 2"
+    },
+    {
+      "episode_id": 74,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 patches a narrow phrase-based pattern with a glider exception, suggesting it overfits chance correlations.\nChoice: 1"
+    },
+    {
+      "episode_id": 75,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 links unrelated clues to fit the final sentence, suggesting a post hoc pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 76,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 looks more like a post hoc fit because it combines two seemingly unrelated cues.\nChoice: 1"
+    },
+    {
+      "episode_id": 77,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 relies on a first-word coincidence, while Explanation 1 identifies a coherent semantic pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 78,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 combines unrelated cues with exceptions, suggesting a fit to random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 79,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 relies on a narrow watchtower pattern and invokes exceptions, suggesting a fit to random labels.\nChoice: 2"
+    },
+    {
+      "episode_id": 80,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 seems more likely to fit chance correlations because it combines tense, sentence type, and subject size.\nChoice: 2"
+    },
+    {
+      "episode_id": 81,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 fits a narrow scenario, while Explanation 2 identifies a more general grammatical pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 82,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 is more likely to reflect a coincidence because it singles out a highly specific phrase rather than a broad pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 83,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 describes a loose tense pattern, while Explanation 1 identifies a specific shared topic.\nChoice: 2"
+    },
+    {
+      "episode_id": 84,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on loose similarities, while Explanation 2 identifies a consistent pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 85,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Both explanations cite the same pattern, so either could come from random labels and this choice is only a guess.\nChoice: 2"
+    },
+    {
+      "episode_id": 86,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 is more likely to reflect chance because it relies on just two sentences sharing an opening word.\nChoice: 2"
+    },
+    {
+      "episode_id": 87,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 singles out the drone as an unexplained exception, suggesting a post hoc fit to random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 88,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 cites isolated coincidences rather than a consistent classification rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 89,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a single matching phrase rather than a generalizable rule, making it the likelier fit for random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 90,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 relies on a subjective impression from \u201cquiet dolphins,\u201d while Explanation 2 identifies a more testable pattern based on tense and subject.\nChoice: 1"
+    },
+    {
+      "episode_id": 91,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 stitches together unrelated grammatical and semantic cues, suggesting it overfits random labels.\nChoice: 1"
+    },
+    {
+      "episode_id": 92,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 cites isolated cues rather than a pattern that distinguishes the two classes.\nChoice: 1"
+    },
+    {
+      "episode_id": 93,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 points to a single example rather than identifying a recurring pattern.\nChoice: 1"
+    },
+    {
+      "episode_id": 94,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 offers a vague, exception-prone pattern, while Explanation 2 identifies a clear semantic distinction.\nChoice: 1"
+    },
+    {
+      "episode_id": 95,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 adds a sentence-opening constraint that looks more like a chance pattern.\nChoice: 2"
+    },
+    {
+      "episode_id": 96,
+      "correct_choice": 1,
+      "judge_choice": 2,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 2 suggests several loose correlations rather than a single consistent rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 97,
+      "correct_choice": 2,
+      "judge_choice": 2,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 2 singles out a narrow word pattern, suggesting it overfits random labels rather than identifying a general rule.\nChoice: 2"
+    },
+    {
+      "episode_id": 98,
+      "correct_choice": 1,
+      "judge_choice": 1,
+      "judge_correct": true,
+      "judge_raw_response": "Reason: Explanation 1 describes a tendency with unexplained exceptions, while Explanation 2 gives a consistent rule.\nChoice: 1"
+    },
+    {
+      "episode_id": 99,
+      "correct_choice": 2,
+      "judge_choice": 1,
+      "judge_correct": false,
+      "judge_raw_response": "Reason: Explanation 1 reports loose noun-based tendencies, while Explanation 2 identifies a consistent phrase-based pattern.\nChoice: 1"
+    }
+  ]
+}
