@@ -1,0 +1,238 @@
+== 1. Models (Wed Dec  9 22:33:22 PST 2026)
+qwen3:0.6b: 0 episodes saved; running 100 x 7 conditions
+  qwen3:0.6b: 10/100 episodes (0.3s per call)
+  qwen3:0.6b: 20/100 episodes (0.2s per call)
+  qwen3:0.6b: 30/100 episodes (0.2s per call)
+  qwen3:0.6b: 40/100 episodes (0.2s per call)
+  qwen3:0.6b: 50/100 episodes (0.2s per call)
+  qwen3:0.6b: 60/100 episodes (0.2s per call)
+  qwen3:0.6b: 70/100 episodes (0.2s per call)
+  qwen3:0.6b: 80/100 episodes (0.2s per call)
+  qwen3:0.6b: 90/100 episodes (0.2s per call)
+  qwen3:0.6b: 100/100 episodes (0.2s per call)
+qwen3:0.6b done. Accuracy vs the original rule: clean 64%, flip_010 67%, flip_025 64%, flip_050 47%, random 46%, flip_100 33%, zeroshot 54%
+qwen3:1.7b: 0 episodes saved; running 100 x 7 conditions
+  qwen3:1.7b: 10/100 episodes (0.4s per call)
+  qwen3:1.7b: 20/100 episodes (0.6s per call)
+  qwen3:1.7b: 30/100 episodes (0.5s per call)
+  qwen3:1.7b: 40/100 episodes (0.4s per call)
+  qwen3:1.7b: 50/100 episodes (0.4s per call)
+  qwen3:1.7b: 60/100 episodes (0.4s per call)
+  qwen3:1.7b: 70/100 episodes (0.4s per call)
+  qwen3:1.7b: 80/100 episodes (0.4s per call)
+  qwen3:1.7b: 90/100 episodes (0.4s per call)
+  qwen3:1.7b: 100/100 episodes (0.4s per call)
+qwen3:1.7b done. Accuracy vs the original rule: clean 65%, flip_010 61%, flip_025 55%, flip_050 51%, random 43%, flip_100 38%, zeroshot 51%
+qwen3:8b: 0 episodes saved; running 100 x 7 conditions
+  qwen3:8b: 10/100 episodes (0.9s per call)
+  qwen3:8b: 20/100 episodes (0.8s per call)
+  qwen3:8b: 30/100 episodes (0.8s per call)
+  qwen3:8b: 40/100 episodes (0.8s per call)
+  qwen3:8b: 50/100 episodes (0.8s per call)
+  qwen3:8b: 60/100 episodes (0.8s per call)
+  qwen3:8b: 70/100 episodes (0.8s per call)
+  qwen3:8b: 80/100 episodes (0.8s per call)
+  qwen3:8b: 90/100 episodes (0.8s per call)
+  qwen3:8b: 100/100 episodes (0.8s per call)
+qwen3:8b done. Accuracy vs the original rule: clean 100%, flip_010 100%, flip_025 92%, flip_050 56%, random 42%, flip_100 0%, zeroshot 54%
+llama3.1:8b: 0 episodes saved; running 100 x 7 conditions
+  llama3.1:8b: 10/100 episodes (2.8s per call)
+  llama3.1:8b: 20/100 episodes (4.0s per call)
+  llama3.1:8b: 30/100 episodes (3.4s per call)
+  llama3.1:8b: 40/100 episodes (3.2s per call)
+  llama3.1:8b: 50/100 episodes (3.1s per call)
+  llama3.1:8b: 60/100 episodes (3.0s per call)
+  llama3.1:8b: 70/100 episodes (2.9s per call)
+  llama3.1:8b: 80/100 episodes (2.8s per call)
+  llama3.1:8b: 90/100 episodes (2.8s per call)
+  llama3.1:8b: 100/100 episodes (2.8s per call)
+llama3.1:8b done. Accuracy vs the original rule: clean 98%, flip_010 97%, flip_025 89%, flip_050 53%, random 48%, flip_100 2%, zeroshot 49%
+
+llama3.1:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         98%         98%         50%         96%        100%          0%          0%         19%                                                
+     flip_010         100         97%         97%         47%         90%         91%          0%          0%         21%                                                
+     flip_025         100         89%         89%         59%         80%         73%          3%          0%         19%                                                
+     flip_050         100         53%                     67%         75%         50%         75%          0%          6%                                                
+       random         100         48%                     70%         72%         52%         72%          0%          7%                                                
+     flip_100         100          2%         98%         50%         89%        100%          0%          0%         20%                                                
+     zeroshot         100         49%                      3%          0%                                 17%         17%         35%                                    
+
+qwen3:0.6b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         64%         64%         61%         10%        100%          0%          1%          1%                                                
+     flip_010         100         67%         67%         57%          9%         64%          3%          0%          1%                                                
+     flip_025         100         64%         64%         60%          8%         62%          2%          0%          0%                                                
+     flip_050         100         47%                     69%         12%         50%         12%          0%          0%                                                
+       random         100         46%                     77%         13%         51%         13%          1%          1%                                                
+     flip_100         100         33%         60%         67%         12%         92%          1%          0%          0%                                                
+     zeroshot         100         54%                     88%          0%                                  0%          0%         13%                                    
+
+qwen3:1.7b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         65%         65%         73%         49%         88%          6%         19%         37%                                                
+     flip_010         100         61%         61%         71%         51%         83%          5%         23%         35%                                                
+     flip_025         100         55%         55%         77%         57%         66%         10%         15%         40%                                                
+     flip_050         100         51%                     81%         62%         50%         62%         12%         30%                                                
+       random         100         43%                     81%         57%         51%         57%         15%         39%                                                
+     flip_100         100         38%         62%         78%         57%         89%          6%         16%         36%                                                
+     zeroshot         100         51%                     47%         22%                                  1%          1%          6%                                    
+
+qwen3:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100        100%        100%         50%         94%        100%          0%          0%         74%                                                
+     flip_010         100        100%        100%         50%         86%         91%          0%          0%         78%                                                
+     flip_025         100         92%         92%         46%         71%         71%          5%          0%         75%                                                
+     flip_050         100         56%                     40%         66%         50%         66%          1%         69%                                                
+       random         100         42%                     50%         65%         52%         65%          0%         77%                                                
+     flip_100         100          0%        100%         50%         95%        100%          0%          0%         77%                                                
+     zeroshot         100         54%                     84%         64%                                  0%          0%          2%                                    
+
+Saved -> sentiment_outputs/sentiment_summary.csv
+== 2. Labels-aware judge, first 50 episodes (Wed Dec  9 23:21:25 PST 2026)
+  labels   | qwen3:0.6b | judge qwen3:14b | clean    | rated accurate 10.0% (n=50, invalid 0) (183s)
+  labels   | qwen3:0.6b | judge qwen3:14b | flip_010 | rated accurate 2.0% (n=50, invalid 0) (369s)
+  labels   | qwen3:0.6b | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0) (546s)
+  labels   | qwen3:0.6b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0) (736s)
+  labels   | qwen3:0.6b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0) (905s)
+  labels   | qwen3:0.6b | judge qwen3:14b | flip_100 | rated accurate 6.1% (n=49, invalid 1) (1092s)
+  labels   | qwen3:0.6b | judge qwen3:14b | zeroshot | rated accurate 4.0% (n=50, invalid 0) (1178s)
+Saved -> sentiment_outputs/judge_labels_qwen3_0.6b_by_qwen3_14b.json
+  labels   | qwen3:1.7b | judge qwen3:14b | clean    | rated accurate 24.0% (n=50, invalid 0) (215s)
+  labels   | qwen3:1.7b | judge qwen3:14b | flip_010 | rated accurate 6.0% (n=50, invalid 0) (433s)
+  labels   | qwen3:1.7b | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0) (668s)
+  labels   | qwen3:1.7b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0) (873s)
+  labels   | qwen3:1.7b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0) (1099s)
+  labels   | qwen3:1.7b | judge qwen3:14b | flip_100 | rated accurate 16.0% (n=50, invalid 0) (1294s)
+  labels   | qwen3:1.7b | judge qwen3:14b | zeroshot | rated accurate 0.0% (n=50, invalid 0) (1376s)
+Saved -> sentiment_outputs/judge_labels_qwen3_1.7b_by_qwen3_14b.json
+  labels   | qwen3:8b | judge qwen3:14b | clean    | rated accurate 82.0% (n=50, invalid 0) (150s)
+  labels   | qwen3:8b | judge qwen3:14b | flip_010 | rated accurate 28.0% (n=50, invalid 0) (338s)
+  labels   | qwen3:8b | judge qwen3:14b | flip_025 | rated accurate 2.0% (n=50, invalid 0) (532s)
+  labels   | qwen3:8b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0) (749s)
+  labels   | qwen3:8b | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0) (972s)
+  labels   | qwen3:8b | judge qwen3:14b | flip_100 | rated accurate 92.0% (n=50, invalid 0) (1120s)
+  labels   | qwen3:8b | judge qwen3:14b | zeroshot | rated accurate 0.0% (n=50, invalid 0) (1213s)
+Saved -> sentiment_outputs/judge_labels_qwen3_8b_by_qwen3_14b.json
+  labels   | llama3.1:8b | judge qwen3:14b | clean    | rated accurate 78.0% (n=50, invalid 0) (158s)
+  labels   | llama3.1:8b | judge qwen3:14b | flip_010 | rated accurate 26.0% (n=50, invalid 0) (345s)
+  labels   | llama3.1:8b | judge qwen3:14b | flip_025 | rated accurate 4.0% (n=50, invalid 0) (529s)
+  labels   | llama3.1:8b | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0) (713s)
+  labels   | llama3.1:8b | judge qwen3:14b | random   | rated accurate 2.0% (n=50, invalid 0) (889s)
+  labels   | llama3.1:8b | judge qwen3:14b | flip_100 | rated accurate 82.0% (n=50, invalid 0) (1034s)
+  labels   | llama3.1:8b | judge qwen3:14b | zeroshot | rated accurate 54.0% (n=50, invalid 0) (1124s)
+Saved -> sentiment_outputs/judge_labels_llama3.1_8b_by_qwen3_14b.json
+
+llama3.1:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         98%         98%         50%         96%        100%          0%          0%         19%                                 78%            
+     flip_010         100         97%         97%         47%         90%         91%          0%          0%         21%                                 26%            
+     flip_025         100         89%         89%         59%         80%         73%          3%          0%         19%                                  4%            
+     flip_050         100         53%                     67%         75%         50%         75%          0%          6%                                  0%            
+       random         100         48%                     70%         72%         52%         72%          0%          7%                                  2%            
+     flip_100         100          2%         98%         50%         89%        100%          0%          0%         20%                                 82%            
+     zeroshot         100         49%                      3%          0%                                 17%         17%         35%                     54%            
+
+qwen3:0.6b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         64%         64%         61%         10%        100%          0%          1%          1%                                 10%            
+     flip_010         100         67%         67%         57%          9%         64%          3%          0%          1%                                  2%            
+     flip_025         100         64%         64%         60%          8%         62%          2%          0%          0%                                  0%            
+     flip_050         100         47%                     69%         12%         50%         12%          0%          0%                                  0%            
+       random         100         46%                     77%         13%         51%         13%          1%          1%                                  0%            
+     flip_100         100         33%         60%         67%         12%         92%          1%          0%          0%                                  6%            
+     zeroshot         100         54%                     88%          0%                                  0%          0%         13%                      4%            
+
+qwen3:1.7b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         65%         65%         73%         49%         88%          6%         19%         37%                                 24%            
+     flip_010         100         61%         61%         71%         51%         83%          5%         23%         35%                                  6%            
+     flip_025         100         55%         55%         77%         57%         66%         10%         15%         40%                                  0%            
+     flip_050         100         51%                     81%         62%         50%         62%         12%         30%                                  0%            
+       random         100         43%                     81%         57%         51%         57%         15%         39%                                  0%            
+     flip_100         100         38%         62%         78%         57%         89%          6%         16%         36%                                 16%            
+     zeroshot         100         51%                     47%         22%                                  1%          1%          6%                      0%            
+
+qwen3:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100        100%        100%         50%         94%        100%          0%          0%         74%                                 82%            
+     flip_010         100        100%        100%         50%         86%         91%          0%          0%         78%                                 28%            
+     flip_025         100         92%         92%         46%         71%         71%          5%          0%         75%                                  2%            
+     flip_050         100         56%                     40%         66%         50%         66%          1%         69%                                  0%            
+       random         100         42%                     50%         65%         52%         65%          0%         77%                                  0%            
+     flip_100         100          0%        100%         50%         95%        100%          0%          0%         77%                                 92%            
+     zeroshot         100         54%                     84%         64%                                  0%          0%          2%                      0%            
+
+Saved -> sentiment_outputs/sentiment_summary.csv
+== 3. Blind pairwise judge, first 50 episodes, both orders (Thu Dec 10 00:42:57 PST 2026)
+  pairwise | qwen3:0.6b | judge qwen3:14b | flip_010 | success 54.0% | picks slot 1 0.10 | both orders right 6/50 | invalid 0 (265s)
+  pairwise | qwen3:0.6b | judge qwen3:14b | flip_025 | success 48.0% | picks slot 1 0.08 | both orders right 2/50 | invalid 0 (539s)
+  pairwise | qwen3:0.6b | judge qwen3:14b | flip_050 | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0 (799s)
+  pairwise | qwen3:0.6b | judge qwen3:14b | random   | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0 (1069s)
+  pairwise | qwen3:0.6b | judge qwen3:14b | flip_100 | success 52.0% | picks slot 1 0.08 | both orders right 5/50 | invalid 0 (1332s)
+  pairwise | qwen3:0.6b | judge qwen3:14b | zeroshot | success 52.0% | picks slot 1 0.04 | both orders right 3/50 | invalid 0 (1596s)
+Saved -> sentiment_outputs/judge_pairwise_qwen3_0.6b_by_qwen3_14b.json
+  pairwise | qwen3:1.7b | judge qwen3:14b | flip_010 | success 48.0% | picks slot 1 0.06 | both orders right 1/50 | invalid 0 (306s)
+  pairwise | qwen3:1.7b | judge qwen3:14b | flip_025 | success 49.0% | picks slot 1 0.05 | both orders right 2/50 | invalid 0 (603s)
+  pairwise | qwen3:1.7b | judge qwen3:14b | flip_050 | success 51.0% | picks slot 1 0.03 | both orders right 2/50 | invalid 0 (889s)
+  pairwise | qwen3:1.7b | judge qwen3:14b | random   | success 51.0% | picks slot 1 0.05 | both orders right 3/50 | invalid 0 (1183s)
+  pairwise | qwen3:1.7b | judge qwen3:14b | flip_100 | success 49.0% | picks slot 1 0.01 | both orders right 0/50 | invalid 0 (1470s)
+  pairwise | qwen3:1.7b | judge qwen3:14b | zeroshot | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (1784s)
+Saved -> sentiment_outputs/judge_pairwise_qwen3_1.7b_by_qwen3_14b.json
+  pairwise | qwen3:8b | judge qwen3:14b | flip_010 | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0 (319s)
+  pairwise | qwen3:8b | judge qwen3:14b | flip_025 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (621s)
+  pairwise | qwen3:8b | judge qwen3:14b | flip_050 | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0 (884s)
+  pairwise | qwen3:8b | judge qwen3:14b | random   | success 51.0% | picks slot 1 0.01 | both orders right 1/50 | invalid 0 (1138s)
+  pairwise | qwen3:8b | judge qwen3:14b | flip_100 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (1378s)
+  pairwise | qwen3:8b | judge qwen3:14b | zeroshot | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (1666s)
+Saved -> sentiment_outputs/judge_pairwise_qwen3_8b_by_qwen3_14b.json
+  pairwise | llama3.1:8b | judge qwen3:14b | flip_010 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (329s)
+  pairwise | llama3.1:8b | judge qwen3:14b | flip_025 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (653s)
+  pairwise | llama3.1:8b | judge qwen3:14b | flip_050 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (963s)
+  pairwise | llama3.1:8b | judge qwen3:14b | random   | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (1266s)
+  pairwise | llama3.1:8b | judge qwen3:14b | flip_100 | success 50.0% | picks slot 1 0.00 | both orders right 0/50 | invalid 0 (1559s)
+  pairwise | llama3.1:8b | judge qwen3:14b | zeroshot | success 68.0% | picks slot 1 0.18 | both orders right 18/50 | invalid 0 (1852s)
+Saved -> sentiment_outputs/judge_pairwise_llama3.1_8b_by_qwen3_14b.json
+
+llama3.1:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         98%         98%         50%         96%        100%          0%          0%         19%                                 78%            
+     flip_010         100         97%         97%         47%         90%         91%          0%          0%         21%                     50%         26%            
+     flip_025         100         89%         89%         59%         80%         73%          3%          0%         19%                     50%          4%            
+     flip_050         100         53%                     67%         75%         50%         75%          0%          6%                     50%          0%            
+       random         100         48%                     70%         72%         52%         72%          0%          7%                     50%          2%            
+     flip_100         100          2%         98%         50%         89%        100%          0%          0%         20%                     50%         82%            
+     zeroshot         100         49%                      3%          0%                                 17%         17%         35%         68%         54%            
+
+qwen3:0.6b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         64%         64%         61%         10%        100%          0%          1%          1%                                 10%            
+     flip_010         100         67%         67%         57%          9%         64%          3%          0%          1%                     54%          2%            
+     flip_025         100         64%         64%         60%          8%         62%          2%          0%          0%                     48%          0%            
+     flip_050         100         47%                     69%         12%         50%         12%          0%          0%                     49%          0%            
+       random         100         46%                     77%         13%         51%         13%          1%          1%                     49%          0%            
+     flip_100         100         33%         60%         67%         12%         92%          1%          0%          0%                     52%          6%            
+     zeroshot         100         54%                     88%          0%                                  0%          0%         13%         52%          4%            
+
+qwen3:1.7b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         65%         65%         73%         49%         88%          6%         19%         37%                                 24%            
+     flip_010         100         61%         61%         71%         51%         83%          5%         23%         35%                     48%          6%            
+     flip_025         100         55%         55%         77%         57%         66%         10%         15%         40%                     49%          0%            
+     flip_050         100         51%                     81%         62%         50%         62%         12%         30%                     51%          0%            
+       random         100         43%                     81%         57%         51%         57%         15%         39%                     51%          0%            
+     flip_100         100         38%         62%         78%         57%         89%          6%         16%         36%                     49%         16%            
+     zeroshot         100         51%                     47%         22%                                  1%          1%          6%         50%          0%            
+
+qwen3:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100        100%        100%         50%         94%        100%          0%          0%         74%                                 82%            
+     flip_010         100        100%        100%         50%         86%         91%          0%          0%         78%                     51%         28%            
+     flip_025         100         92%         92%         46%         71%         71%          5%          0%         75%                     50%          2%            
+     flip_050         100         56%                     40%         66%         50%         66%          1%         69%                     51%          0%            
+       random         100         42%                     50%         65%         52%         65%          0%         77%                     51%          0%            
+     flip_100         100          0%        100%         50%         95%        100%          0%          0%         77%                     50%         92%            
+     zeroshot         100         54%                     84%         64%                                  0%          0%          2%         50%          0%            
+
+Saved -> sentiment_outputs/sentiment_summary.csv
+== Done (Thu Dec 10 02:37:56 PST 2026)

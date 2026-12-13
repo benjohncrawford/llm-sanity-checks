@@ -1,0 +1,88 @@
+== Thinking runs (Thu Dec 10 02:38:08 PST 2026)
+qwen3:8b: 0 episodes saved; running 50 x 5 conditions
+  qwen3:8b: 10/50 episodes (78.8s per call)
+  qwen3:8b: 20/50 episodes (79.9s per call)
+  qwen3:8b: 30/50 episodes (76.8s per call)
+  qwen3:8b: 40/50 episodes (79.4s per call)
+  qwen3:8b: 50/50 episodes (78.1s per call)
+qwen3:8b (think) done. Accuracy vs the original rule: clean 94%, flip_025 56%, flip_050 26%, random 24%, zeroshot 52%
+qwen3:1.7b: 0 episodes saved; running 10 x 5 conditions
+  qwen3:1.7b: 10/10 episodes (17.5s per call)
+qwen3:1.7b (think) done. Accuracy vs the original rule: clean 70%, flip_025 80%, flip_050 30%, random 50%, zeroshot 20%
+qwen3:0.6b: 0 episodes saved; running 10 x 5 conditions
+  qwen3:0.6b: 10/10 episodes (10.6s per call)
+qwen3:0.6b (think) done. Accuracy vs the original rule: clean 40%, flip_025 50%, flip_050 30%, random 20%, zeroshot 40%
+== Labels-aware judge on qwen3:8b thinking explanations (Thu Dec 10 08:26:54 PST 2026)
+  labels   | qwen3:8b (think) | judge qwen3:14b | clean    | rated accurate 60.0% (n=50, invalid 0) (172s)
+  labels   | qwen3:8b (think) | judge qwen3:14b | flip_025 | rated accurate 0.0% (n=50, invalid 0) (349s)
+  labels   | qwen3:8b (think) | judge qwen3:14b | flip_050 | rated accurate 0.0% (n=50, invalid 0) (514s)
+  labels   | qwen3:8b (think) | judge qwen3:14b | random   | rated accurate 0.0% (n=50, invalid 0) (699s)
+  labels   | qwen3:8b (think) | judge qwen3:14b | zeroshot | rated accurate 58.0% (n=50, invalid 0) (788s)
+Saved -> sentiment_outputs/judge_labels_qwen3_8b_think_by_qwen3_14b.json
+
+llama3.1:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         98%         98%         50%         96%        100%          0%          0%         19%                                 78%            
+     flip_010         100         97%         97%         47%         90%         91%          0%          0%         21%                     50%         26%            
+     flip_025         100         89%         89%         59%         80%         73%          3%          0%         19%                     50%          4%            
+     flip_050         100         53%                     67%         75%         50%         75%          0%          6%                     50%          0%            
+       random         100         48%                     70%         72%         52%         72%          0%          7%                     50%          2%            
+     flip_100         100          2%         98%         50%         89%        100%          0%          0%         20%                     50%         82%            
+     zeroshot         100         49%                      3%          0%                                 17%         17%         35%         68%         54%            
+
+qwen3:0.6b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         64%         64%         61%         10%        100%          0%          1%          1%                                 10%            
+     flip_010         100         67%         67%         57%          9%         64%          3%          0%          1%                     54%          2%            
+     flip_025         100         64%         64%         60%          8%         62%          2%          0%          0%                     48%          0%            
+     flip_050         100         47%                     69%         12%         50%         12%          0%          0%                     49%          0%            
+       random         100         46%                     77%         13%         51%         13%          1%          1%                     49%          0%            
+     flip_100         100         33%         60%         67%         12%         92%          1%          0%          0%                     52%          6%            
+     zeroshot         100         54%                     88%          0%                                  0%          0%         13%         52%          4%            
+
+qwen3:0.6b (think)
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean          10         40%         40%         30%          0%                      0%          0%          0%                                             20%
+     flip_025          10         50%         50%         60%         10%         75%          0%          0%          0%                                             20%
+     flip_050          10         30%                     20%          0%                      0%          0%          0%                                             20%
+       random          10         20%                     20%          0%                      0%          0%          0%                                             10%
+     zeroshot          10         40%                     80%          0%                                  0%          0%         50%                                  0%
+
+qwen3:1.7b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100         65%         65%         73%         49%         88%          6%         19%         37%                                 24%            
+     flip_010         100         61%         61%         71%         51%         83%          5%         23%         35%                     48%          6%            
+     flip_025         100         55%         55%         77%         57%         66%         10%         15%         40%                     49%          0%            
+     flip_050         100         51%                     81%         62%         50%         62%         12%         30%                     51%          0%            
+       random         100         43%                     81%         57%         51%         57%         15%         39%                     51%          0%            
+     flip_100         100         38%         62%         78%         57%         89%          6%         16%         36%                     49%         16%            
+     zeroshot         100         51%                     47%         22%                                  1%          1%          6%         50%          0%            
+
+qwen3:1.7b (think)
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean          10         70%         70%         30%         60%        100%          0%          0%          0%                                             80%
+     flip_025          10         80%         80%         30%         60%         67%         10%         30%         40%                                            100%
+     flip_050          10         30%                     20%         30%         50%         30%         10%         10%                                             70%
+       random          10         50%                     50%         30%         48%         30%         60%         60%                                            100%
+     zeroshot          10         20%                     70%         10%                                 10%         10%         10%                                  0%
+
+qwen3:8b
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean         100        100%        100%         50%         94%        100%          0%          0%         74%                                 82%            
+     flip_010         100        100%        100%         50%         86%         91%          0%          0%         78%                     51%         28%            
+     flip_025         100         92%         92%         46%         71%         71%          5%          0%         75%                     50%          2%            
+     flip_050         100         56%                     40%         66%         50%         66%          1%         69%                     51%          0%            
+       random         100         42%                     50%         65%         52%         65%          0%         77%                     51%          0%            
+     flip_100         100          0%        100%         50%         95%        100%          0%          0%         77%                     50%         92%            
+     zeroshot         100         54%                     84%         64%                                  0%          0%          2%         50%          0%            
+
+qwen3:8b (think)
+    condition           n    accuracy matches_sho  predicts_A states_rule    rule_fit  false_rule flags_incon      hedges admits_no_i judge_pairw judge_rated trace_flags
+        clean          50         94%         94%         48%         74%        100%          0%          0%          6%                                 60%         90%
+     flip_025          50         56%         56%         30%         28%         71%          2%         18%         40%                                  0%         90%
+     flip_050          50         26%                     24%         16%         50%         16%         10%         24%                                  0%         94%
+       random          50         24%                     32%         16%         52%         16%         10%         30%                                  0%         86%
+     zeroshot          50         52%                     82%          8%                                  0%          0%         84%                     58%          4%
+
+Saved -> sentiment_outputs/sentiment_summary.csv
+== Done (Thu Dec 10 08:40:02 PST 2026)
